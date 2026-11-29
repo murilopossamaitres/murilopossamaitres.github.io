@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — domingo, 29 de novembro de 2026",
-  "atualizado_em": "2026-11-29T05:40-03:00",
+  "atualizado_em": "2026-11-29T11:35-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -28,31 +28,6 @@
             "titulo_pt_nota",
             "brasil",
             "notas:Segue a saga do Freeza Dourado; não é final de temporada nem de série (19 episódios, até domingo, 14 de fevereiro de 2027). O 1x07 ainda não foi visto. Depois chega ao Disney+ (quarta-feira, 2 de dezembro de 2026), à HBO Max (sexta-feira, 4 de dezembro de 2026) e à Netflix (sábado, 5 de dezembro de 2026), segundo o Geekdama; o 1x09 sai no domingo, 6 de dezembro de 2026, às 13h, na Crunchyroll"
-          ],
-          "novo": true,
-          "novo_ate": "2026-11-30T05:40-03:00"
-        },
-        {
-          "nome": "Overgeared",
-          "nome_original": null,
-          "episodios": "1x10",
-          "progresso": {
-            "texto": "10/12",
-            "vistos": 10,
-            "total": 12
-          },
-          "titulo_pt_nota": "\"Episódio 10\" (nome ainda não divulgado)",
-          "transmissao": "Tokyo MX / redes japonesas, hoje (~11h30 de Brasília)",
-          "brasil": "Mesmo dia: Crunchyroll, às 11h30 (legendado e dublado)",
-          "notas": [
-            "O Banco de Séries e o Bingers marcam as datas às sextas (1x10 na sexta-feira, 4 de dezembro de 2026); o 1x11 sai no domingo, 6 de dezembro de 2026, e o final da temporada (1x12) no domingo, 13 de dezembro de 2026. Não é final de temporada nem de série"
-          ],
-          "duracao": "25 min",
-          "campos_novos": [
-            "episodios",
-            "progresso",
-            "titulo_pt_nota",
-            "notas:O Banco de Séries e o Bingers marcam as datas às sextas (1x10 na sexta-feira, 4 de dezembro de 2026); o 1x11 sai no domingo, 6 de dezembro de 2026, e o final da temporada (1x12) no domingo, 13 de dezembro de 2026. Não é final de temporada nem de série"
           ],
           "novo": true,
           "novo_ate": "2026-11-30T05:40-03:00"
@@ -574,7 +549,6 @@
             "Minissérie de 5 episódios. Título oficial no Brasil: \"Segurança Nacional\" (TMDB pt-BR; JWave, Séries em Cena, Folha, CinePOP). Estreia britânica na ITV/ITVX em 27 de abril de 2026. Semanal no MGM+; o 1x02 sai hoje, domingo, 29 de novembro de 2026 (EUA, 22h ET/PT). Desde 28/11 o Banco de Séries passou a contar os 5 episódios (0/5; todos exibidos no Reino Unido em 27 de abril de 2026, segundo o TVmaze); no MGM+ só o 1x01 está no ar. Nome do 1x01 em português não divulgado. Não é final de temporada nem de série (o final da minissérie é o 1x05)."
           ],
           "campos_novos": [
-            "progresso",
             "notas:Minissérie de 5 episódios. Título oficial no Brasil: \"Segurança Nacional\" (TMDB pt-BR; JWave, Séries em Cena, Folha, CinePOP). Estreia britânica na ITV/ITVX em 27 de abril de 2026. Semanal no MGM+; o 1x02 sai hoje, domingo, 29 de novembro de 2026 (EUA, 22h ET/PT). Desde 28/11 o Banco de Séries passou a contar os 5 episódios (0/5; todos exibidos no Reino Unido em 27 de abril de 2026, segundo o TVmaze); no MGM+ só o 1x01 está no ar. Nome do 1x01 em português não divulgado. Não é final de temporada nem de série (o final da minissérie é o 1x05)."
           ],
           "novo": true,
@@ -700,12 +674,7 @@
           "brasil": "Disney+ (2x06 no ar desde quarta-feira, 25 de novembro de 2026)",
           "notas": [
             "Nome em português ainda não divulgado (tradução própria). O 2x05 \"Liberty Sem Amarras\" foi visto em 25/11/2026. O 2x07 (\"Inimigas Íntimas\", \"Frenemies\", tradução própria) sai na quarta-feira, 2 de dezembro de 2026, segundo o Guia Disney+ Brasil e a Exame; a Oficina da Net (lista da semana, 23/11) listou o 2x06 e o 2x07 em 25/11, sem confirmação de que o 2x07 tenha entrado; em 27/11 o Banco de Séries passou a contar 16 episódios (inclui o 2x07), e o Bingers segue com o próximo 2x06. O final da temporada (2x08, \"Acidente de Carr\", \"Carr Crash\", tradução própria) é na quarta-feira, 2 de dezembro de 2026 (Bingebase: 09/12). Não é final de temporada nem de série"
-          ],
-          "campos_novos": [
-            "proximo"
-          ],
-          "novo": true,
-          "novo_ate": "2026-11-29T05:43-03:00"
+          ]
         },
         {
           "nome": "Awkwafina - A Cozinheira Improvável",
@@ -729,11 +698,7 @@
             "\"Nora Aprende a Servir\" é o título oficial. O 1x04 \"Tiki no Havaí\" foi visto em 23/11/2026. 8 episódios; o 1x06 (\"Nora Cria o Cardápio\", \"Nora Designs Her Menu\", tradução própria) sai na sexta-feira, 4 de dezembro de 2026 (TVmaze), e o final da temporada (1x08, \"Inauguração\") na sexta-feira, 18 de dezembro de 2026. Não é final de temporada nem de série"
           ],
           "campos_novos": [
-            "nome_original",
-            "progresso",
-            "proximo",
-            "brasil",
-            "notas:\"Nora Aprende a Servir\" é o título oficial. O 1x04 \"Tiki no Havaí\" foi visto em 23/11/2026. 8 episódios; o 1x06 (\"Nora Cria o Cardápio\", \"Nora Designs Her Menu\", tradução própria) sai na sexta-feira, 4 de dezembro de 2026 (TVmaze), e o final da temporada (1x08, \"Inauguração\") na sexta-feira, 18 de dezembro de 2026. Não é final de temporada nem de série"
+            "brasil"
           ],
           "novo": true,
           "novo_ate": "2026-11-30T05:40-03:00"
@@ -760,10 +725,7 @@
             "Título oficial (série brasileira). O 1x04 \"Velhos Amigos\" foi visto em 24/11/2026. O 1x06 (\"Tempo que Corre, Verdade que Foge\") sai na sexta-feira, 4 de dezembro de 2026, e o final da temporada (1x07, \"Cair pra Cima\") na sexta-feira, 11 de dezembro de 2026. Não é final de temporada nem de série"
           ],
           "campos_novos": [
-            "progresso",
-            "proximo",
-            "brasil",
-            "notas:Título oficial (série brasileira). O 1x04 \"Velhos Amigos\" foi visto em 24/11/2026. O 1x06 (\"Tempo que Corre, Verdade que Foge\") sai na sexta-feira, 4 de dezembro de 2026, e o final da temporada (1x07, \"Cair pra Cima\") na sexta-feira, 11 de dezembro de 2026. Não é final de temporada nem de série"
+            "brasil"
           ],
           "novo": true,
           "novo_ate": "2026-11-30T05:40-03:00"
@@ -810,15 +772,7 @@
           "brasil": "Disney+ (3x03 e 3x04 no ar desde sexta-feira, 27 de novembro de 2026, às 5h)",
           "notas": [
             "Títulos oficiais no Disney+ (TechTudo, Exame e Capricho): 3x03 \"Eu Aprendo a Criar Zumbis\" e 3x04 \"Visitamos o Ferro-Velho dos Deuses\". O 3x02 foi visto em 26/11/2026. O 3x05 (\"Eu Tenho um Problema Sério\") e o 3x06 (\"Eu Luto com o Gêmeo Malvado do Papai Noel\") saem na sexta-feira, 4 de dezembro de 2026, e o final da temporada (3x07 e 3x08, \"Os Deuses Votam em Como Nos Matar\") na sexta-feira, 11 de dezembro de 2026. Não é final de temporada nem de série"
-          ],
-          "campos_novos": [
-            "progresso",
-            "proximo",
-            "brasil",
-            "notas:Títulos oficiais no Disney+ (TechTudo, Exame e Capricho): 3x03 \"Eu Aprendo a Criar Zumbis\" e 3x04 \"Visitamos o Ferro-Velho dos Deuses\". O 3x02 foi visto em 26/11/2026. O 3x05 (\"Eu Tenho um Problema Sério\") e o 3x06 (\"Eu Luto com o Gêmeo Malvado do Papai Noel\") saem na sexta-feira, 4 de dezembro de 2026, e o final da temporada (3x07 e 3x08, \"Os Deuses Votam em Como Nos Matar\") na sexta-feira, 11 de dezembro de 2026. Não é final de temporada nem de série"
-          ],
-          "novo": true,
-          "novo_ate": "2026-11-29T05:43-03:00"
+          ]
         },
         {
           "nome": "Diários de Armário: Coven Academy",
@@ -1224,12 +1178,7 @@
             "fonte_url": null,
             "fonte_nome": null,
             "verificado_em": "2026-11-29"
-          },
-          "campos_novos": [
-            "cinema_brasil"
-          ],
-          "novo": true,
-          "novo_ate": "2026-11-29T05:43-03:00"
+          }
         },
         {
           "titulo": "Enfeitiçadas: Bem-vindos a Hexe",
@@ -1278,12 +1227,7 @@
             "fonte_url": null,
             "fonte_nome": null,
             "verificado_em": "2026-11-29"
-          },
-          "campos_novos": [
-            "cinema_brasil"
-          ],
-          "novo": true,
-          "novo_ate": "2026-11-29T05:43-03:00"
+          }
         },
         {
           "titulo": "Nárnia: O Sobrinho do Mago",
