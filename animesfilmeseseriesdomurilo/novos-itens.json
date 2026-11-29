@@ -638,8 +638,8 @@
    }
   },
   "filmes|Clayface|2026": {
-   "hash": "44a52c99f8ebdfc9",
-   "desde": "2026-11-28T05:43-03:00",
+   "hash": "e4dfbc456bef98da",
+   "desde": "2026-11-29T05:40-03:00",
    "campos": {
     "titulo": {
      "hash": "9421afa00c039721",
@@ -662,8 +662,8 @@
      "desde": "2026-10-24T05:40-03:00"
     },
     "aluguel_compra": {
-     "hash": "9d5d92da851c14a4",
-     "desde": "2026-11-28T05:43-03:00"
+     "hash": "28265c34a2a275a0",
+     "desde": "2026-11-29T05:40-03:00"
     },
     "streaming": {
      "hash": "c2849bef4af013a7",
@@ -1354,8 +1354,8 @@
    }
   },
   "episodio_recente|Delegado": {
-   "hash": "2114e2a8b854bae2",
-   "desde": "2026-11-28T05:43-03:00",
+   "hash": "175810b465552279",
+   "desde": "2026-11-29T05:40-03:00",
    "campos": {
     "nome": {
      "hash": "3bca49533e333c72",
@@ -1378,8 +1378,8 @@
      "desde": "2026-11-28T05:43-03:00"
     },
     "brasil": {
-     "hash": "7e034e06be8b07fe",
-     "desde": "2026-11-28T05:43-03:00"
+     "hash": "83bc16f025d05df0",
+     "desde": "2026-11-29T05:40-03:00"
     },
     "notas:Título oficial (série brasileira). O 1x04 \"Velhos Amigos\" foi visto em 24/11/2026. O 1x06 (\"Tempo que Corre, Verdade que Foge\") sai na sexta-feira, 4 de dezembro de 2026, e o final da temporada (1x07, \"Cair pra Cima\") na sexta-feira, 11 de dezembro de 2026. Não é final de temporada nem de série": {
      "hash": "1",
@@ -2082,8 +2082,8 @@
    }
   },
   "lancamentos|Dragon Ball Super: Beerus": {
-   "hash": "e8fd6bca9b5418e9",
-   "desde": "2026-11-22T05:38-03:00",
+   "hash": "6e118e2f72d0a3f0",
+   "desde": "2026-11-29T05:40-03:00",
    "campos": {
     "nome": {
      "hash": "af6533b8671afb89",
@@ -2094,38 +2094,38 @@
      "desde": "2026-11-15T05:32-03:00"
     },
     "episodios": {
-     "hash": "0ffce4218a9dfa41",
-     "desde": "2026-11-22T05:38-03:00"
+     "hash": "307e7479b9553dc7",
+     "desde": "2026-11-29T05:40-03:00"
     },
     "progresso": {
-     "hash": "0ca8c535e8064f82",
-     "desde": "2026-11-22T05:38-03:00"
+     "hash": "d88da5b25b839c62",
+     "desde": "2026-11-29T05:40-03:00"
     },
     "titulo_pt_nota": {
-     "hash": "6d09c8376ee18f42",
-     "desde": "2026-11-22T05:38-03:00"
+     "hash": "b40cb109bc040219",
+     "desde": "2026-11-29T05:40-03:00"
     },
     "transmissao": {
      "hash": "f7b824bcfa54cf4e",
      "desde": "2026-11-15T05:32-03:00"
     },
     "brasil": {
-     "hash": "37ed4e850bafefb2",
-     "desde": "2026-11-15T05:32-03:00"
+     "hash": "98e32f0fe2e02e90",
+     "desde": "2026-11-29T05:40-03:00"
     },
     "duracao": {
      "hash": "d1e3ca772a8f8a49",
      "desde": "2026-11-15T05:32-03:00"
     },
-    "notas:Abre a saga do Freeza Dourado (segundo arco), mas não é final de temporada nem de série (19 episódios, até domingo, 14 de fevereiro de 2027). Depois chega ao Disney+ (quarta-feira, 25 de novembro de 2026) e à Netflix (sábado, 28 de novembro de 2026), segundo o Critical Hits; o 1x08 sai no domingo, 29 de novembro de 2026, às 13h, na Crunchyroll. Nome do 1x07 em português não divulgado (tradução própria)": {
+    "notas:Segue a saga do Freeza Dourado; não é final de temporada nem de série (19 episódios, até domingo, 14 de fevereiro de 2027). O 1x07 ainda não foi visto. Depois chega ao Disney+ (quarta-feira, 2 de dezembro de 2026), à HBO Max (sexta-feira, 4 de dezembro de 2026) e à Netflix (sábado, 5 de dezembro de 2026), segundo o Geekdama; o 1x09 sai no domingo, 6 de dezembro de 2026, às 13h, na Crunchyroll": {
      "hash": "1",
-     "desde": "2026-11-22T05:38-03:00"
+     "desde": "2026-11-29T05:40-03:00"
     }
    }
   },
   "lancamentos|Overgeared": {
-   "hash": "85efefc5c348cdd1",
-   "desde": "2026-11-22T05:38-03:00",
+   "hash": "e4cfbf76125fdbda",
+   "desde": "2026-11-29T05:40-03:00",
    "campos": {
     "nome": {
      "hash": "074a984872e1e4d8",
@@ -2136,16 +2136,16 @@
      "desde": "2026-11-15T05:32-03:00"
     },
     "episodios": {
-     "hash": "79622485f01535c7",
-     "desde": "2026-11-22T05:38-03:00"
+     "hash": "32cefd129206a158",
+     "desde": "2026-11-29T05:40-03:00"
     },
     "progresso": {
-     "hash": "d98156d1540a9f86",
-     "desde": "2026-11-22T05:38-03:00"
+     "hash": "d7ab564899592208",
+     "desde": "2026-11-29T05:40-03:00"
     },
     "titulo_pt_nota": {
-     "hash": "5d73c2345b01920d",
-     "desde": "2026-11-22T05:38-03:00"
+     "hash": "a70827f37a3214c5",
+     "desde": "2026-11-29T05:40-03:00"
     },
     "transmissao": {
      "hash": "fbf6a8b72eb11616",
@@ -2159,15 +2159,15 @@
      "hash": "b7b5d4ea7ac1a1f4",
      "desde": "2026-11-15T05:32-03:00"
     },
-    "notas:O Banco de Séries e o Bingers marcam as datas às sextas (1x09 na sexta-feira, 27 de novembro de 2026); o 1x10 sai no domingo, 29 de novembro de 2026. Não é final de temporada nem de série": {
+    "notas:O Banco de Séries e o Bingers marcam as datas às sextas (1x10 na sexta-feira, 4 de dezembro de 2026); o 1x11 sai no domingo, 6 de dezembro de 2026, e o final da temporada (1x12) no domingo, 13 de dezembro de 2026. Não é final de temporada nem de série": {
      "hash": "1",
-     "desde": "2026-11-22T05:38-03:00"
+     "desde": "2026-11-29T05:40-03:00"
     }
    }
   },
   "lancamentos|O Instituto": {
-   "hash": "cbbf7dda8c5fbf4f",
-   "desde": "2026-11-22T05:38-03:00",
+   "hash": "b675f0feddefd689",
+   "desde": "2026-11-29T05:40-03:00",
    "campos": {
     "nome": {
      "hash": "431bbe6e81675e5a",
@@ -2178,108 +2178,32 @@
      "desde": "2026-11-15T05:32-03:00"
     },
     "episodios": {
-     "hash": "8c0c5b183630a780",
-     "desde": "2026-11-22T05:38-03:00"
+     "hash": "e44c92aff5dee07d",
+     "desde": "2026-11-29T05:40-03:00"
     },
     "progresso": {
-     "hash": "50f9b5b0f749313a",
-     "desde": "2026-11-22T05:38-03:00"
+     "hash": "0ead36e6aa61c418",
+     "desde": "2026-11-29T05:40-03:00"
     },
     "titulo_pt_nota": {
-     "hash": "9acf4c7ef845c8e2",
-     "desde": "2026-11-22T05:38-03:00"
+     "hash": "39581fd4b85c3510",
+     "desde": "2026-11-29T05:40-03:00"
     },
     "transmissao": {
      "hash": "295323f7e3d823b0",
      "desde": "2026-11-15T05:32-03:00"
     },
     "brasil": {
-     "hash": "866ff4d2b9edde89",
-     "desde": "2026-11-15T05:32-03:00"
+     "hash": "025679f84499e885",
+     "desde": "2026-11-29T05:40-03:00"
     },
     "duracao": {
      "hash": "465d9e1d17ada73d",
      "desde": "2026-11-15T05:32-03:00"
     },
-    "notas:Semanal aos domingos; o 2x04 (\"Truth and Consequences\" / \"Verdade e Consequências\") sai no domingo, 29 de novembro de 2026, e o final da temporada (2x08, \"The Other Side\" / \"O Outro Lado\") no domingo, 27 de dezembro de 2026. Nomes em português não divulgados (tradução própria). Não é final de temporada nem de série": {
+    "notas:O 2x03 ainda não foi visto (10/12). Semanal aos domingos; o 2x05 (\"The Scraper\") sai no domingo, 6 de dezembro de 2026, e o final da temporada (2x08, \"The Other Side\" / \"O Outro Lado\") no domingo, 27 de dezembro de 2026. Nomes em português não divulgados (tradução própria). Não é final de temporada nem de série": {
      "hash": "1",
-     "desde": "2026-11-22T05:38-03:00"
-    }
-   }
-  },
-  "episodio_hoje|Dragon Ball Super: Beerus": {
-   "hash": "8cccad1dca2fee2e",
-   "desde": "2026-11-22T05:38-03:00",
-   "campos": {
-    "nome": {
-     "hash": "af6533b8671afb89",
-     "desde": "2026-11-15T05:32-03:00"
-    },
-    "nome_original": {
-     "hash": "2be88ca4242c76e8",
-     "desde": "2026-11-15T05:32-03:00"
-    },
-    "status": {
-     "hash": "6045bfc7dbf0dcb4",
-     "desde": "2026-11-15T05:32-03:00"
-    },
-    "progresso": {
-     "hash": "372e771c6e5bf2e1",
-     "desde": "2026-11-22T05:38-03:00"
-    },
-    "proximo": {
-     "hash": "557aeb1e7caa8dea",
-     "desde": "2026-11-22T05:38-03:00"
-    },
-    "transmissao": {
-     "hash": "030a265e5d0ec699",
-     "desde": "2026-11-15T05:32-03:00"
-    },
-    "brasil": {
-     "hash": "de6709b14e763869",
-     "desde": "2026-11-15T05:32-03:00"
-    },
-    "notas:O Banco de Séries conta 7 episódios por enquanto; a série tem 19. Abre a saga do Freeza Dourado; não é final de temporada nem de série. Nome em português não divulgado (tradução própria)": {
-     "hash": "1",
-     "desde": "2026-11-22T05:38-03:00"
-    }
-   }
-  },
-  "episodio_hoje|O Instituto": {
-   "hash": "b1240dda63bd5212",
-   "desde": "2026-11-22T05:38-03:00",
-   "campos": {
-    "nome": {
-     "hash": "431bbe6e81675e5a",
-     "desde": "2026-11-15T05:32-03:00"
-    },
-    "nome_original": {
-     "hash": "e91ae47023f9f183",
-     "desde": "2026-11-15T05:32-03:00"
-    },
-    "status": {
-     "hash": "6045bfc7dbf0dcb4",
-     "desde": "2026-11-15T05:32-03:00"
-    },
-    "progresso": {
-     "hash": "87343109092b1cb6",
-     "desde": "2026-11-22T05:38-03:00"
-    },
-    "proximo": {
-     "hash": "6524e9d65eb55b82",
-     "desde": "2026-11-22T05:38-03:00"
-    },
-    "transmissao": {
-     "hash": "195ca4aecbdb5cbd",
-     "desde": "2026-11-15T05:32-03:00"
-    },
-    "brasil": {
-     "hash": "866ff4d2b9edde89",
-     "desde": "2026-11-15T05:32-03:00"
-    },
-    "notas:T2: 2/8 visto (2x02 \"The Sanctuary\" visto em 20/11/2026). Nome em português não divulgado (tradução própria). Não é final de temporada nem de série": {
-     "hash": "1",
-     "desde": "2026-11-22T05:38-03:00"
+     "desde": "2026-11-29T05:40-03:00"
     }
    }
   },
@@ -2602,8 +2526,8 @@
    }
   },
   "episodio_recente|Awkwafina - A Cozinheira Improvável": {
-   "hash": "c516fe25dd25e455",
-   "desde": "2026-11-28T14:08-03:00",
+   "hash": "aba7a70adfd8da58",
+   "desde": "2026-11-29T05:40-03:00",
    "campos": {
     "nome": {
      "hash": "c91926cfb4199386",
@@ -2626,46 +2550,12 @@
      "desde": "2026-11-28T05:43-03:00"
     },
     "brasil": {
-     "hash": "8f8d380d45a7fb5f",
-     "desde": "2026-11-28T14:08-03:00"
+     "hash": "6490083d8573437f",
+     "desde": "2026-11-29T05:40-03:00"
     },
     "notas:\"Nora Aprende a Servir\" é o título oficial. O 1x04 \"Tiki no Havaí\" foi visto em 23/11/2026. 8 episódios; o 1x06 (\"Nora Cria o Cardápio\", \"Nora Designs Her Menu\", tradução própria) sai na sexta-feira, 4 de dezembro de 2026 (TVmaze), e o final da temporada (1x08, \"Inauguração\") na sexta-feira, 18 de dezembro de 2026. Não é final de temporada nem de série": {
      "hash": "1",
      "desde": "2026-11-28T05:43-03:00"
-    }
-   }
-  },
-  "episodio_recente|Terra da Máfia": {
-   "hash": "62703e45a115498b",
-   "desde": "2026-11-22T05:38-03:00",
-   "campos": {
-    "nome": {
-     "hash": "7762b5efab348535",
-     "desde": "2026-11-21T05:41-03:00"
-    },
-    "nome_original": {
-     "hash": "c4873e62b3b23b3d",
-     "desde": "2026-11-21T05:41-03:00"
-    },
-    "status": {
-     "hash": "6045bfc7dbf0dcb4",
-     "desde": "2026-11-21T05:41-03:00"
-    },
-    "progresso": {
-     "hash": "4238a6a88a1d22dd",
-     "desde": "2026-11-21T05:41-03:00"
-    },
-    "proximo": {
-     "hash": "407db22ca7796dcd",
-     "desde": "2026-11-21T05:41-03:00"
-    },
-    "brasil": {
-     "hash": "f18e1f1942ec4bc9",
-     "desde": "2026-11-22T05:38-03:00"
-    },
-    "notas:⚠️ Episódio final da 2ª temporada (série renovada para a 3ª, já em produção, ainda sem data). Não é final de série. Nome em português ainda não divulgado (tradução própria)": {
-     "hash": "1",
-     "desde": "2026-11-21T05:41-03:00"
     }
    }
   },
@@ -3014,8 +2904,8 @@
    }
   },
   "ativas_atrasadas|Dragon Ball Super: Beerus": {
-   "hash": "1dfb814853a09e11",
-   "desde": "2026-11-28T05:43-03:00",
+   "hash": "125aeeaa036eba5b",
+   "desde": "2026-11-29T05:40-03:00",
    "campos": {
     "nome": {
      "hash": "af6533b8671afb89",
@@ -3030,8 +2920,8 @@
      "desde": "2026-11-27T05:34-03:00"
     },
     "progresso": {
-     "hash": "372e771c6e5bf2e1",
-     "desde": "2026-11-27T05:34-03:00"
+     "hash": "8313af5fe2dc9e25",
+     "desde": "2026-11-29T05:40-03:00"
     },
     "proximo": {
      "hash": "d79f1206e26545c7",
@@ -3041,9 +2931,9 @@
      "hash": "311c4e260cda05a2",
      "desde": "2026-11-27T05:34-03:00"
     },
-    "notas:O Banco de Séries conta 7 episódios por enquanto; a série tem 19. Abre a saga do Freeza Dourado; não é final de temporada nem de série. Chegou ao Disney+ na quarta-feira, 25 de novembro de 2026 (Critical Hits e Guia Disney+ Brasil) e à HBO Max na sexta-feira, 27 de novembro de 2026, e chega à Netflix hoje, sábado, 28 de novembro de 2026, à 0h (Critical Hits e Observatório do Cinema); o 1x08 (\"A Vingança de 'F'\", \"Revenge 'F'\", tradução própria) sai amanhã, domingo, 29 de novembro de 2026, às 13h, na Crunchyroll. Nome do 1x07 em português não divulgado (tradução própria)": {
+    "notas:O Banco de Séries conta 8 episódios por enquanto; a série tem 19. Abre a saga do Freeza Dourado; não é final de temporada nem de série. Chegou ao Disney+ na quarta-feira, 25 de novembro de 2026 (Critical Hits e Guia Disney+ Brasil) e à HBO Max na sexta-feira, 27 de novembro de 2026, e à Netflix no sábado, 28 de novembro de 2026 (Critical Hits e Observatório do Cinema); o 1x08 (\"A Vingança de 'F'\", \"Revenge 'F'\", tradução própria) sai hoje, domingo, 29 de novembro de 2026, às 13h, na Crunchyroll (Geekdama). Nome do 1x07 em português não divulgado (tradução própria)": {
      "hash": "1",
-     "desde": "2026-11-28T05:43-03:00"
+     "desde": "2026-11-29T05:40-03:00"
     }
    }
   },
@@ -3082,8 +2972,8 @@
    }
   },
   "ativas_atrasadas|O Instituto": {
-   "hash": "7fff27dabd8c3bf5",
-   "desde": "2026-11-28T05:43-03:00",
+   "hash": "27e14bc667c4acb0",
+   "desde": "2026-11-29T05:40-03:00",
    "campos": {
     "nome": {
      "hash": "431bbe6e81675e5a",
@@ -3098,8 +2988,8 @@
      "desde": "2026-11-27T05:34-03:00"
     },
     "progresso": {
-     "hash": "87343109092b1cb6",
-     "desde": "2026-11-27T05:34-03:00"
+     "hash": "d7ab564899592208",
+     "desde": "2026-11-29T05:40-03:00"
     },
     "proximo": {
      "hash": "e5e0c6cbc74c372a",
@@ -3109,9 +2999,9 @@
      "hash": "edca7b3d0c643ce4",
      "desde": "2026-11-27T05:34-03:00"
     },
-    "notas:T2: 2/8 visto (2x02 \"The Sanctuary\" visto em 20/11/2026). Semanal aos domingos; o 2x04 (\"Truth and Consequences\" / \"Verdade e Consequências\") sai amanhã, domingo, 29 de novembro de 2026 (confirmado pela @mgmplus no X em 25/11), e o final da temporada (2x08, \"The Other Side\" / \"O Outro Lado\") no domingo, 27 de dezembro de 2026. Nomes em português não divulgados (tradução própria). Não é final de temporada nem de série": {
+    "notas:T2: 2/8 visto (2x02 \"The Sanctuary\" visto em 20/11/2026). Semanal aos domingos; o 2x04 (\"Truth and Consequences\" / \"Verdade e Consequências\") sai hoje, domingo, 29 de novembro de 2026 (confirmado pela @mgmplus no X em 25/11), e o final da temporada (2x08, \"The Other Side\" / \"O Outro Lado\") no domingo, 27 de dezembro de 2026. Nomes em português não divulgados (tradução própria). Não é final de temporada nem de série": {
      "hash": "1",
-     "desde": "2026-11-28T05:43-03:00"
+     "desde": "2026-11-29T05:40-03:00"
     }
    }
   },
@@ -3150,8 +3040,8 @@
    }
   },
   "ativas_atrasadas|Segurança Nacional": {
-   "hash": "37fb63624f9cff5c",
-   "desde": "2026-11-28T05:43-03:00",
+   "hash": "f110a17ac3c86552",
+   "desde": "2026-11-29T05:40-03:00",
    "campos": {
     "nome": {
      "hash": "b81472730606c749",
@@ -3177,9 +3067,9 @@
      "hash": "449bd0db05eb74a1",
      "desde": "2026-11-27T13:42-03:00"
     },
-    "notas:Minissérie de 5 episódios. Título oficial no Brasil: \"Segurança Nacional\" (TMDB pt-BR; JWave, Séries em Cena, Folha, CinePOP). Estreia britânica na ITV/ITVX em 27 de abril de 2026. Semanal no MGM+; o 1x02 sai amanhã, domingo, 29 de novembro de 2026 (EUA, 22h ET/PT). Em 28/11 o Banco de Séries passou a contar os 5 episódios (0/5; todos exibidos no Reino Unido em 27 de abril de 2026, segundo o TVmaze); no MGM+ só o 1x01 está no ar. Nome do 1x01 em português não divulgado. Não é final de temporada nem de série (o final da minissérie é o 1x05).": {
+    "notas:Minissérie de 5 episódios. Título oficial no Brasil: \"Segurança Nacional\" (TMDB pt-BR; JWave, Séries em Cena, Folha, CinePOP). Estreia britânica na ITV/ITVX em 27 de abril de 2026. Semanal no MGM+; o 1x02 sai hoje, domingo, 29 de novembro de 2026 (EUA, 22h ET/PT). Desde 28/11 o Banco de Séries passou a contar os 5 episódios (0/5; todos exibidos no Reino Unido em 27 de abril de 2026, segundo o TVmaze); no MGM+ só o 1x01 está no ar. Nome do 1x01 em português não divulgado. Não é final de temporada nem de série (o final da minissérie é o 1x05).": {
      "hash": "1",
-     "desde": "2026-11-28T05:43-03:00"
+     "desde": "2026-11-29T05:40-03:00"
     }
    }
   }

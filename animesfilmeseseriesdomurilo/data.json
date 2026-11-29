@@ -1,11 +1,89 @@
 {
-  "titulo": "📺 Séries — sábado, 28 de novembro de 2026",
-  "atualizado_em": "2026-11-28T21:40-03:00",
+  "titulo": "📺 Séries — domingo, 29 de novembro de 2026",
+  "atualizado_em": "2026-11-29T05:40-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
       "emoji": "🎬",
-      "itens": []
+      "itens": [
+        {
+          "nome": "Dragon Ball Super: Beerus",
+          "nome_original": null,
+          "episodios": "1x08",
+          "progresso": {
+            "texto": "8/19",
+            "vistos": 8,
+            "total": 19
+          },
+          "titulo_pt_nota": "\"A Vingança de 'F'\" (\"Revenge 'F'\", tradução própria; a Crunchyroll ainda não divulgou o nome em português)",
+          "transmissao": "Fuji TV / redes japonesas, hoje (~11h15 de Brasília — horário da TV japonesa, só referência)",
+          "brasil": "Mesmo dia: Crunchyroll, às 13h (legendado), segundo o Geekdama",
+          "notas": [
+            "Segue a saga do Freeza Dourado; não é final de temporada nem de série (19 episódios, até domingo, 14 de fevereiro de 2027). O 1x07 ainda não foi visto. Depois chega ao Disney+ (quarta-feira, 2 de dezembro de 2026), à HBO Max (sexta-feira, 4 de dezembro de 2026) e à Netflix (sábado, 5 de dezembro de 2026), segundo o Geekdama; o 1x09 sai no domingo, 6 de dezembro de 2026, às 13h, na Crunchyroll"
+          ],
+          "duracao": "30 min",
+          "campos_novos": [
+            "episodios",
+            "progresso",
+            "titulo_pt_nota",
+            "brasil",
+            "notas:Segue a saga do Freeza Dourado; não é final de temporada nem de série (19 episódios, até domingo, 14 de fevereiro de 2027). O 1x07 ainda não foi visto. Depois chega ao Disney+ (quarta-feira, 2 de dezembro de 2026), à HBO Max (sexta-feira, 4 de dezembro de 2026) e à Netflix (sábado, 5 de dezembro de 2026), segundo o Geekdama; o 1x09 sai no domingo, 6 de dezembro de 2026, às 13h, na Crunchyroll"
+          ],
+          "novo": true,
+          "novo_ate": "2026-11-30T05:40-03:00"
+        },
+        {
+          "nome": "Overgeared",
+          "nome_original": null,
+          "episodios": "1x10",
+          "progresso": {
+            "texto": "10/12",
+            "vistos": 10,
+            "total": 12
+          },
+          "titulo_pt_nota": "\"Episódio 10\" (nome ainda não divulgado)",
+          "transmissao": "Tokyo MX / redes japonesas, hoje (~11h30 de Brasília)",
+          "brasil": "Mesmo dia: Crunchyroll, às 11h30 (legendado e dublado)",
+          "notas": [
+            "O Banco de Séries e o Bingers marcam as datas às sextas (1x10 na sexta-feira, 4 de dezembro de 2026); o 1x11 sai no domingo, 6 de dezembro de 2026, e o final da temporada (1x12) no domingo, 13 de dezembro de 2026. Não é final de temporada nem de série"
+          ],
+          "duracao": "25 min",
+          "campos_novos": [
+            "episodios",
+            "progresso",
+            "titulo_pt_nota",
+            "notas:O Banco de Séries e o Bingers marcam as datas às sextas (1x10 na sexta-feira, 4 de dezembro de 2026); o 1x11 sai no domingo, 6 de dezembro de 2026, e o final da temporada (1x12) no domingo, 13 de dezembro de 2026. Não é final de temporada nem de série"
+          ],
+          "novo": true,
+          "novo_ate": "2026-11-30T05:40-03:00"
+        },
+        {
+          "nome": "O Instituto",
+          "nome_original": "The Institute",
+          "episodios": "2x04",
+          "progresso": {
+            "texto": "4/8",
+            "vistos": 4,
+            "total": 8
+          },
+          "titulo_pt_nota": "\"Truth and Consequences\" (\"Verdade e Consequências\", tradução própria)",
+          "transmissao": "MGM+ nos EUA, hoje às 23h (21h de Nova York)",
+          "brasil": "MGM+ (canal no Prime Video), hoje, segundo o calendário do Séries em Cena",
+          "notas": [
+            "O 2x03 ainda não foi visto (10/12). Semanal aos domingos; o 2x05 (\"The Scraper\") sai no domingo, 6 de dezembro de 2026, e o final da temporada (2x08, \"The Other Side\" / \"O Outro Lado\") no domingo, 27 de dezembro de 2026. Nomes em português não divulgados (tradução própria). Não é final de temporada nem de série"
+          ],
+          "duracao": "60 min",
+          "campos_novos": [
+            "episodios",
+            "progresso",
+            "titulo_pt_nota",
+            "brasil",
+            "notas:O 2x03 ainda não foi visto (10/12). Semanal aos domingos; o 2x05 (\"The Scraper\") sai no domingo, 6 de dezembro de 2026, e o final da temporada (2x08, \"The Other Side\" / \"O Outro Lado\") no domingo, 27 de dezembro de 2026. Nomes em português não divulgados (tradução própria). Não é final de temporada nem de série"
+          ],
+          "novo": true,
+          "novo_ate": "2026-11-30T05:40-03:00"
+        }
+      ]
     },
     "novidades": {
       "titulo": "Novidades de streaming no Brasil",
@@ -195,6 +273,28 @@
       "emoji": "⏳",
       "itens": [
         {
+          "nome": "12 12 12",
+          "nome_original": null,
+          "status": "🟢",
+          "progresso": {
+            "texto": "3/4",
+            "vistos": 3,
+            "total": 4
+          },
+          "proximo": {
+            "texto": "1x04 - That's How You Make a Boy Baby / É Assim Que Se Faz um Menino",
+            "codigo": "1x04",
+            "titulo_en": "That's How You Make a Boy Baby",
+            "titulo_pt": "É Assim Que Se Faz um Menino",
+            "rotulo": "próximo",
+            "duracao": "48 min"
+          },
+          "brasil": "Apple TV (1x04 no ar desde terça-feira, 24 de novembro de 2026, às 23h; antecipado da sexta-feira por causa do feriado de Ação de Graças nos EUA; a @AppleTV anunciou no X, na terça-feira, 24 de novembro de 2026, às 11h, que o novo episódio estreava \"em 12 horas\")",
+          "notas": [
+            "Título oficial na Apple TV Brasil. 8 episódios no total; o 1x05 (\"Um pelo Dinheiro, Dois pelo Show\", \"One for the Money, Two for the Show\", tradução própria) sai na sexta-feira, 4 de dezembro de 2026 (TVmaze), e o final da temporada (1x08, \"Os Bancos Têm Que Pagar\") na sexta-feira, 25 de dezembro de 2026. Não é final de temporada nem de série"
+          ]
+        },
+        {
           "nome": "9-1-1",
           "nome_original": null,
           "status": "🟢",
@@ -322,9 +422,9 @@
           "nome_original": null,
           "status": "🟢",
           "progresso": {
-            "texto": "6/7",
+            "texto": "6/8",
             "vistos": 6,
-            "total": 7
+            "total": 8
           },
           "proximo": {
             "texto": "1x07 - Resurrection 'F' / A Ressurreição de 'F'",
@@ -336,13 +436,14 @@
           },
           "brasil": "Crunchyroll (1x07 no ar desde domingo, 22 de novembro de 2026, às 13h, legendado)",
           "notas": [
-            "O Banco de Séries conta 7 episódios por enquanto; a série tem 19. Abre a saga do Freeza Dourado; não é final de temporada nem de série. Chegou ao Disney+ na quarta-feira, 25 de novembro de 2026 (Critical Hits e Guia Disney+ Brasil) e à HBO Max na sexta-feira, 27 de novembro de 2026, e chega à Netflix hoje, sábado, 28 de novembro de 2026, à 0h (Critical Hits e Observatório do Cinema); o 1x08 (\"A Vingança de 'F'\", \"Revenge 'F'\", tradução própria) sai amanhã, domingo, 29 de novembro de 2026, às 13h, na Crunchyroll. Nome do 1x07 em português não divulgado (tradução própria)"
+            "O Banco de Séries conta 8 episódios por enquanto; a série tem 19. Abre a saga do Freeza Dourado; não é final de temporada nem de série. Chegou ao Disney+ na quarta-feira, 25 de novembro de 2026 (Critical Hits e Guia Disney+ Brasil) e à HBO Max na sexta-feira, 27 de novembro de 2026, e à Netflix no sábado, 28 de novembro de 2026 (Critical Hits e Observatório do Cinema); o 1x08 (\"A Vingança de 'F'\", \"Revenge 'F'\", tradução própria) sai hoje, domingo, 29 de novembro de 2026, às 13h, na Crunchyroll (Geekdama). Nome do 1x07 em português não divulgado (tradução própria)"
           ],
           "campos_novos": [
-            "notas:O Banco de Séries conta 7 episódios por enquanto; a série tem 19. Abre a saga do Freeza Dourado; não é final de temporada nem de série. Chegou ao Disney+ na quarta-feira, 25 de novembro de 2026 (Critical Hits e Guia Disney+ Brasil) e à HBO Max na sexta-feira, 27 de novembro de 2026, e chega à Netflix hoje, sábado, 28 de novembro de 2026, à 0h (Critical Hits e Observatório do Cinema); o 1x08 (\"A Vingança de 'F'\", \"Revenge 'F'\", tradução própria) sai amanhã, domingo, 29 de novembro de 2026, às 13h, na Crunchyroll. Nome do 1x07 em português não divulgado (tradução própria)"
+            "progresso",
+            "notas:O Banco de Séries conta 8 episódios por enquanto; a série tem 19. Abre a saga do Freeza Dourado; não é final de temporada nem de série. Chegou ao Disney+ na quarta-feira, 25 de novembro de 2026 (Critical Hits e Guia Disney+ Brasil) e à HBO Max na sexta-feira, 27 de novembro de 2026, e à Netflix no sábado, 28 de novembro de 2026 (Critical Hits e Observatório do Cinema); o 1x08 (\"A Vingança de 'F'\", \"Revenge 'F'\", tradução própria) sai hoje, domingo, 29 de novembro de 2026, às 13h, na Crunchyroll (Geekdama). Nome do 1x07 em português não divulgado (tradução própria)"
           ],
           "novo": true,
-          "novo_ate": "2026-11-29T05:43-03:00"
+          "novo_ate": "2026-11-30T05:40-03:00"
         },
         {
           "nome": "Grey's Anatomy",
@@ -470,14 +571,14 @@
           },
           "brasil": "MGM+ (canal no Prime Video; também canal na Apple TV), 1x01 no ar desde domingo, 22 de novembro de 2026 (horário no Brasil não divulgado; nos EUA, domingo às 22h ET/PT)",
           "notas": [
-            "Minissérie de 5 episódios. Título oficial no Brasil: \"Segurança Nacional\" (TMDB pt-BR; JWave, Séries em Cena, Folha, CinePOP). Estreia britânica na ITV/ITVX em 27 de abril de 2026. Semanal no MGM+; o 1x02 sai amanhã, domingo, 29 de novembro de 2026 (EUA, 22h ET/PT). Em 28/11 o Banco de Séries passou a contar os 5 episódios (0/5; todos exibidos no Reino Unido em 27 de abril de 2026, segundo o TVmaze); no MGM+ só o 1x01 está no ar. Nome do 1x01 em português não divulgado. Não é final de temporada nem de série (o final da minissérie é o 1x05)."
+            "Minissérie de 5 episódios. Título oficial no Brasil: \"Segurança Nacional\" (TMDB pt-BR; JWave, Séries em Cena, Folha, CinePOP). Estreia britânica na ITV/ITVX em 27 de abril de 2026. Semanal no MGM+; o 1x02 sai hoje, domingo, 29 de novembro de 2026 (EUA, 22h ET/PT). Desde 28/11 o Banco de Séries passou a contar os 5 episódios (0/5; todos exibidos no Reino Unido em 27 de abril de 2026, segundo o TVmaze); no MGM+ só o 1x01 está no ar. Nome do 1x01 em português não divulgado. Não é final de temporada nem de série (o final da minissérie é o 1x05)."
           ],
           "campos_novos": [
             "progresso",
-            "notas:Minissérie de 5 episódios. Título oficial no Brasil: \"Segurança Nacional\" (TMDB pt-BR; JWave, Séries em Cena, Folha, CinePOP). Estreia britânica na ITV/ITVX em 27 de abril de 2026. Semanal no MGM+; o 1x02 sai amanhã, domingo, 29 de novembro de 2026 (EUA, 22h ET/PT). Em 28/11 o Banco de Séries passou a contar os 5 episódios (0/5; todos exibidos no Reino Unido em 27 de abril de 2026, segundo o TVmaze); no MGM+ só o 1x01 está no ar. Nome do 1x01 em português não divulgado. Não é final de temporada nem de série (o final da minissérie é o 1x05)."
+            "notas:Minissérie de 5 episódios. Título oficial no Brasil: \"Segurança Nacional\" (TMDB pt-BR; JWave, Séries em Cena, Folha, CinePOP). Estreia britânica na ITV/ITVX em 27 de abril de 2026. Semanal no MGM+; o 1x02 sai hoje, domingo, 29 de novembro de 2026 (EUA, 22h ET/PT). Desde 28/11 o Banco de Séries passou a contar os 5 episódios (0/5; todos exibidos no Reino Unido em 27 de abril de 2026, segundo o TVmaze); no MGM+ só o 1x01 está no ar. Nome do 1x01 em português não divulgado. Não é final de temporada nem de série (o final da minissérie é o 1x05)."
           ],
           "novo": true,
-          "novo_ate": "2026-11-29T05:43-03:00"
+          "novo_ate": "2026-11-30T05:40-03:00"
         },
         {
           "nome": "St. Denis Medical",
@@ -528,9 +629,9 @@
           "nome_original": "The Institute",
           "status": "🟢",
           "progresso": {
-            "texto": "10/11",
+            "texto": "10/12",
             "vistos": 10,
-            "total": 11
+            "total": 12
           },
           "proximo": {
             "texto": "2x03 - Double Cross / Traição",
@@ -542,13 +643,14 @@
           },
           "brasil": "MGM+ (canal no Prime Video), no ar desde domingo, 22 de novembro de 2026, às 5h, segundo o Séries em Cena",
           "notas": [
-            "T2: 2/8 visto (2x02 \"The Sanctuary\" visto em 20/11/2026). Semanal aos domingos; o 2x04 (\"Truth and Consequences\" / \"Verdade e Consequências\") sai amanhã, domingo, 29 de novembro de 2026 (confirmado pela @mgmplus no X em 25/11), e o final da temporada (2x08, \"The Other Side\" / \"O Outro Lado\") no domingo, 27 de dezembro de 2026. Nomes em português não divulgados (tradução própria). Não é final de temporada nem de série"
+            "T2: 2/8 visto (2x02 \"The Sanctuary\" visto em 20/11/2026). Semanal aos domingos; o 2x04 (\"Truth and Consequences\" / \"Verdade e Consequências\") sai hoje, domingo, 29 de novembro de 2026 (confirmado pela @mgmplus no X em 25/11), e o final da temporada (2x08, \"The Other Side\" / \"O Outro Lado\") no domingo, 27 de dezembro de 2026. Nomes em português não divulgados (tradução própria). Não é final de temporada nem de série"
           ],
           "campos_novos": [
-            "notas:T2: 2/8 visto (2x02 \"The Sanctuary\" visto em 20/11/2026). Semanal aos domingos; o 2x04 (\"Truth and Consequences\" / \"Verdade e Consequências\") sai amanhã, domingo, 29 de novembro de 2026 (confirmado pela @mgmplus no X em 25/11), e o final da temporada (2x08, \"The Other Side\" / \"O Outro Lado\") no domingo, 27 de dezembro de 2026. Nomes em português não divulgados (tradução própria). Não é final de temporada nem de série"
+            "progresso",
+            "notas:T2: 2/8 visto (2x02 \"The Sanctuary\" visto em 20/11/2026). Semanal aos domingos; o 2x04 (\"Truth and Consequences\" / \"Verdade e Consequências\") sai hoje, domingo, 29 de novembro de 2026 (confirmado pela @mgmplus no X em 25/11), e o final da temporada (2x08, \"The Other Side\" / \"O Outro Lado\") no domingo, 27 de dezembro de 2026. Nomes em português não divulgados (tradução própria). Não é final de temporada nem de série"
           ],
           "novo": true,
-          "novo_ate": "2026-11-29T05:43-03:00"
+          "novo_ate": "2026-11-30T05:40-03:00"
         },
         {
           "nome": "O Senhor dos Anéis: Os Anéis de Poder",
@@ -578,33 +680,6 @@
       "titulo": "Episódio recente",
       "emoji": "📺",
       "itens": [
-        {
-          "nome": "12 12 12",
-          "nome_original": null,
-          "status": "🟢",
-          "progresso": {
-            "texto": "3/4",
-            "vistos": 3,
-            "total": 4
-          },
-          "proximo": {
-            "texto": "1x04 - That's How You Make a Boy Baby / É Assim Que Se Faz um Menino",
-            "codigo": "1x04",
-            "titulo_en": "That's How You Make a Boy Baby",
-            "titulo_pt": "É Assim Que Se Faz um Menino",
-            "rotulo": "próximo",
-            "duracao": "48 min"
-          },
-          "brasil": "Apple TV (1x04 no ar desde quarta-feira, 25 de novembro de 2026, antecipado da sexta por causa do feriado de Ação de Graças nos EUA; a @AppleTV anunciou no X, na terça-feira, 24/11, às 11h, que o episódio estreava \"em 12 horas\", ou seja, na virada para quarta)",
-          "notas": [
-            "Título oficial na Apple TV Brasil. 8 episódios no total; o 1x05 (\"Um pelo Dinheiro, Dois pelo Show\", \"One for the Money, Two for the Show\", tradução própria) sai na sexta-feira, 4 de dezembro de 2026 (TVmaze), e o final da temporada (1x08, \"Os Bancos Têm Que Pagar\") na sexta-feira, 25 de dezembro de 2026. Não é final de temporada nem de série"
-          ],
-          "campos_novos": [
-            "brasil"
-          ],
-          "novo": true,
-          "novo_ate": "2026-11-29T14:08-03:00"
-        },
         {
           "nome": "Tudo É Justo",
           "nome_original": "All's Fair",
@@ -649,7 +724,7 @@
             "rotulo": "próximo",
             "duracao": "33 min"
           },
-          "brasil": "Apple TV (1x05 no ar desde quarta-feira, 25 de novembro de 2026, antecipado da sexta por causa do feriado de Ação de Graças nos EUA, segundo o @PortalAppleTV; o Banco de Séries e o Bingers dão sexta-feira, 27/11, mas vale o streaming)",
+          "brasil": "Apple TV (1x05 no ar desde sexta-feira, 27 de novembro de 2026, segundo o Banco de Séries e o Bingers; o TVmaze dá quarta-feira, 25 de novembro de 2026, antecipado pelo feriado de Ação de Graças nos EUA)",
           "notas": [
             "\"Nora Aprende a Servir\" é o título oficial. O 1x04 \"Tiki no Havaí\" foi visto em 23/11/2026. 8 episódios; o 1x06 (\"Nora Cria o Cardápio\", \"Nora Designs Her Menu\", tradução própria) sai na sexta-feira, 4 de dezembro de 2026 (TVmaze), e o final da temporada (1x08, \"Inauguração\") na sexta-feira, 18 de dezembro de 2026. Não é final de temporada nem de série"
           ],
@@ -661,7 +736,7 @@
             "notas:\"Nora Aprende a Servir\" é o título oficial. O 1x04 \"Tiki no Havaí\" foi visto em 23/11/2026. 8 episódios; o 1x06 (\"Nora Cria o Cardápio\", \"Nora Designs Her Menu\", tradução própria) sai na sexta-feira, 4 de dezembro de 2026 (TVmaze), e o final da temporada (1x08, \"Inauguração\") na sexta-feira, 18 de dezembro de 2026. Não é final de temporada nem de série"
           ],
           "novo": true,
-          "novo_ate": "2026-11-29T14:08-03:00"
+          "novo_ate": "2026-11-30T05:40-03:00"
         },
         {
           "nome": "Delegado",
@@ -680,7 +755,7 @@
             "rotulo": "próximo",
             "duracao": "35 min"
           },
-          "brasil": "Globoplay (1x05 no ar desde sexta-feira, 27 de novembro de 2026, segundo o Maratonr); no Canal Brasil saiu ontem, às 22h, com reprises hoje, sábado, 28/11, às 19h, e no domingo, 29/11, às 20h (O Universo da TV e meuguia.tv)",
+          "brasil": "Globoplay (1x05 no ar desde sexta-feira, 27 de novembro de 2026, segundo o Maratonr); no Canal Brasil saiu na sexta-feira, 27/11, às 22h, com reprises no sábado, 28/11, às 19h, e hoje, domingo, 29/11, às 20h (O Universo da TV e meuguia.tv)",
           "notas": [
             "Título oficial (série brasileira). O 1x04 \"Velhos Amigos\" foi visto em 24/11/2026. O 1x06 (\"Tempo que Corre, Verdade que Foge\") sai na sexta-feira, 4 de dezembro de 2026, e o final da temporada (1x07, \"Cair pra Cima\") na sexta-feira, 11 de dezembro de 2026. Não é final de temporada nem de série"
           ],
@@ -691,7 +766,7 @@
             "notas:Título oficial (série brasileira). O 1x04 \"Velhos Amigos\" foi visto em 24/11/2026. O 1x06 (\"Tempo que Corre, Verdade que Foge\") sai na sexta-feira, 4 de dezembro de 2026, e o final da temporada (1x07, \"Cair pra Cima\") na sexta-feira, 11 de dezembro de 2026. Não é final de temporada nem de série"
           ],
           "novo": true,
-          "novo_ate": "2026-11-29T05:43-03:00"
+          "novo_ate": "2026-11-30T05:40-03:00"
         },
         {
           "nome": "Noturno",
@@ -987,7 +1062,7 @@
             "rotulo": "Aluguel e compra",
             "valor": null,
             "notas": [
-              "Conferido em 28/11/2026 na Apple TV Brasil (API UTS) e no amazon.com.br. Digital nos EUA: terça-feira, 8 de dezembro de 2026 (data de fora, só referência; CBR, via O Vício, Melhor do Cinema e Antihype, e @Boxreport no X, 23/11). No Brasil a Warner ainda não divulgou data; a Claro tv+ também não lista o filme"
+              "Conferido em 29/11/2026 na Apple TV Brasil (API UTS) e no amazon.com.br. Digital nos EUA: terça-feira, 8 de dezembro de 2026 (data de fora, só referência; CBR, via O Vício, Melhor do Cinema e Antihype, e @Boxreport no X, 23/11). No Brasil a Warner ainda não divulgou data; a Claro tv+ também não lista o filme"
             ],
             "linhas": [
               {
@@ -1034,13 +1109,13 @@
             "fonte_url": "https://tv.apple.com/br/movie/cara-de-barro/umc.cmc.56mz6mpp2rr4knrdvkv2xinxh",
             "fonte_nome": "Apple TV Brasil e Prime Video Brasil",
             "obs": "26/11/2026: pré-venda reconfirmada nas duas lojas do Brasil. Apple TV BR (API do tv.apple.com, sf=143503): pré-venda R$ 59,90, sem data. Prime Video BR (amazon.com.br): pré-venda R$ 59,90, data não divulgada. Claro tv+ não lista o filme.",
-            "verificado_em": "2026-11-28"
+            "verificado_em": "2026-11-29"
           },
           "campos_novos": [
             "aluguel_compra"
           ],
           "novo": true,
-          "novo_ate": "2026-11-29T05:43-03:00"
+          "novo_ate": "2026-11-30T05:40-03:00"
         },
         {
           "titulo": "Godzilla Minus Zero",
@@ -1086,7 +1161,7 @@
             "ofertas": [],
             "fonte_url": "https://www.justwatch.com/br/filme/godzilla-minus-zero",
             "fonte_nome": "JustWatch Brasil",
-            "verificado_em": "2026-11-28"
+            "verificado_em": "2026-11-29"
           }
         },
         {
@@ -1148,7 +1223,7 @@
             "ofertas": [],
             "fonte_url": null,
             "fonte_nome": null,
-            "verificado_em": "2026-11-28"
+            "verificado_em": "2026-11-29"
           },
           "campos_novos": [
             "cinema_brasil"
@@ -1202,7 +1277,7 @@
             "ofertas": [],
             "fonte_url": null,
             "fonte_nome": null,
-            "verificado_em": "2026-11-28"
+            "verificado_em": "2026-11-29"
           },
           "campos_novos": [
             "cinema_brasil"
@@ -1305,7 +1380,7 @@
             "fonte_url": "https://itunes.apple.com/lookup?id=6811235064&country=br",
             "fonte_nome": "Apple TV Brasil",
             "obs": "Pré-venda na Apple TV só nos EUA (lançamento digital lá em terça-feira, 8 de dezembro de 2026); o título não existe na loja brasileira",
-            "verificado_em": "2026-11-28"
+            "verificado_em": "2026-11-29"
           }
         },
         {
