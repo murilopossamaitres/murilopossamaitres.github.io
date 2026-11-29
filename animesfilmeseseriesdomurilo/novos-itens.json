@@ -232,7 +232,7 @@
    }
   },
   "ativas_atrasadas|Avatar: Os Sete Refúgios": {
-   "hash": "90c69137781e42c6",
+   "hash": "4bfe9181bde8b40a",
    "desde": "2026-11-07T05:44-03:00",
    "campos": {
     "nome": {
@@ -252,14 +252,14 @@
      "desde": "2026-10-30T05:35-03:00"
     },
     "proximo": {
-     "hash": "9b5edb0e8d8bc288",
+     "hash": "c03c06272bb977bd",
      "desde": "2026-11-07T05:44-03:00"
     },
     "brasil": {
      "hash": "4af60a34e2ce7f14",
      "desde": "2026-10-31T05:49-03:00"
     },
-    "notas:Títulos pt-BR dos eps 1 a 3: \"No horizonte\", \"Na tempestade\", \"A ordem\" (TMDB / Séries em Cena). Eps 4 a 6 no TMDB pt-BR: \"Os sem-rosto\", \"Aquele deixado para trás\", \"A noite dos afligidos\" (não conferido no Paramount+). Eps 7 a 13 ainda sem nome em português (tradução própria)": {
+    "notas:Eps 7 a 13 ainda sem nome em português": {
      "hash": "1",
      "desde": "2026-10-30T05:35-03:00"
     }
@@ -330,7 +330,7 @@
    }
   },
   "ativas_atrasadas|Grey's Anatomy": {
-   "hash": "7bad81846ab9560a",
+   "hash": "7fe3397e903d1f4c",
    "desde": "2026-11-20T05:45-03:00",
    "campos": {
     "nome": {
@@ -350,21 +350,21 @@
      "desde": "2026-11-20T05:45-03:00"
     },
     "proximo": {
-     "hash": "67fcfadae9ccb893",
+     "hash": "2ff2c64e2e189a07",
      "desde": "2026-11-12T23:25-03:00"
     },
     "brasil": {
      "hash": "8d08809cfb4b6521",
      "desde": "2026-10-30T05:35-03:00"
     },
-    "notas:22x08 \"Heavy on Me\" (\"Pesa muito em mim\") visto em 12/11/2026 no Banco de Séries (serieid 5577; nota 8,5, média 8,25), Bingers (nota 4,5) e Bingebase (nota 9, média 8,7). Não é final de temporada nem de série.": {
+    "notas:22x08 EN: \"Heavy on Me\" visto em 12/11/2026 no Banco de Séries (serieid 5577; nota 8,5, média 8,25), Bingers (nota 4,5) e Bingebase (nota 9, média 8,7). Não é final de temporada nem de série.": {
      "hash": "1",
      "desde": "2026-11-12T23:25-03:00"
     }
    }
   },
   "ativas_atrasadas|Kill Jackie": {
-   "hash": "2f3eba4d6d853bb5",
+   "hash": "a3801aaaef9221d6",
    "desde": "2026-11-07T05:44-03:00",
    "campos": {
     "nome": {
@@ -384,7 +384,7 @@
      "desde": "2026-10-22T08:00-03:00"
     },
     "proximo": {
-     "hash": "d1ab090c87514b07",
+     "hash": "5a33606b8b5e0946",
      "desde": "2026-11-07T05:44-03:00"
     },
     "brasil": {
@@ -518,7 +518,7 @@
    }
   },
   "finalizadas_atrasadas|Mila no Multiverso": {
-   "hash": "02696b50e137a8cc",
+   "hash": "6209d1bc87c501ad",
    "desde": "2026-11-07T05:44-03:00",
    "campos": {
     "nome": {
@@ -538,7 +538,7 @@
      "desde": "2026-10-22T08:00-03:00"
     },
     "proximo": {
-     "hash": "3429450940510254",
+     "hash": "359fb516423def79",
      "desde": "2026-11-07T05:44-03:00"
     },
     "brasil": {
@@ -1064,7 +1064,7 @@
    }
   },
   "novidades_sem_data|9-1-1": {
-   "hash": "2ad8af62285895d9",
+   "hash": "3cc9c0cd0763f700",
    "desde": "2026-11-21T05:41-03:00",
    "campos": {
     "nome": {
@@ -1072,17 +1072,17 @@
      "desde": "2026-10-28T00:00-03:00"
     },
     "info": {
-     "hash": "583103547443a1cb",
+     "hash": "6ab5d537a3f401f2",
      "desde": "2026-11-21T05:41-03:00"
     },
     "texto": {
-     "hash": "3633e3fb3f6be85d",
+     "hash": "3d7cb5cd394e265a",
      "desde": "2026-11-21T05:41-03:00"
     }
    }
   },
   "novidades_sem_data|9-1-1: Nashville": {
-   "hash": "625846402bec0d5f",
+   "hash": "1ea95625df9c33da",
    "desde": "2026-11-21T05:41-03:00",
    "campos": {
     "nome": {
@@ -1090,11 +1090,11 @@
      "desde": "2026-10-28T00:00-03:00"
     },
     "info": {
-     "hash": "07aec104d0f75465",
+     "hash": "cce6d3760f6f72b9",
      "desde": "2026-11-21T05:41-03:00"
     },
     "texto": {
-     "hash": "11ad1ce319c08fc2",
+     "hash": "e0ae5b750e63ff3c",
      "desde": "2026-11-21T05:41-03:00"
     }
    }
@@ -1154,7 +1154,7 @@
    }
   },
   "novidades_sem_data|Doc": {
-   "hash": "faf3c92b91e6e18c",
+   "hash": "20635029c1e2d101",
    "desde": "2026-11-26T21:40-03:00",
    "campos": {
     "nome": {
@@ -1162,17 +1162,17 @@
      "desde": "2026-10-28T00:00-03:00"
     },
     "info": {
-     "hash": "d779fc93fcd9ef31",
+     "hash": "d4898f116e508241",
      "desde": "2026-11-26T21:40-03:00"
     },
     "texto": {
-     "hash": "a3f8df3f20bab78b",
+     "hash": "e687129168d6f3b6",
      "desde": "2026-11-26T21:40-03:00"
     }
    }
   },
   "novidades_sem_data|Fire Country": {
-   "hash": "ee35a92dd56646b8",
+   "hash": "44c601d8d8caa8a4",
    "desde": "2026-11-15T05:32-03:00",
    "campos": {
     "nome": {
@@ -1180,17 +1180,17 @@
      "desde": "2026-10-28T00:00-03:00"
     },
     "info": {
-     "hash": "84918e87f6fefc6b",
+     "hash": "3985ae5bedc26870",
      "desde": "2026-11-15T05:32-03:00"
     },
     "texto": {
-     "hash": "a035cfc2796952ba",
+     "hash": "2a4e151910ba81ae",
      "desde": "2026-11-15T05:32-03:00"
     }
    }
   },
   "novidades_sem_data|Grey's Anatomy": {
-   "hash": "22cf639075a30621",
+   "hash": "b52539b8e612e754",
    "desde": "2026-11-22T05:38-03:00",
    "campos": {
     "nome": {
@@ -1198,17 +1198,17 @@
      "desde": "2026-10-28T00:00-03:00"
     },
     "info": {
-     "hash": "488cb3692fceb953",
+     "hash": "cfcdb2ebb240259b",
      "desde": "2026-11-22T05:38-03:00"
     },
     "texto": {
-     "hash": "d20e0562019e927f",
+     "hash": "49c50f0c1c5e06b2",
      "desde": "2026-11-22T05:38-03:00"
     }
    }
   },
   "novidades_sem_data|St. Denis Medical": {
-   "hash": "1a044c47c5a8e056",
+   "hash": "0b6306c236c18789",
    "desde": "2026-11-26T21:40-03:00",
    "campos": {
     "nome": {
@@ -1216,11 +1216,11 @@
      "desde": "2026-10-28T00:00-03:00"
     },
     "info": {
-     "hash": "bd8e806365d99917",
+     "hash": "19efd8fb0ff89f91",
      "desde": "2026-11-26T21:40-03:00"
     },
     "texto": {
-     "hash": "43e24e2a2dad1731",
+     "hash": "8529ffbe61bb7267",
      "desde": "2026-11-26T21:40-03:00"
     }
    }
@@ -1320,7 +1320,7 @@
    }
   },
   "episodio_recente|Noturno": {
-   "hash": "ada8fd13877f456a",
+   "hash": "80431606231cfa4b",
    "desde": "2026-11-27T05:34-03:00",
    "campos": {
     "nome": {
@@ -1347,14 +1347,14 @@
      "hash": "b6faa6145c353f3e",
      "desde": "2026-11-27T05:34-03:00"
     },
-    "notas:\"Conexões\" é o título oficial na Apple TV Brasil. O 1x05 \"Solidão\" foi visto em 25/11/2026. O 1x07 (\"Céus Cinzentos\", tradução própria) sai na sexta-feira, 4 de dezembro de 2026, e o final da temporada (1x10) na sexta-feira, 25 de dezembro de 2026. Não é final de temporada nem de série": {
+    "notas:\"Conexões\" é o título oficial na Apple TV Brasil. O 1x05 \"Solidão\" foi visto em 25/11/2026. O 1x07 (\"Céus cinzentos\") sai na sexta-feira, 4 de dezembro de 2026, e o final da temporada (1x10) na sexta-feira, 25 de dezembro de 2026. Não é final de temporada nem de série": {
      "hash": "1",
      "desde": "2026-11-27T05:34-03:00"
     }
    }
   },
   "episodio_recente|Delegado": {
-   "hash": "175810b465552279",
+   "hash": "ac09a81b0ca88916",
    "desde": "2026-11-29T05:40-03:00",
    "campos": {
     "nome": {
@@ -1374,7 +1374,7 @@
      "desde": "2026-11-28T05:43-03:00"
     },
     "proximo": {
-     "hash": "c26f99a0618c79d5",
+     "hash": "4285069f156d3ca4",
      "desde": "2026-11-28T05:43-03:00"
     },
     "brasil": {
@@ -1406,7 +1406,7 @@
    }
   },
   "ativas_atrasadas|Line of Fire": {
-   "hash": "91fe88b893ade99d",
+   "hash": "2b6013e2d776550d",
    "desde": "2026-11-27T05:34-03:00",
    "campos": {
     "nome": {
@@ -1426,21 +1426,21 @@
      "desde": "2026-11-23T05:34-03:00"
     },
     "proximo": {
-     "hash": "862b798fe6c670b7",
+     "hash": "00c131a0609c0252",
      "desde": "2026-11-22T23:25-03:00"
     },
     "brasil": {
      "hash": "060c20b0132f2a26",
      "desde": "2026-11-27T05:34-03:00"
     },
-    "notas:Título oficial no Brasil: \"Line of Fire\" (a HBO Max não traduziu). Nome do 1x04 em português não divulgado (tradução própria). O 1x03 \"Existem Dois Lobos\" foi visto em 22/11/2026. Nos EUA, o 1x09 (\"Vista Grossa\", tradução própria) saiu na terça-feira, 24 de novembro de 2026, à 0h (NBC), e, depois de uma pausa, o 1x10 (\"Contagem Regressiva\", tradução própria) sai na terça-feira, 5 de janeiro de 2027, à 0h. Não é final de temporada nem de série": {
+    "notas:Título oficial no Brasil: \"Line of Fire\" (a HBO Max não traduziu). O 1x03 \"Existem Dois Lobos\" foi visto em 22/11/2026. Nos EUA, o 1x09 saiu na terça-feira, 24 de novembro de 2026, à 0h (NBC), e, depois de uma pausa, o 1x10 sai na terça-feira, 5 de janeiro de 2027, à 0h. Não é final de temporada nem de série": {
      "hash": "1",
      "desde": "2026-11-27T05:34-03:00"
     }
    }
   },
   "ativas_atrasadas|St. Denis Medical": {
-   "hash": "10d15dec24b1e783",
+   "hash": "f85d26b93b2d86b0",
    "desde": "2026-11-26T21:40-03:00",
    "campos": {
     "nome": {
@@ -1460,14 +1460,14 @@
      "desde": "2026-11-23T05:34-03:00"
     },
     "proximo": {
-     "hash": "c74ffda3cbdc7f68",
+     "hash": "4e8ab0579ea2ea55",
      "desde": "2026-11-03T05:47-03:00"
     },
     "brasil": {
      "hash": "35b914547442eeab",
      "desde": "2026-11-03T05:47-03:00"
     },
-    "notas:Nome do 3x01 em português não divulgado (tradução própria). O 3x03 (\"E Aí, St. D!\") saiu nos EUA na segunda-feira, 16 de novembro de 2026, às 22h (NBC); o 3x04 (\"O Aroma Inebriante do Amor Verdadeiro\") saiu na segunda-feira, 23 de novembro de 2026, às 22h, e, depois de uma pausa, o 3x05 (\"Hand of Gold\" / \"Mão de Ouro\", tradução própria) sai na segunda-feira, 7 de dezembro de 2026, às 22h. O Banco de Séries já conta 40 episódios": {
+    "notas:Nome do 3x01 em português não divulgado. O 3x03 saiu nos EUA na segunda-feira, 16 de novembro de 2026, às 22h (NBC); o 3x04 saiu na segunda-feira, 23 de novembro de 2026, às 22h, e, depois de uma pausa, o 3x05 (EN: \"Hand of Gold\") sai na segunda-feira, 7 de dezembro de 2026, às 22h. O Banco de Séries já conta 40 episódios": {
      "hash": "1",
      "desde": "2026-11-26T21:40-03:00"
     }
@@ -1634,7 +1634,7 @@
    }
   },
   "ativas_atrasadas|De Mal a Pior": {
-   "hash": "a000ba927f99ba7e",
+   "hash": "13f36719abda49eb",
    "desde": "2026-11-09T05:43-03:00",
    "campos": {
     "nome": {
@@ -1654,7 +1654,7 @@
      "desde": "2026-11-06T05:47-03:00"
     },
     "proximo": {
-     "hash": "8bb81e1830f4e806",
+     "hash": "9c526168350bfde5",
      "desde": "2026-11-07T05:44-03:00"
     },
     "brasil": {
@@ -1744,7 +1744,7 @@
    }
   },
   "finalizadas_atrasadas|Dance in the Vampire Bund": {
-   "hash": "b21b6e625a200f44",
+   "hash": "a042fdd9c4bb41c4",
    "desde": "2026-11-16T05:40-03:00",
    "campos": {
     "nome": {
@@ -1764,22 +1764,22 @@
      "desde": "2026-11-15T21:28-03:00"
     },
     "proximo": {
-     "hash": "0c8ca275dd25d8f0",
+     "hash": "7af3c4b1dc429443",
      "desde": "2026-11-16T05:40-03:00"
     },
     "brasil": {
      "hash": "7a97f279fb08c6e6",
      "desde": "2026-11-07T17:24-03:00"
     },
-    "notas:1x01 \"A Morte Convida Para Dançar\" visto em 07/11/2026 no Banco de Séries (serieid 8606; nota 8), Bingers (4 estrelas) e Bingebase (nota 6). Não é final de temporada nem de série.": {
-     "hash": "1",
-     "desde": "2026-11-07T17:24-03:00"
-    },
     "notas:Anime de 2010, estúdio Shaft. Série encerrada, 1 temporada com 12 episódios; 10 pendentes.": {
      "hash": "1",
      "desde": "2026-11-15T21:28-03:00"
     },
-    "notas:1x02 \"Howling\" / \"Grito de Horror\" visto em 15/11/2026 às 21h28 (America/Sao_Paulo), Banco de Séries serieid 8606 nota 8 (média 7,73), Bingers 4 estrelas. Bingebase ainda não marcado (Cloudflare). Não é final de temporada nem de série. Nome do 1x03 em português não divulgado (tradução própria)": {
+    "notas:1x01 \"A Morte Convida Para Dançar\" visto em 07/11/2026 no Banco de Séries (serieid 8606; nota 8), Bingers (4 estrelas) e Bingebase (nota 6). Não é final de temporada nem de série.": {
+     "hash": "1",
+     "desde": "2026-11-07T17:24-03:00"
+    },
+    "notas:1x02 EN: \"Howling\" visto em 15/11/2026 às 21h28 (America/Sao_Paulo), Banco de Séries serieid 8606 nota 8 (média 7,73), Bingers 4 estrelas. Bingebase ainda não marcado (Cloudflare). Não é final de temporada nem de série. Nome do 1x03 em português não divulgado": {
      "hash": "1",
      "desde": "2026-11-16T05:40-03:00"
     }
@@ -2082,7 +2082,7 @@
    }
   },
   "lancamentos|Dragon Ball Super: Beerus": {
-   "hash": "6e118e2f72d0a3f0",
+   "hash": "19052b21437c3bb9",
    "desde": "2026-11-29T05:40-03:00",
    "campos": {
     "nome": {
@@ -2102,7 +2102,7 @@
      "desde": "2026-11-29T05:40-03:00"
     },
     "titulo_pt_nota": {
-     "hash": "b40cb109bc040219",
+     "hash": "a0cd9ae40ceae31f",
      "desde": "2026-11-29T05:40-03:00"
     },
     "transmissao": {
@@ -2166,7 +2166,7 @@
    }
   },
   "lancamentos|O Instituto": {
-   "hash": "b675f0feddefd689",
+   "hash": "29aa6964b8c13619",
    "desde": "2026-11-29T05:40-03:00",
    "campos": {
     "nome": {
@@ -2186,7 +2186,7 @@
      "desde": "2026-11-29T05:40-03:00"
     },
     "titulo_pt_nota": {
-     "hash": "39581fd4b85c3510",
+     "hash": "c8079cbce48c4365",
      "desde": "2026-11-29T05:40-03:00"
     },
     "transmissao": {
@@ -2201,7 +2201,7 @@
      "hash": "465d9e1d17ada73d",
      "desde": "2026-11-15T05:32-03:00"
     },
-    "notas:O 2x03 ainda não foi visto (10/12). Semanal aos domingos; o 2x05 (\"The Scraper\") sai no domingo, 6 de dezembro de 2026, e o final da temporada (2x08, \"The Other Side\" / \"O Outro Lado\") no domingo, 27 de dezembro de 2026. Nomes em português não divulgados (tradução própria). Não é final de temporada nem de série": {
+    "notas:O 2x03 ainda não foi visto (10/12). Semanal aos domingos; o 2x05 (\"The Scraper\") sai no domingo, 6 de dezembro de 2026, e o final da temporada (2x08, EN: \"The Other Side\") no domingo, 27 de dezembro de 2026. Nomes em português não divulgados. Não é final de temporada nem de série": {
      "hash": "1",
      "desde": "2026-11-29T05:40-03:00"
     }
@@ -2310,7 +2310,7 @@
    }
   },
   "episodio_recente|Tudo É Justo": {
-   "hash": "34356bdecf77fa7d",
+   "hash": "c543962215879794",
    "desde": "2026-11-28T05:43-03:00",
    "campos": {
     "nome": {
@@ -2330,14 +2330,14 @@
      "desde": "2026-11-27T05:34-03:00"
     },
     "proximo": {
-     "hash": "5235ffd7d2c920cf",
+     "hash": "b08a03c89f8944dd",
      "desde": "2026-11-28T05:43-03:00"
     },
     "brasil": {
      "hash": "df3e542293131659",
      "desde": "2026-11-27T05:34-03:00"
     },
-    "notas:Nome em português ainda não divulgado (tradução própria). O 2x05 \"Liberty Sem Amarras\" foi visto em 25/11/2026. O 2x07 (\"Inimigas Íntimas\", \"Frenemies\", tradução própria) sai na quarta-feira, 2 de dezembro de 2026, segundo o Guia Disney+ Brasil e a Exame; a Oficina da Net (lista da semana, 23/11) listou o 2x06 e o 2x07 em 25/11, sem confirmação de que o 2x07 tenha entrado; em 27/11 o Banco de Séries passou a contar 16 episódios (inclui o 2x07), e o Bingers segue com o próximo 2x06. O final da temporada (2x08, \"Acidente de Carr\", \"Carr Crash\", tradução própria) é na quarta-feira, 2 de dezembro de 2026 (Bingebase: 09/12). Não é final de temporada nem de série": {
+    "notas:Nome em português ainda não divulgado. O 2x05 \"Liberty Sem Amarras\" foi visto em 25/11/2026. O 2x07 (EN: \"Frenemies\") sai na quarta-feira, 2 de dezembro de 2026, segundo o Guia Disney+ Brasil e a Exame; a Oficina da Net (lista da semana, 23/11) listou o 2x06 e o 2x07 em 25/11, sem confirmação de que o 2x07 tenha entrado; em 27/11 o Banco de Séries passou a contar 16 episódios (inclui o 2x07), e o Bingers segue com o próximo 2x06. O final da temporada (2x08, EN: \"Carr Crash\") é na quarta-feira, 2 de dezembro de 2026 (Bingebase: 09/12). Não é final de temporada nem de série": {
      "hash": "1",
      "desde": "2026-11-27T05:34-03:00"
     }
@@ -2526,7 +2526,7 @@
    }
   },
   "episodio_recente|Awkwafina - A Cozinheira Improvável": {
-   "hash": "aba7a70adfd8da58",
+   "hash": "98728391dd59790c",
    "desde": "2026-11-29T05:40-03:00",
    "campos": {
     "nome": {
@@ -2546,14 +2546,14 @@
      "desde": "2026-11-28T05:43-03:00"
     },
     "proximo": {
-     "hash": "f95b8374cc5058e4",
+     "hash": "cde5bbe03d10603b",
      "desde": "2026-11-28T05:43-03:00"
     },
     "brasil": {
      "hash": "6490083d8573437f",
      "desde": "2026-11-29T05:40-03:00"
     },
-    "notas:\"Nora Aprende a Servir\" é o título oficial. O 1x04 \"Tiki no Havaí\" foi visto em 23/11/2026. 8 episódios; o 1x06 (\"Nora Cria o Cardápio\", \"Nora Designs Her Menu\", tradução própria) sai na sexta-feira, 4 de dezembro de 2026 (TVmaze), e o final da temporada (1x08, \"Inauguração\") na sexta-feira, 18 de dezembro de 2026. Não é final de temporada nem de série": {
+    "notas:\"Nora Aprende a Servir\" é o título oficial. O 1x04 \"Tiki no Havaí\" foi visto em 23/11/2026. 8 episódios; o 1x06 (\"Nora define o cardápio\") sai na sexta-feira, 4 de dezembro de 2026 (TVmaze), e o final da temporada (1x08, \"Inauguração\") na sexta-feira, 18 de dezembro de 2026. Não é final de temporada nem de série": {
      "hash": "1",
      "desde": "2026-11-28T05:43-03:00"
     }
@@ -2764,7 +2764,7 @@
    }
   },
   "finalizadas_atrasadas|Blade Runner 2099": {
-   "hash": "35e4ebbb2571d0a3",
+   "hash": "c5bf4b20a6d97eba",
    "desde": "2026-11-25T21:40-03:00",
    "campos": {
     "nome": {
@@ -2784,14 +2784,14 @@
      "desde": "2026-11-25T21:40-03:00"
     },
     "proximo": {
-     "hash": "478516078098105f",
+     "hash": "1a2b79522aede0cf",
      "desde": "2026-11-25T21:40-03:00"
     },
     "brasil": {
      "hash": "7099730536371eab",
      "desde": "2026-11-25T21:40-03:00"
     },
-    "notas:Título oficial no Brasil: \"Blade Runner 2099\" (TMDB pt-BR e Prime Video Brasil). Minissérie (encerrada; todos os episódios lançados juntos). Nomes dos episódios em português não divulgados (tradução própria)": {
+    "notas:Título oficial no Brasil: \"Blade Runner 2099\" (TMDB pt-BR e Prime Video Brasil). Minissérie (encerrada; todos os episódios lançados juntos).": {
      "hash": "1",
      "desde": "2026-11-25T21:40-03:00"
     }
@@ -2832,7 +2832,7 @@
    }
   },
   "ativas_atrasadas|12 12 12": {
-   "hash": "ccbf628c58d7cf3b",
+   "hash": "e5c888dba8652ab9",
    "desde": "2026-11-26T21:40-03:00",
    "campos": {
     "nome": {
@@ -2852,14 +2852,14 @@
      "desde": "2026-11-26T21:40-03:00"
     },
     "proximo": {
-     "hash": "c665bfc7599f3778",
+     "hash": "63b0260ff83f17c8",
      "desde": "2026-11-26T21:40-03:00"
     },
     "brasil": {
      "hash": "c9029cc588a76539",
      "desde": "2026-11-26T21:40-03:00"
     },
-    "notas:Título oficial na Apple TV Brasil. 8 episódios no total; o 1x05 (\"Um pelo Dinheiro, Dois pelo Show\", \"One for the Money, Two for the Show\", tradução própria) sai na sexta-feira, 4 de dezembro de 2026 (TVmaze), e o final da temporada (1x08, \"Os Bancos Têm Que Pagar\") na sexta-feira, 25 de dezembro de 2026. Não é final de temporada nem de série": {
+    "notas:Título oficial na Apple TV Brasil. 8 episódios no total; o 1x05 (\"Um pelo dinheiro, dois pelo espetáculo\") sai na sexta-feira, 4 de dezembro de 2026 (TVmaze), e o final da temporada (1x08, \"Os Bancos Têm Que Pagar\") na sexta-feira, 25 de dezembro de 2026. Não é final de temporada nem de série": {
      "hash": "1",
      "desde": "2026-11-26T21:40-03:00"
     }
@@ -2904,7 +2904,7 @@
    }
   },
   "ativas_atrasadas|Dragon Ball Super: Beerus": {
-   "hash": "125aeeaa036eba5b",
+   "hash": "9e9a69b78963a50f",
    "desde": "2026-11-29T05:40-03:00",
    "campos": {
     "nome": {
@@ -2924,21 +2924,21 @@
      "desde": "2026-11-29T05:40-03:00"
     },
     "proximo": {
-     "hash": "d79f1206e26545c7",
+     "hash": "288c1c7b66b31682",
      "desde": "2026-11-27T05:34-03:00"
     },
     "brasil": {
      "hash": "311c4e260cda05a2",
      "desde": "2026-11-27T05:34-03:00"
     },
-    "notas:O Banco de Séries conta 8 episódios por enquanto; a série tem 19. Abre a saga do Freeza Dourado; não é final de temporada nem de série. Chegou ao Disney+ na quarta-feira, 25 de novembro de 2026 (Critical Hits e Guia Disney+ Brasil) e à HBO Max na sexta-feira, 27 de novembro de 2026, e à Netflix no sábado, 28 de novembro de 2026 (Critical Hits e Observatório do Cinema); o 1x08 (\"A Vingança de 'F'\", \"Revenge 'F'\", tradução própria) sai hoje, domingo, 29 de novembro de 2026, às 13h, na Crunchyroll (Geekdama). Nome do 1x07 em português não divulgado (tradução própria)": {
+    "notas:O Banco de Séries conta 8 episódios por enquanto; a série tem 19. Abre a saga do Freeza Dourado; não é final de temporada nem de série. Chegou ao Disney+ na quarta-feira, 25 de novembro de 2026 (Critical Hits e Guia Disney+ Brasil) e à HBO Max na sexta-feira, 27 de novembro de 2026, e à Netflix no sábado, 28 de novembro de 2026 (Critical Hits e Observatório do Cinema); o 1x08 (\"Episódio 8\") sai hoje, domingo, 29 de novembro de 2026, às 13h, na Crunchyroll (Geekdama). Nome do 1x07 em português não divulgado": {
      "hash": "1",
      "desde": "2026-11-29T05:40-03:00"
     }
    }
   },
   "ativas_atrasadas|A Assassina": {
-   "hash": "6606f1d6d0055284",
+   "hash": "aa282b4f815bcc5d",
    "desde": "2026-11-27T05:34-03:00",
    "campos": {
     "nome": {
@@ -2958,7 +2958,7 @@
      "desde": "2026-11-27T05:34-03:00"
     },
     "proximo": {
-     "hash": "39c8a1428d8f45ac",
+     "hash": "a864922666634e2c",
      "desde": "2026-11-27T05:34-03:00"
     },
     "brasil": {
@@ -2972,7 +2972,7 @@
    }
   },
   "ativas_atrasadas|O Instituto": {
-   "hash": "27e14bc667c4acb0",
+   "hash": "add1ec33df54cc48",
    "desde": "2026-11-29T05:40-03:00",
    "campos": {
     "nome": {
@@ -2999,14 +2999,14 @@
      "hash": "edca7b3d0c643ce4",
      "desde": "2026-11-27T05:34-03:00"
     },
-    "notas:T2: 2/8 visto (2x02 \"The Sanctuary\" visto em 20/11/2026). Semanal aos domingos; o 2x04 (\"Truth and Consequences\" / \"Verdade e Consequências\") sai hoje, domingo, 29 de novembro de 2026 (confirmado pela @mgmplus no X em 25/11), e o final da temporada (2x08, \"The Other Side\" / \"O Outro Lado\") no domingo, 27 de dezembro de 2026. Nomes em português não divulgados (tradução própria). Não é final de temporada nem de série": {
+    "notas:T2: 2/8 visto (2x02 \"The Sanctuary\" visto em 20/11/2026). Semanal aos domingos; o 2x04 (\"Verdade e Consequência\") sai hoje, domingo, 29 de novembro de 2026 (confirmado pela @mgmplus no X em 25/11), e o final da temporada (2x08, EN: \"The Other Side\") no domingo, 27 de dezembro de 2026. Não é final de temporada nem de série": {
      "hash": "1",
      "desde": "2026-11-29T05:40-03:00"
     }
    }
   },
   "ativas_atrasadas|O Senhor dos Anéis: Os Anéis de Poder": {
-   "hash": "a956270c25a38d4f",
+   "hash": "93c39158c8ec6b17",
    "desde": "2026-11-27T05:34-03:00",
    "campos": {
     "nome": {
@@ -3026,21 +3026,21 @@
      "desde": "2026-11-27T05:34-03:00"
     },
     "proximo": {
-     "hash": "0dbe4aa1a5b071d0",
+     "hash": "ff6ee3890b51051a",
      "desde": "2026-11-27T05:34-03:00"
     },
     "brasil": {
      "hash": "fc7a8a18e64c6dd9",
      "desde": "2026-11-27T05:34-03:00"
     },
-    "notas:Nome em português ainda não divulgado. Não é final de temporada nem de série. 3x05 \"A Senhora de Lórien\", 3x06 \"De Valinor\", 3x07 \"Orodruin\" e 3x08 \"A Perdição dos Homens\" (\"The Doom of Men\"), traduções próprias (títulos em inglês do TVmaze). Renovada para a 4ª temporada (Prime Video, terça-feira, 24 de novembro de 2026; F5/Folha, Rolling Stone Brasil, Exame e BDS no X): em pré-produção, filmagens na primavera de 2027 no hemisfério norte, sem data de estreia": {
+    "notas:Não é final de temporada nem de série. 3x05 \"A Senhora de Lórien\", 3x06 \"De Valinor\", 3x07 \"Orodruin\" e 3x08 \"A Ruína dos Homens\". Renovada para a 4ª temporada (Prime Video, terça-feira, 24 de novembro de 2026; F5/Folha, Rolling Stone Brasil, Exame e BDS no X): em pré-produção, filmagens na primavera de 2027 no hemisfério norte, sem data de estreia": {
      "hash": "1",
      "desde": "2026-11-27T05:34-03:00"
     }
    }
   },
   "ativas_atrasadas|Segurança Nacional": {
-   "hash": "f110a17ac3c86552",
+   "hash": "c14f586422471667",
    "desde": "2026-11-29T05:40-03:00",
    "campos": {
     "nome": {
@@ -3067,7 +3067,7 @@
      "hash": "449bd0db05eb74a1",
      "desde": "2026-11-27T13:42-03:00"
     },
-    "notas:Minissérie de 5 episódios. Título oficial no Brasil: \"Segurança Nacional\" (TMDB pt-BR; JWave, Séries em Cena, Folha, CinePOP). Estreia britânica na ITV/ITVX em 27 de abril de 2026. Semanal no MGM+; o 1x02 sai hoje, domingo, 29 de novembro de 2026 (EUA, 22h ET/PT). Desde 28/11 o Banco de Séries passou a contar os 5 episódios (0/5; todos exibidos no Reino Unido em 27 de abril de 2026, segundo o TVmaze); no MGM+ só o 1x01 está no ar. Nome do 1x01 em português não divulgado. Não é final de temporada nem de série (o final da minissérie é o 1x05).": {
+    "notas:Minissérie de 5 episódios. Título oficial no Brasil: \"Segurança Nacional\" (TMDB pt-BR; JWave, Séries em Cena, Folha, CinePOP). Estreia britânica na ITV/ITVX em 27 de abril de 2026. Semanal no MGM+; o 1x02 sai hoje, domingo, 29 de novembro de 2026 (EUA, 22h ET/PT). Desde 28/11 o Banco de Séries passou a contar os 5 episódios (0/5; todos exibidos no Reino Unido em 27 de abril de 2026, segundo o TVmaze); no MGM+ só o 1x01 está no ar. Não é final de temporada nem de série (o final da minissérie é o 1x05).": {
      "hash": "1",
      "desde": "2026-11-29T05:40-03:00"
     }
