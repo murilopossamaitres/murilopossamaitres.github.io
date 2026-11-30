@@ -1,64 +1,11 @@
 {
-  "titulo": "📺 Séries — domingo, 29 de novembro de 2026",
-  "atualizado_em": "2026-11-29T14:20-03:00",
+  "titulo": "📺 Séries — segunda-feira, 30 de novembro de 2026",
+  "atualizado_em": "2026-11-30T05:36-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
       "emoji": "🎬",
-      "itens": [
-        {
-          "nome": "Dragon Ball Super: Beerus",
-          "nome_original": null,
-          "episodios": "1x08",
-          "progresso": {
-            "texto": "8/19",
-            "vistos": 8,
-            "total": 19
-          },
-          "titulo_pt_nota": "\"Episódio 8\" (EN: \"Revenge 'F'\")",
-          "transmissao": "Fuji TV / redes japonesas, hoje (~11h15 de Brasília — horário da TV japonesa, só referência)",
-          "brasil": "Mesmo dia: Crunchyroll, às 13h (legendado), segundo o Geekdama",
-          "notas": [
-            "Segue a saga do Freeza Dourado; não é final de temporada nem de série (19 episódios, até domingo, 14 de fevereiro de 2027). O 1x07 ainda não foi visto. Depois chega ao Disney+ (quarta-feira, 2 de dezembro de 2026), à HBO Max (sexta-feira, 4 de dezembro de 2026) e à Netflix (sábado, 5 de dezembro de 2026), segundo o Geekdama; o 1x09 sai no domingo, 6 de dezembro de 2026, às 13h, na Crunchyroll"
-          ],
-          "duracao": "30 min",
-          "campos_novos": [
-            "episodios",
-            "progresso",
-            "titulo_pt_nota",
-            "brasil",
-            "notas:Segue a saga do Freeza Dourado; não é final de temporada nem de série (19 episódios, até domingo, 14 de fevereiro de 2027). O 1x07 ainda não foi visto. Depois chega ao Disney+ (quarta-feira, 2 de dezembro de 2026), à HBO Max (sexta-feira, 4 de dezembro de 2026) e à Netflix (sábado, 5 de dezembro de 2026), segundo o Geekdama; o 1x09 sai no domingo, 6 de dezembro de 2026, às 13h, na Crunchyroll"
-          ],
-          "novo": true,
-          "novo_ate": "2026-11-30T05:40-03:00"
-        },
-        {
-          "nome": "O Instituto",
-          "nome_original": "The Institute",
-          "episodios": "2x04",
-          "progresso": {
-            "texto": "4/8",
-            "vistos": 4,
-            "total": 8
-          },
-          "titulo_pt_nota": "\"Verdade e Consequência\" (EN: \"Truth and Consequences\")",
-          "transmissao": "MGM+ nos EUA, hoje às 23h (21h de Nova York)",
-          "brasil": "MGM+ (canal no Prime Video), hoje, segundo o calendário do Séries em Cena",
-          "notas": [
-            "O 2x03 ainda não foi visto (10/12). Semanal aos domingos; o 2x05 (\"The Scraper\") sai no domingo, 6 de dezembro de 2026, e o final da temporada (2x08, EN: \"The Other Side\") no domingo, 27 de dezembro de 2026. Nomes em português não divulgados. Não é final de temporada nem de série"
-          ],
-          "duracao": "60 min",
-          "campos_novos": [
-            "episodios",
-            "progresso",
-            "titulo_pt_nota",
-            "brasil",
-            "notas:O 2x03 ainda não foi visto (10/12). Semanal aos domingos; o 2x05 (\"The Scraper\") sai no domingo, 6 de dezembro de 2026, e o final da temporada (2x08, EN: \"The Other Side\") no domingo, 27 de dezembro de 2026. Nomes em português não divulgados. Não é final de temporada nem de série"
-          ],
-          "novo": true,
-          "novo_ate": "2026-11-30T05:40-03:00"
-        }
-      ]
+      "itens": []
     },
     "novidades": {
       "titulo": "Novidades de streaming no Brasil",
@@ -334,22 +281,29 @@
           "nome_original": "Carrie",
           "status": "🔴",
           "progresso": {
-            "texto": "4/8",
-            "vistos": 4,
+            "texto": "6/8",
+            "vistos": 6,
             "total": 8
           },
           "proximo": {
-            "texto": "1x05 - Physical Education / Educação Física",
-            "codigo": "1x05",
-            "titulo_en": "Physical Education",
-            "titulo_pt": "Educação Física",
+            "texto": "1x07 - Romantic Literature / Literatura Romântica",
+            "codigo": "1x07",
+            "titulo_en": "Romantic Literature",
+            "titulo_pt": "Literatura Romântica",
             "rotulo": "próximo",
             "duracao": "48 min"
           },
           "brasil": "T1 completa no Prime Video (os 8 episódios no ar desde quarta-feira, 7 de outubro de 2026, às 4h)",
           "notas": [
-            "Minissérie. Título oficial no Brasil: \"Carrie, a Estranha\" (Prime Video Brasil; algumas fontes usam \"Carrie: A Estranha\"). Os 1x01 a 1x03 foram vistos em 26/11 e 27/11/2026; o 1x04 \"Artes Cênicas\" (\"Dramatic Arts\", título oficial no Prime Video Brasil) foi visto em 27/11/2026 (Banco 9, média 8,57, 4/8; Bingers 4,5; Bingebase 9, média 9,0, 4/8, às 20h41). Não é final de temporada nem de série. O final da minissérie é o 1x08 (\"Física Avançada\"), já no ar"
-          ]
+            "Minissérie. Título oficial no Brasil: \"Carrie, a Estranha\" (Prime Video Brasil; algumas fontes usam \"Carrie: A Estranha\"). Os 1x01 a 1x03 foram vistos em 26/11 e 27/11/2026; o 1x04 \"Artes Cênicas\" (\"Dramatic Arts\", título oficial no Prime Video Brasil) foi visto em 27/11/2026 (Banco 9, média 8,57, 4/8; Bingers 4,5; Bingebase 9, média 9,0, 4/8, às 20h41). O 1x05 \"Educação Física\" e o 1x06 \"Economia Básica\" (títulos oficiais no Prime Video Brasil) foram vistos em 29/11/2026 (Bingers, 6/8); o Banco de Séries não foi conferido hoje (último dado salvo: 4/8). Não é final de temporada nem de série. O final da minissérie é o 1x08 (\"Física Avançada\"), já no ar"
+          ],
+          "campos_novos": [
+            "progresso",
+            "proximo",
+            "notas:Minissérie. Título oficial no Brasil: \"Carrie, a Estranha\" (Prime Video Brasil; algumas fontes usam \"Carrie: A Estranha\"). Os 1x01 a 1x03 foram vistos em 26/11 e 27/11/2026; o 1x04 \"Artes Cênicas\" (\"Dramatic Arts\", título oficial no Prime Video Brasil) foi visto em 27/11/2026 (Banco 9, média 8,57, 4/8; Bingers 4,5; Bingebase 9, média 9,0, 4/8, às 20h41). O 1x05 \"Educação Física\" e o 1x06 \"Economia Básica\" (títulos oficiais no Prime Video Brasil) foram vistos em 29/11/2026 (Bingers, 6/8); o Banco de Séries não foi conferido hoje (último dado salvo: 4/8). Não é final de temporada nem de série. O final da minissérie é o 1x08 (\"Física Avançada\"), já no ar"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-01T05:36-03:00"
         },
         {
           "nome": "Cyberpunk: Mercenários",
@@ -409,16 +363,17 @@
             "rotulo": "próximo",
             "duracao": "30 min"
           },
-          "brasil": "Crunchyroll (1x07 no ar desde domingo, 22 de novembro de 2026, às 13h, legendado)",
+          "brasil": "Crunchyroll (1x07 no ar desde domingo, 22 de novembro de 2026, às 13h; 1x08 desde domingo, 29 de novembro de 2026, às 13h, legendado)",
           "notas": [
-            "O Banco de Séries conta 8 episódios por enquanto; a série tem 19. Abre a saga do Freeza Dourado; não é final de temporada nem de série. Chegou ao Disney+ na quarta-feira, 25 de novembro de 2026 (Critical Hits e Guia Disney+ Brasil) e à HBO Max na sexta-feira, 27 de novembro de 2026, e à Netflix no sábado, 28 de novembro de 2026 (Critical Hits e Observatório do Cinema); o 1x08 (\"Episódio 8\") sai hoje, domingo, 29 de novembro de 2026, às 13h, na Crunchyroll (Geekdama). Nome do 1x07 em português não divulgado"
+            "O Banco de Séries conta 8 episódios por enquanto; a série tem 19. Abre a saga do Freeza Dourado; não é final de temporada nem de série. Chegou ao Disney+ na quarta-feira, 25 de novembro de 2026 (Critical Hits e Guia Disney+ Brasil) e à HBO Max na sexta-feira, 27 de novembro de 2026, e à Netflix no sábado, 28 de novembro de 2026 (Critical Hits e Observatório do Cinema); o 1x08 (\"Episódio 8\") saiu no domingo, 29 de novembro de 2026, às 13h, na Crunchyroll (Geekdama). Nome do 1x07 em português não divulgado"
           ],
           "campos_novos": [
             "progresso",
-            "notas:O Banco de Séries conta 8 episódios por enquanto; a série tem 19. Abre a saga do Freeza Dourado; não é final de temporada nem de série. Chegou ao Disney+ na quarta-feira, 25 de novembro de 2026 (Critical Hits e Guia Disney+ Brasil) e à HBO Max na sexta-feira, 27 de novembro de 2026, e à Netflix no sábado, 28 de novembro de 2026 (Critical Hits e Observatório do Cinema); o 1x08 (\"Episódio 8\") sai hoje, domingo, 29 de novembro de 2026, às 13h, na Crunchyroll (Geekdama). Nome do 1x07 em português não divulgado"
+            "brasil",
+            "notas:O Banco de Séries conta 8 episódios por enquanto; a série tem 19. Abre a saga do Freeza Dourado; não é final de temporada nem de série. Chegou ao Disney+ na quarta-feira, 25 de novembro de 2026 (Critical Hits e Guia Disney+ Brasil) e à HBO Max na sexta-feira, 27 de novembro de 2026, e à Netflix no sábado, 28 de novembro de 2026 (Critical Hits e Observatório do Cinema); o 1x08 (\"Episódio 8\") saiu no domingo, 29 de novembro de 2026, às 13h, na Crunchyroll (Geekdama). Nome do 1x07 em português não divulgado"
           ],
           "novo": true,
-          "novo_ate": "2026-11-30T05:40-03:00"
+          "novo_ate": "2026-12-01T05:36-03:00"
         },
         {
           "nome": "Grey's Anatomy",
@@ -546,13 +501,13 @@
           },
           "brasil": "MGM+ (canal no Prime Video; também canal na Apple TV), 1x01 no ar desde domingo, 22 de novembro de 2026 (horário no Brasil não divulgado; nos EUA, domingo às 22h ET/PT)",
           "notas": [
-            "Minissérie de 5 episódios. Título oficial no Brasil: \"Segurança Nacional\" (TMDB pt-BR; JWave, Séries em Cena, Folha, CinePOP). Estreia britânica na ITV/ITVX em 27 de abril de 2026. Semanal no MGM+; o 1x02 sai hoje, domingo, 29 de novembro de 2026 (EUA, 22h ET/PT). Desde 28/11 o Banco de Séries passou a contar os 5 episódios (0/5; todos exibidos no Reino Unido em 27 de abril de 2026, segundo o TVmaze); no MGM+ só o 1x01 está no ar. Não é final de temporada nem de série (o final da minissérie é o 1x05)."
+            "Minissérie de 5 episódios. Título oficial no Brasil: \"Segurança Nacional\" (TMDB pt-BR; JWave, Séries em Cena, Folha, CinePOP). Estreia britânica na ITV/ITVX em 27 de abril de 2026. Semanal no MGM+; o 1x02 saiu no domingo, 29 de novembro de 2026 (EUA, 22h ET/PT; @mgmplus no X em 29/11). Desde 28/11 o Banco de Séries passou a contar os 5 episódios (0/5; todos exibidos no Reino Unido em 27 de abril de 2026, segundo o TVmaze); no MGM+ estão no ar o 1x01 e o 1x02. Não é final de temporada nem de série (o final da minissérie é o 1x05)."
           ],
           "campos_novos": [
-            "notas:Minissérie de 5 episódios. Título oficial no Brasil: \"Segurança Nacional\" (TMDB pt-BR; JWave, Séries em Cena, Folha, CinePOP). Estreia britânica na ITV/ITVX em 27 de abril de 2026. Semanal no MGM+; o 1x02 sai hoje, domingo, 29 de novembro de 2026 (EUA, 22h ET/PT). Desde 28/11 o Banco de Séries passou a contar os 5 episódios (0/5; todos exibidos no Reino Unido em 27 de abril de 2026, segundo o TVmaze); no MGM+ só o 1x01 está no ar. Não é final de temporada nem de série (o final da minissérie é o 1x05)."
+            "notas:Minissérie de 5 episódios. Título oficial no Brasil: \"Segurança Nacional\" (TMDB pt-BR; JWave, Séries em Cena, Folha, CinePOP). Estreia britânica na ITV/ITVX em 27 de abril de 2026. Semanal no MGM+; o 1x02 saiu no domingo, 29 de novembro de 2026 (EUA, 22h ET/PT; @mgmplus no X em 29/11). Desde 28/11 o Banco de Séries passou a contar os 5 episódios (0/5; todos exibidos no Reino Unido em 27 de abril de 2026, segundo o TVmaze); no MGM+ estão no ar o 1x01 e o 1x02. Não é final de temporada nem de série (o final da minissérie é o 1x05)."
           ],
           "novo": true,
-          "novo_ate": "2026-11-30T05:40-03:00"
+          "novo_ate": "2026-12-01T05:36-03:00"
         },
         {
           "nome": "St. Denis Medical",
@@ -617,14 +572,14 @@
           },
           "brasil": "MGM+ (canal no Prime Video), no ar desde domingo, 22 de novembro de 2026, às 5h, segundo o Séries em Cena",
           "notas": [
-            "T2: 2/8 visto (2x02 \"The Sanctuary\" visto em 20/11/2026). Semanal aos domingos; o 2x04 (\"Verdade e Consequência\") sai hoje, domingo, 29 de novembro de 2026 (confirmado pela @mgmplus no X em 25/11), e o final da temporada (2x08, EN: \"The Other Side\") no domingo, 27 de dezembro de 2026. Não é final de temporada nem de série"
+            "T2: 2/8 visto (2x02 \"The Sanctuary\" visto em 20/11/2026). Semanal aos domingos; o 2x04 (\"Verdade e Consequência\") saiu no domingo, 29 de novembro de 2026 (confirmado pela @mgmplus no X em 25/11 e em 29/11), e o final da temporada (2x08, EN: \"The Other Side\") no domingo, 27 de dezembro de 2026. Não é final de temporada nem de série"
           ],
           "campos_novos": [
             "progresso",
-            "notas:T2: 2/8 visto (2x02 \"The Sanctuary\" visto em 20/11/2026). Semanal aos domingos; o 2x04 (\"Verdade e Consequência\") sai hoje, domingo, 29 de novembro de 2026 (confirmado pela @mgmplus no X em 25/11), e o final da temporada (2x08, EN: \"The Other Side\") no domingo, 27 de dezembro de 2026. Não é final de temporada nem de série"
+            "notas:T2: 2/8 visto (2x02 \"The Sanctuary\" visto em 20/11/2026). Semanal aos domingos; o 2x04 (\"Verdade e Consequência\") saiu no domingo, 29 de novembro de 2026 (confirmado pela @mgmplus no X em 25/11 e em 29/11), e o final da temporada (2x08, EN: \"The Other Side\") no domingo, 27 de dezembro de 2026. Não é final de temporada nem de série"
           ],
           "novo": true,
-          "novo_ate": "2026-11-30T05:40-03:00"
+          "novo_ate": "2026-12-01T05:36-03:00"
         },
         {
           "nome": "O Senhor dos Anéis: Os Anéis de Poder",
@@ -673,8 +628,13 @@
           },
           "brasil": "Disney+ (2x06 no ar desde quarta-feira, 25 de novembro de 2026)",
           "notas": [
-            "Nome em português ainda não divulgado. O 2x05 \"Liberty Sem Amarras\" foi visto em 25/11/2026. O 2x07 (EN: \"Frenemies\") sai na quarta-feira, 2 de dezembro de 2026, segundo o Guia Disney+ Brasil e a Exame; a Oficina da Net (lista da semana, 23/11) listou o 2x06 e o 2x07 em 25/11, sem confirmação de que o 2x07 tenha entrado; em 27/11 o Banco de Séries passou a contar 16 episódios (inclui o 2x07), e o Bingers segue com o próximo 2x06. O final da temporada (2x08, EN: \"Carr Crash\") é na quarta-feira, 2 de dezembro de 2026 (Bingebase: 09/12). Não é final de temporada nem de série"
-          ]
+            "Nome em português ainda não divulgado. O 2x05 \"Liberty Sem Amarras\" foi visto em 25/11/2026. O 2x07 (EN: \"Frenemies\") sai na quarta-feira, 2 de dezembro de 2026, segundo o Guia Disney+ Brasil e a Exame; a Oficina da Net (lista da semana, 23/11) listou o 2x06 e o 2x07 em 25/11, sem confirmação de que o 2x07 tenha entrado; em 27/11 o Banco de Séries passou a contar 16 episódios (inclui o 2x07), e o Bingers segue com o próximo 2x06. O final da temporada (2x08, EN: \"Carr Crash\") é na quarta-feira, 2 de dezembro de 2026 (Bingebase: 09/12; o Olhar Digital, em 30/11, lista o episódio 8 como final de temporada no Disney+ na quarta-feira, 2 de dezembro de 2026). Não é final de temporada nem de série"
+          ],
+          "campos_novos": [
+            "notas:Nome em português ainda não divulgado. O 2x05 \"Liberty Sem Amarras\" foi visto em 25/11/2026. O 2x07 (EN: \"Frenemies\") sai na quarta-feira, 2 de dezembro de 2026, segundo o Guia Disney+ Brasil e a Exame; a Oficina da Net (lista da semana, 23/11) listou o 2x06 e o 2x07 em 25/11, sem confirmação de que o 2x07 tenha entrado; em 27/11 o Banco de Séries passou a contar 16 episódios (inclui o 2x07), e o Bingers segue com o próximo 2x06. O final da temporada (2x08, EN: \"Carr Crash\") é na quarta-feira, 2 de dezembro de 2026 (Bingebase: 09/12; o Olhar Digital, em 30/11, lista o episódio 8 como final de temporada no Disney+ na quarta-feira, 2 de dezembro de 2026). Não é final de temporada nem de série"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-01T05:36-03:00"
         },
         {
           "nome": "Awkwafina - A Cozinheira Improvável",
@@ -720,7 +680,7 @@
             "rotulo": "próximo",
             "duracao": "35 min"
           },
-          "brasil": "Globoplay (1x05 no ar desde sexta-feira, 27 de novembro de 2026, segundo o Maratonr); no Canal Brasil saiu na sexta-feira, 27/11, às 22h, com reprises no sábado, 28/11, às 19h, e hoje, domingo, 29/11, às 20h (O Universo da TV e meuguia.tv)",
+          "brasil": "Globoplay (1x05 no ar desde sexta-feira, 27 de novembro de 2026, segundo o Maratonr); no Canal Brasil saiu na sexta-feira, 27/11, às 22h, com reprises no sábado, 28/11, às 19h, e no domingo, 29/11, às 20h (O Universo da TV e meuguia.tv)",
           "notas": [
             "Título oficial (série brasileira). O 1x04 \"Velhos Amigos\" foi visto em 24/11/2026. O 1x06 (\"Tempo que Corre, Verdade que Foge\") sai na sexta-feira, 4 de dezembro de 2026, e o final da temporada (1x07, \"Cair pra Cima\") na sexta-feira, 11 de dezembro de 2026. Não é final de temporada nem de série"
           ],
@@ -728,7 +688,7 @@
             "brasil"
           ],
           "novo": true,
-          "novo_ate": "2026-11-30T05:40-03:00"
+          "novo_ate": "2026-12-01T05:36-03:00"
         },
         {
           "nome": "Noturno",
@@ -1016,7 +976,7 @@
             "rotulo": "Aluguel e compra",
             "valor": null,
             "notas": [
-              "Conferido em 29/11/2026 na Apple TV Brasil (API UTS) e no amazon.com.br. Digital nos EUA: terça-feira, 8 de dezembro de 2026 (data de fora, só referência; CBR, via O Vício, Melhor do Cinema e Antihype, e @Boxreport no X, 23/11). No Brasil a Warner ainda não divulgou data; a Claro tv+ também não lista o filme"
+              "Conferido em 30/11/2026 na Apple TV Brasil (API UTS) e no amazon.com.br. Digital nos EUA: terça-feira, 8 de dezembro de 2026 (data de fora, só referência; CBR, via O Vício, Melhor do Cinema e Antihype, e @Boxreport no X, 23/11). No Brasil a Warner ainda não divulgou data; a Claro tv+ também não lista o filme"
             ],
             "linhas": [
               {
@@ -1063,13 +1023,13 @@
             "fonte_url": "https://tv.apple.com/br/movie/cara-de-barro/umc.cmc.56mz6mpp2rr4knrdvkv2xinxh",
             "fonte_nome": "Apple TV Brasil e Prime Video Brasil",
             "obs": "26/11/2026: pré-venda reconfirmada nas duas lojas do Brasil. Apple TV BR (API do tv.apple.com, sf=143503): pré-venda R$ 59,90, sem data. Prime Video BR (amazon.com.br): pré-venda R$ 59,90, data não divulgada. Claro tv+ não lista o filme.",
-            "verificado_em": "2026-11-29"
+            "verificado_em": "2026-11-30"
           },
           "campos_novos": [
             "aluguel_compra"
           ],
           "novo": true,
-          "novo_ate": "2026-11-30T05:40-03:00"
+          "novo_ate": "2026-12-01T05:36-03:00"
         },
         {
           "titulo": "Godzilla Minus Zero",
@@ -1115,7 +1075,7 @@
             "ofertas": [],
             "fonte_url": "https://www.justwatch.com/br/filme/godzilla-minus-zero",
             "fonte_nome": "JustWatch Brasil",
-            "verificado_em": "2026-11-29"
+            "verificado_em": "2026-11-30"
           }
         },
         {
@@ -1177,7 +1137,7 @@
             "ofertas": [],
             "fonte_url": null,
             "fonte_nome": null,
-            "verificado_em": "2026-11-29"
+            "verificado_em": "2026-11-30"
           }
         },
         {
@@ -1226,7 +1186,7 @@
             "ofertas": [],
             "fonte_url": null,
             "fonte_nome": null,
-            "verificado_em": "2026-11-29"
+            "verificado_em": "2026-11-30"
           }
         },
         {
@@ -1324,7 +1284,7 @@
             "fonte_url": "https://itunes.apple.com/lookup?id=6811235064&country=br",
             "fonte_nome": "Apple TV Brasil",
             "obs": "Pré-venda na Apple TV só nos EUA (lançamento digital lá em terça-feira, 8 de dezembro de 2026); o título não existe na loja brasileira",
-            "verificado_em": "2026-11-29"
+            "verificado_em": "2026-11-30"
           }
         },
         {
