@@ -330,8 +330,8 @@
    }
   },
   "ativas_atrasadas|Grey's Anatomy": {
-   "hash": "7fe3397e903d1f4c",
-   "desde": "2026-11-20T05:45-03:00",
+   "hash": "e30458ff3dc43578",
+   "desde": "2026-12-01T05:33-03:00",
    "campos": {
     "nome": {
      "hash": "77dd6894e4aa3c00",
@@ -346,20 +346,20 @@
      "desde": "2026-10-30T05:35-03:00"
     },
     "progresso": {
-     "hash": "46cdc16327e5adee",
-     "desde": "2026-11-20T05:45-03:00"
+     "hash": "1050b88ff79a89ff",
+     "desde": "2026-12-01T05:33-03:00"
     },
     "proximo": {
-     "hash": "2ff2c64e2e189a07",
-     "desde": "2026-11-12T23:25-03:00"
+     "hash": "67bfb40a5e68c362",
+     "desde": "2026-12-01T05:33-03:00"
     },
     "brasil": {
      "hash": "8d08809cfb4b6521",
      "desde": "2026-10-30T05:35-03:00"
     },
-    "notas:22x08 EN: \"Heavy on Me\" visto em 12/11/2026 no Banco de Séries (serieid 5577; nota 8,5, média 8,25), Bingers (nota 4,5) e Bingebase (nota 9, média 8,7). Não é final de temporada nem de série.": {
+    "notas:22x09 \"Fortunate Son\" visto em 01/12/2026 (Bingers). 22x08 EN: \"Heavy on Me\" visto em 12/11/2026 no Banco de Séries (serieid 5577; nota 8,5, média 8,25), Bingers (nota 4,5) e Bingebase (nota 9, média 8,7). O 22x10 mantém o nome em inglês no Disney+ e no Prime Video Brasil (sem título em português). Não é final de temporada nem de série.": {
      "hash": "1",
-     "desde": "2026-11-12T23:25-03:00"
+     "desde": "2026-12-01T05:33-03:00"
     }
    }
   },
@@ -638,8 +638,8 @@
    }
   },
   "filmes|Clayface|2026": {
-   "hash": "f0fad3523fb5719f",
-   "desde": "2026-11-30T05:36-03:00",
+   "hash": "9beed947c58fc14a",
+   "desde": "2026-12-01T05:33-03:00",
    "campos": {
     "titulo": {
      "hash": "9421afa00c039721",
@@ -662,16 +662,16 @@
      "desde": "2026-10-24T05:40-03:00"
     },
     "aluguel_compra": {
-     "hash": "e00948d946778f69",
-     "desde": "2026-11-30T05:36-03:00"
+     "hash": "c4d9a81063891fbe",
+     "desde": "2026-12-01T05:33-03:00"
     },
     "streaming": {
      "hash": "c2849bef4af013a7",
      "desde": "2026-10-24T05:40-03:00"
     },
     "encomenda": {
-     "hash": "72de2b22a9b67f6d",
-     "desde": "2026-11-26T21:40-03:00"
+     "hash": "2bb9bcccd6c47311",
+     "desde": "2026-12-01T05:33-03:00"
     }
    }
   },
@@ -904,8 +904,8 @@
    }
   },
   "lancamentos|Red River": {
-   "hash": "c7774cbce760763b",
-   "desde": "2026-11-24T05:42-03:00",
+   "hash": "b315000f27e38dbf",
+   "desde": "2026-12-01T05:33-03:00",
    "campos": {
     "nome": {
      "hash": "5c176d96f17747d7",
@@ -916,16 +916,16 @@
      "desde": "2026-10-27T05:38-03:00"
     },
     "episodios": {
-     "hash": "233b9f3d73b9c374",
-     "desde": "2026-11-24T05:42-03:00"
+     "hash": "83f06512bbeab16d",
+     "desde": "2026-12-01T05:33-03:00"
     },
     "progresso": {
-     "hash": "cc277d173679686c",
-     "desde": "2026-11-24T05:42-03:00"
+     "hash": "629523646edfaf6c",
+     "desde": "2026-12-01T05:33-03:00"
     },
     "titulo_pt_nota": {
-     "hash": "b66818b2f9cadae1",
-     "desde": "2026-11-24T05:42-03:00"
+     "hash": "4d6774ad4c96fa01",
+     "desde": "2026-12-01T05:33-03:00"
     },
     "transmissao": {
      "hash": "248b8f9a78b8cef9",
@@ -939,9 +939,9 @@
      "hash": "d1e3ca772a8f8a49",
      "desde": "2026-11-10T05:38-03:00"
     },
-    "notas:Semanal às terças; o 1x22 sai na terça-feira, 1º de dezembro de 2026, e o final da temporada (1x24) na terça-feira, 15 de dezembro de 2026. Nome em português do Bingebase. Não é final de temporada nem de série": {
+    "notas:Semanal às terças; o final da temporada (1x24) sai na terça-feira, 15 de dezembro de 2026. Nome em inglês do TVmaze (a Crunchyroll ainda não divulgou o nome em português). 1x21 visto em 26/11/2026. Não é final de temporada nem de série": {
      "hash": "1",
-     "desde": "2026-11-24T05:42-03:00"
+     "desde": "2026-12-01T05:33-03:00"
     }
    }
   },
@@ -1154,20 +1154,20 @@
    }
   },
   "novidades_sem_data|Doc": {
-   "hash": "20635029c1e2d101",
-   "desde": "2026-11-26T21:40-03:00",
+   "hash": "519a00b595802e94",
+   "desde": "2026-12-01T05:33-03:00",
    "campos": {
     "nome": {
      "hash": "7422fe767aae04dd",
      "desde": "2026-10-28T00:00-03:00"
     },
     "info": {
-     "hash": "d4898f116e508241",
-     "desde": "2026-11-26T21:40-03:00"
+     "hash": "fc23bde22c74a78a",
+     "desde": "2026-12-01T05:33-03:00"
     },
     "texto": {
-     "hash": "e687129168d6f3b6",
-     "desde": "2026-11-26T21:40-03:00"
+     "hash": "bfc964bf4e060f79",
+     "desde": "2026-12-01T05:33-03:00"
     }
    }
   },
@@ -2208,8 +2208,8 @@
    }
   },
   "novidades|Only Murders in the Building|T6": {
-   "hash": "b391b4abed413bd9",
-   "desde": "2026-11-24T05:42-03:00",
+   "hash": "2567468517d0ad58",
+   "desde": "2026-12-01T05:33-03:00",
    "campos": {
     "selo": {
      "hash": "fad3858ef6319302",
@@ -2232,12 +2232,12 @@
      "desde": "2026-11-18T05:37-03:00"
     },
     "info": {
-     "hash": "f80f7d8b9195e62f",
-     "desde": "2026-11-24T05:42-03:00"
+     "hash": "7b4df69b647daa82",
+     "desde": "2026-12-01T05:33-03:00"
     },
     "texto": {
-     "hash": "194f3a9462be7081",
-     "desde": "2026-11-24T05:42-03:00"
+     "hash": "9e75a8396c50eccc",
+     "desde": "2026-12-01T05:33-03:00"
     }
    }
   },

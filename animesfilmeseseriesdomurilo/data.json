@@ -1,11 +1,37 @@
 {
-  "titulo": "📺 Séries — segunda-feira, 30 de novembro de 2026",
-  "atualizado_em": "2026-11-30T05:36-03:00",
+  "titulo": "📺 Séries — terça-feira, 1 de dezembro de 2026",
+  "atualizado_em": "2026-12-01T05:33-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
       "emoji": "🎬",
-      "itens": []
+      "itens": [
+        {
+          "nome": "Red River",
+          "nome_original": null,
+          "episodios": "1x22",
+          "progresso": {
+            "texto": "22/24",
+            "vistos": 22,
+            "total": 24
+          },
+          "titulo_pt_nota": "EN: \"The Flames of War Erupt\" (sem nome oficial em português no streaming)",
+          "transmissao": "NTV (Japão), hoje às 13h29",
+          "brasil": "Mesmo dia: Crunchyroll (legendado; o 1x16 saiu às 14h15 no calendário da Crunchyroll Brasil)",
+          "notas": [
+            "Semanal às terças; o final da temporada (1x24) sai na terça-feira, 15 de dezembro de 2026. Nome em inglês do TVmaze (a Crunchyroll ainda não divulgou o nome em português). 1x21 visto em 26/11/2026. Não é final de temporada nem de série"
+          ],
+          "duracao": "30 min",
+          "campos_novos": [
+            "episodios",
+            "progresso",
+            "titulo_pt_nota",
+            "notas:Semanal às terças; o final da temporada (1x24) sai na terça-feira, 15 de dezembro de 2026. Nome em inglês do TVmaze (a Crunchyroll ainda não divulgou o nome em português). 1x21 visto em 26/11/2026. Não é final de temporada nem de série"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-02T05:33-03:00"
+        }
+      ]
     },
     "novidades": {
       "titulo": "Novidades de streaming no Brasil",
@@ -17,8 +43,14 @@
           "dia_semana": "ter",
           "nome": "Only Murders in the Building",
           "temporada": "T6",
-          "info": "Disney+, estreia com 2 episódios (Info Disney Hulu no X em 23/11); número total de episódios no Brasil não divulgado (anunciado pelo Disney+ Brasil no X em 17/11)",
-          "texto": "🆕 08/12 (ter) - Only Murders in the Building - T6 - Disney+, estreia com 2 episódios (Info Disney Hulu no X em 23/11); número total de episódios no Brasil não divulgado (anunciado pelo Disney+ Brasil no X em 17/11)"
+          "info": "Disney+, estreia com 2 episódios (Info Disney Hulu no X em 23/11; Portal Hulu no X em 30/11: \"Only Murders in London\", 8 de dezembro); número total de episódios no Brasil não divulgado (anunciado pelo Disney+ Brasil no X em 17/11)",
+          "texto": "🆕 08/12 (ter) - Only Murders in the Building - T6 - Disney+, estreia com 2 episódios (Info Disney Hulu no X em 23/11; Portal Hulu no X em 30/11: \"Only Murders in London\", 8 de dezembro); número total de episódios no Brasil não divulgado (anunciado pelo Disney+ Brasil no X em 17/11)",
+          "campos_novos": [
+            "info",
+            "texto"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-02T05:33-03:00"
         },
         {
           "selo": "🆕",
@@ -169,8 +201,14 @@
           },
           {
             "nome": "Doc",
-            "info": "T3, no ar nos EUA desde terça-feira, 22 de setembro de 2026 (FOX); depois de uma pausa, o 3x06 saiu na terça-feira, 3 de novembro de 2026; o 3x07 saiu na terça-feira, 10 de novembro de 2026, às 23h; o 3x08 saiu na terça-feira, 17 de novembro de 2026, às 23h; o 3x09 (EN: \"When It Rains...\") sai, depois de nova pausa, na terça-feira, 1º de dezembro de 2026, às 23h, e o 3x10 (\"It Pours\") sai na terça-feira, 5 de janeiro de 2027, às 23h",
-            "texto": "Doc - T3, no ar nos EUA desde terça-feira, 22 de setembro de 2026 (FOX); depois de uma pausa, o 3x06 saiu na terça-feira, 3 de novembro de 2026; o 3x07 saiu na terça-feira, 10 de novembro de 2026, às 23h; o 3x08 saiu na terça-feira, 17 de novembro de 2026, às 23h; o 3x09 (EN: \"When It Rains...\") sai, depois de nova pausa, na terça-feira, 1º de dezembro de 2026, às 23h, e o 3x10 (\"It Pours\") sai na terça-feira, 5 de janeiro de 2027, às 23h"
+            "info": "T3, no ar nos EUA desde terça-feira, 22 de setembro de 2026 (FOX); depois de uma pausa, o 3x06 saiu na terça-feira, 3 de novembro de 2026; o 3x07 saiu na terça-feira, 10 de novembro de 2026, às 23h; o 3x08 saiu na terça-feira, 17 de novembro de 2026, às 23h; o 3x09 (EN: \"When It Rains...\") sai hoje, terça-feira, 1º de dezembro de 2026, às 23h (depois de nova pausa), e o 3x10 (\"It Pours\") sai na terça-feira, 5 de janeiro de 2027, às 23h",
+            "texto": "Doc - T3, no ar nos EUA desde terça-feira, 22 de setembro de 2026 (FOX); depois de uma pausa, o 3x06 saiu na terça-feira, 3 de novembro de 2026; o 3x07 saiu na terça-feira, 10 de novembro de 2026, às 23h; o 3x08 saiu na terça-feira, 17 de novembro de 2026, às 23h; o 3x09 (EN: \"When It Rains...\") sai hoje, terça-feira, 1º de dezembro de 2026, às 23h (depois de nova pausa), e o 3x10 (\"It Pours\") sai na terça-feira, 5 de janeiro de 2027, às 23h",
+            "campos_novos": [
+              "info",
+              "texto"
+            ],
+            "novo": true,
+            "novo_ate": "2026-12-02T05:33-03:00"
           },
           {
             "nome": "Fire Country",
@@ -277,35 +315,6 @@
           ]
         },
         {
-          "nome": "Carrie, a Estranha",
-          "nome_original": "Carrie",
-          "status": "🔴",
-          "progresso": {
-            "texto": "6/8",
-            "vistos": 6,
-            "total": 8
-          },
-          "proximo": {
-            "texto": "1x07 - Romantic Literature / Literatura Romântica",
-            "codigo": "1x07",
-            "titulo_en": "Romantic Literature",
-            "titulo_pt": "Literatura Romântica",
-            "rotulo": "próximo",
-            "duracao": "48 min"
-          },
-          "brasil": "T1 completa no Prime Video (os 8 episódios no ar desde quarta-feira, 7 de outubro de 2026, às 4h)",
-          "notas": [
-            "Minissérie. Título oficial no Brasil: \"Carrie, a Estranha\" (Prime Video Brasil; algumas fontes usam \"Carrie: A Estranha\"). Os 1x01 a 1x03 foram vistos em 26/11 e 27/11/2026; o 1x04 \"Artes Cênicas\" (\"Dramatic Arts\", título oficial no Prime Video Brasil) foi visto em 27/11/2026 (Banco 9, média 8,57, 4/8; Bingers 4,5; Bingebase 9, média 9,0, 4/8, às 20h41). O 1x05 \"Educação Física\" e o 1x06 \"Economia Básica\" (títulos oficiais no Prime Video Brasil) foram vistos em 29/11/2026 (Bingers, 6/8); o Banco de Séries não foi conferido hoje (último dado salvo: 4/8). Não é final de temporada nem de série. O final da minissérie é o 1x08 (\"Física Avançada\"), já no ar"
-          ],
-          "campos_novos": [
-            "progresso",
-            "proximo",
-            "notas:Minissérie. Título oficial no Brasil: \"Carrie, a Estranha\" (Prime Video Brasil; algumas fontes usam \"Carrie: A Estranha\"). Os 1x01 a 1x03 foram vistos em 26/11 e 27/11/2026; o 1x04 \"Artes Cênicas\" (\"Dramatic Arts\", título oficial no Prime Video Brasil) foi visto em 27/11/2026 (Banco 9, média 8,57, 4/8; Bingers 4,5; Bingebase 9, média 9,0, 4/8, às 20h41). O 1x05 \"Educação Física\" e o 1x06 \"Economia Básica\" (títulos oficiais no Prime Video Brasil) foram vistos em 29/11/2026 (Bingers, 6/8); o Banco de Séries não foi conferido hoje (último dado salvo: 4/8). Não é final de temporada nem de série. O final da minissérie é o 1x08 (\"Física Avançada\"), já no ar"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-01T05:36-03:00"
-        },
-        {
           "nome": "Cyberpunk: Mercenários",
           "nome_original": "Cyberpunk: Edgerunners",
           "status": "🟢",
@@ -368,7 +377,6 @@
             "O Banco de Séries conta 8 episódios por enquanto; a série tem 19. Abre a saga do Freeza Dourado; não é final de temporada nem de série. Chegou ao Disney+ na quarta-feira, 25 de novembro de 2026 (Critical Hits e Guia Disney+ Brasil) e à HBO Max na sexta-feira, 27 de novembro de 2026, e à Netflix no sábado, 28 de novembro de 2026 (Critical Hits e Observatório do Cinema); o 1x08 (\"Episódio 8\") saiu no domingo, 29 de novembro de 2026, às 13h, na Crunchyroll (Geekdama). Nome do 1x07 em português não divulgado"
           ],
           "campos_novos": [
-            "progresso",
             "brasil",
             "notas:O Banco de Séries conta 8 episódios por enquanto; a série tem 19. Abre a saga do Freeza Dourado; não é final de temporada nem de série. Chegou ao Disney+ na quarta-feira, 25 de novembro de 2026 (Critical Hits e Guia Disney+ Brasil) e à HBO Max na sexta-feira, 27 de novembro de 2026, e à Netflix no sábado, 28 de novembro de 2026 (Critical Hits e Observatório do Cinema); o 1x08 (\"Episódio 8\") saiu no domingo, 29 de novembro de 2026, às 13h, na Crunchyroll (Geekdama). Nome do 1x07 em português não divulgado"
           ],
@@ -380,22 +388,29 @@
           "nome_original": null,
           "status": "🟢",
           "progresso": {
-            "texto": "456/472",
-            "vistos": 456,
+            "texto": "457/472",
+            "vistos": 457,
             "total": 472
           },
           "proximo": {
-            "texto": "22x09 - Fortunate Son",
-            "codigo": "22x09",
-            "titulo_en": "Fortunate Son",
+            "texto": "22x10 - Strip That Down",
+            "codigo": "22x10",
+            "titulo_en": "Strip That Down",
             "titulo_pt": null,
             "rotulo": "próximo",
-            "duracao": "60 min"
+            "duracao": "43 min"
           },
           "brasil": "T1 a T22 no Disney+ (T23 no ar nos EUA desde quinta-feira, 15 de outubro de 2026)",
           "notas": [
-            "22x08 EN: \"Heavy on Me\" visto em 12/11/2026 no Banco de Séries (serieid 5577; nota 8,5, média 8,25), Bingers (nota 4,5) e Bingebase (nota 9, média 8,7). Não é final de temporada nem de série."
-          ]
+            "22x09 \"Fortunate Son\" visto em 01/12/2026 (Bingers). 22x08 EN: \"Heavy on Me\" visto em 12/11/2026 no Banco de Séries (serieid 5577; nota 8,5, média 8,25), Bingers (nota 4,5) e Bingebase (nota 9, média 8,7). O 22x10 mantém o nome em inglês no Disney+ e no Prime Video Brasil (sem título em português). Não é final de temporada nem de série."
+          ],
+          "campos_novos": [
+            "progresso",
+            "proximo",
+            "notas:22x09 \"Fortunate Son\" visto em 01/12/2026 (Bingers). 22x08 EN: \"Heavy on Me\" visto em 12/11/2026 no Banco de Séries (serieid 5577; nota 8,5, média 8,25), Bingers (nota 4,5) e Bingebase (nota 9, média 8,7). O 22x10 mantém o nome em inglês no Disney+ e no Prime Video Brasil (sem título em português). Não é final de temporada nem de série."
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-02T05:33-03:00"
         },
         {
           "nome": "De Mal a Pior",
@@ -575,7 +590,6 @@
             "T2: 2/8 visto (2x02 \"The Sanctuary\" visto em 20/11/2026). Semanal aos domingos; o 2x04 (\"Verdade e Consequência\") saiu no domingo, 29 de novembro de 2026 (confirmado pela @mgmplus no X em 25/11 e em 29/11), e o final da temporada (2x08, EN: \"The Other Side\") no domingo, 27 de dezembro de 2026. Não é final de temporada nem de série"
           ],
           "campos_novos": [
-            "progresso",
             "notas:T2: 2/8 visto (2x02 \"The Sanctuary\" visto em 20/11/2026). Semanal aos domingos; o 2x04 (\"Verdade e Consequência\") saiu no domingo, 29 de novembro de 2026 (confirmado pela @mgmplus no X em 25/11 e em 29/11), e o final da temporada (2x08, EN: \"The Other Side\") no domingo, 27 de dezembro de 2026. Não é final de temporada nem de série"
           ],
           "novo": true,
@@ -656,12 +670,7 @@
           "brasil": "Apple TV (1x05 no ar desde sexta-feira, 27 de novembro de 2026, segundo o Banco de Séries e o Bingers; o TVmaze dá quarta-feira, 25 de novembro de 2026, antecipado pelo feriado de Ação de Graças nos EUA)",
           "notas": [
             "\"Nora Aprende a Servir\" é o título oficial. O 1x04 \"Tiki no Havaí\" foi visto em 23/11/2026. 8 episódios; o 1x06 (\"Nora define o cardápio\") sai na sexta-feira, 4 de dezembro de 2026 (TVmaze), e o final da temporada (1x08, \"Inauguração\") na sexta-feira, 18 de dezembro de 2026. Não é final de temporada nem de série"
-          ],
-          "campos_novos": [
-            "brasil"
-          ],
-          "novo": true,
-          "novo_ate": "2026-11-30T05:40-03:00"
+          ]
         },
         {
           "nome": "Delegado",
@@ -976,16 +985,20 @@
             "rotulo": "Aluguel e compra",
             "valor": null,
             "notas": [
-              "Conferido em 30/11/2026 na Apple TV Brasil (API UTS) e no amazon.com.br. Digital nos EUA: terça-feira, 8 de dezembro de 2026 (data de fora, só referência; CBR, via O Vício, Melhor do Cinema e Antihype, e @Boxreport no X, 23/11). No Brasil a Warner ainda não divulgou data; a Claro tv+ também não lista o filme"
+              "Conferido em 01/12/2026 na Apple TV Brasil (API UTS: pré-venda R$ 59,90, sem data na loja) e no amazon.com.br (pré-venda \"para comprar\"). Data de 06/12 anunciada pela Warner Bros. Home Entertainment em 30/11/2026 (Rolling Stone Brasil, IGN Brasil, Cinefolia, Repórter Geek e A Tarde), com Amazon Prime Video, Claro TV+, YouTube, Apple TV e Mercado Play; aluguel por 48 horas; preço do aluguel não divulgado. Digital nos EUA: terça-feira, 8 de dezembro de 2026 (data de fora, só referência)"
             ],
             "linhas": [
               {
                 "loja": "Apple TV",
-                "texto": "pré-venda, R$ 59,90, data ainda não divulgada"
+                "texto": "pré-venda, R$ 59,90; compra e aluguel liberam no domingo, 6 de dezembro de 2026 (anunciado pela Warner Bros.)"
               },
               {
                 "loja": "Prime Video (loja)",
-                "texto": "pré-venda, R$ 59,90, data ainda não divulgada"
+                "texto": "pré-venda, R$ 59,90; compra e aluguel liberam no domingo, 6 de dezembro de 2026 (anunciado pela Warner Bros.)"
+              },
+              {
+                "loja": "Claro tv+",
+                "texto": "compra e aluguel no domingo, 6 de dezembro de 2026 (anunciado pela Warner Bros.; ainda não listado na Claro tv+)"
               }
             ]
           },
@@ -1007,29 +1020,38 @@
                 "loja": "Apple TV",
                 "tipo": "pré-venda",
                 "preco": "R$ 59,90",
-                "data_brasil": null,
+                "data_brasil": "2026-12-06",
                 "url": "https://tv.apple.com/br/movie/cara-de-barro/umc.cmc.56mz6mpp2rr4knrdvkv2xinxh",
-                "fonte": "pré-venda vista pelo Murilo (23/10/2026) e na loja Apple TV Brasil (30/10/2026)"
+                "fonte": "pré-venda vista pelo Murilo (23/10/2026) e na loja Apple TV Brasil (30/10/2026) ; data 06/12/2026: Warner Bros. Home Entertainment, anunciado em 30/11/2026 (Rolling Stone Brasil, IGN Brasil, Cinefolia, Repórter Geek, A Tarde)"
               },
               {
                 "loja": "Prime Video",
                 "tipo": "pré-venda",
                 "preco": "R$ 59,90",
-                "data_brasil": null,
+                "data_brasil": "2026-12-06",
                 "url": "https://www.amazon.com.br/dp/B0H4CTFMYZ",
-                "fonte": "pré-venda vista na loja Prime Video Brasil (30/10/2026)"
+                "fonte": "pré-venda vista na loja Prime Video Brasil (30/10/2026) ; data 06/12/2026: Warner Bros. Home Entertainment, anunciado em 30/11/2026 (Rolling Stone Brasil, IGN Brasil, Cinefolia, Repórter Geek, A Tarde)"
+              },
+              {
+                "loja": "Claro tv+",
+                "tipo": "compra e aluguel",
+                "preco": null,
+                "data_brasil": "2026-12-06",
+                "url": "https://www.clarotvmais.com.br/",
+                "fonte": "anunciado pela Warner Bros. em 30/11/2026 (imprensa); ainda não listado na Claro tv+ em 01/12/2026"
               }
             ],
             "fonte_url": "https://tv.apple.com/br/movie/cara-de-barro/umc.cmc.56mz6mpp2rr4knrdvkv2xinxh",
             "fonte_nome": "Apple TV Brasil e Prime Video Brasil",
-            "obs": "26/11/2026: pré-venda reconfirmada nas duas lojas do Brasil. Apple TV BR (API do tv.apple.com, sf=143503): pré-venda R$ 59,90, sem data. Prime Video BR (amazon.com.br): pré-venda R$ 59,90, data não divulgada. Claro tv+ não lista o filme.",
-            "verificado_em": "2026-11-30"
+            "obs": "01/12/2026: Warner anunciou compra e aluguel digital no Brasil em domingo, 06/12/2026 (Amazon Prime Video, Claro TV+, YouTube, Apple TV e Mercado Play; aluguel por 48 h; preço do aluguel não divulgado). Pré-venda R$ 59,90 confirmada na Apple TV BR (API UTS) e no amazon.com.br.",
+            "verificado_em": "2026-12-01"
           },
           "campos_novos": [
-            "aluguel_compra"
+            "aluguel_compra",
+            "encomenda"
           ],
           "novo": true,
-          "novo_ate": "2026-12-01T05:36-03:00"
+          "novo_ate": "2026-12-02T05:33-03:00"
         },
         {
           "titulo": "Godzilla Minus Zero",
@@ -1075,7 +1097,7 @@
             "ofertas": [],
             "fonte_url": "https://www.justwatch.com/br/filme/godzilla-minus-zero",
             "fonte_nome": "JustWatch Brasil",
-            "verificado_em": "2026-11-30"
+            "verificado_em": "2026-12-01"
           }
         },
         {
@@ -1137,7 +1159,7 @@
             "ofertas": [],
             "fonte_url": null,
             "fonte_nome": null,
-            "verificado_em": "2026-11-30"
+            "verificado_em": "2026-12-01"
           }
         },
         {
@@ -1186,7 +1208,7 @@
             "ofertas": [],
             "fonte_url": null,
             "fonte_nome": null,
-            "verificado_em": "2026-11-30"
+            "verificado_em": "2026-12-01"
           }
         },
         {
@@ -1228,7 +1250,7 @@
             "ofertas": [],
             "fonte_url": null,
             "fonte_nome": null,
-            "verificado_em": "2026-11-05"
+            "verificado_em": "2026-12-01"
           }
         },
         {
@@ -1284,7 +1306,7 @@
             "fonte_url": "https://itunes.apple.com/lookup?id=6811235064&country=br",
             "fonte_nome": "Apple TV Brasil",
             "obs": "Pré-venda na Apple TV só nos EUA (lançamento digital lá em terça-feira, 8 de dezembro de 2026); o título não existe na loja brasileira",
-            "verificado_em": "2026-11-30"
+            "verificado_em": "2026-12-01"
           }
         },
         {
@@ -1333,7 +1355,7 @@
             "ofertas": [],
             "fonte_url": null,
             "fonte_nome": null,
-            "verificado_em": "2026-11-05"
+            "verificado_em": "2026-12-01"
           }
         }
       ]
