@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — terça-feira, 1 de dezembro de 2026",
-  "atualizado_em": "2026-12-02T16:25-03:00",
+  "atualizado_em": "2026-12-02T16:33-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -148,18 +148,7 @@
           "nome": "Harry Potter: A Série",
           "temporada": "T1",
           "info": "HBO Max, 8 episódios; os episódios 1 e 2 saem juntos às 5h (Horário de Brasília); os demais, aos domingos às 22h, de 3 de janeiro a 7 de fevereiro de 2027 (HBO e HBO Max anunciaram em 01/12/2026; Metrópoles, UOL, O Globo, AdoroCinema)",
-          "texto": "🆕 25/12 (sex) - Harry Potter: A Série - T1 - HBO Max, 8 episódios; os episódios 1 e 2 saem juntos às 5h (Horário de Brasília); os demais, aos domingos às 22h, de 3 de janeiro a 7 de fevereiro de 2027 (HBO e HBO Max anunciaram em 01/12/2026; Metrópoles, UOL, O Globo, AdoroCinema)",
-          "campos_novos": [
-            "selo",
-            "data",
-            "dia_semana",
-            "nome",
-            "temporada",
-            "info",
-            "texto"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-03T00:00-03:00"
+          "texto": "🆕 25/12 (sex) - Harry Potter: A Série - T1 - HBO Max, 8 episódios; os episódios 1 e 2 saem juntos às 5h (Horário de Brasília); os demais, aos domingos às 22h, de 3 de janeiro a 7 de fevereiro de 2027 (HBO e HBO Max anunciaram em 01/12/2026; Metrópoles, UOL, O Globo, AdoroCinema)"
         },
         {
           "selo": "🆕",
@@ -878,7 +867,7 @@
             "notas:Sem nome em português (o Disney+ mantém o nome em inglês). O 2x08 \"My Emergency\" foi visto em 12/11/2026. O final da temporada (2x10, EN: \"My Wonderful Life\") sai na quarta-feira, 9 de dezembro de 2026. Não é final de temporada nem de série"
           ],
           "novo": true,
-          "novo_ate": "2026-12-03T00:00-03:00"
+          "novo_ate": "2026-12-03T05:29-03:00"
         }
       ]
     },
