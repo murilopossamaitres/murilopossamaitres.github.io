@@ -1,0 +1,159 @@
+{
+ "_leia": "Data de entrada de cada item nas abas Atrasadas e Estreias (build.py, registrar_entradas_abas). Chave em atrasadas = nome da série; em estreias = nome|temporada. entrou_em = AAAA-MM-DD no horário de Brasília. O selo Novo só vale nesse dia; se o item sai e volta, vale a nova data. Não apague este arquivo.",
+ "abas": {
+  "atrasadas": {
+   "12 12 12": {
+    "entrou_em": "2026-11-25"
+   },
+   "9-1-1": {
+    "entrou_em": "2026-10-12"
+   },
+   "9-1-1: Nashville": {
+    "entrou_em": "2026-10-12"
+   },
+   "A Assassina": {
+    "entrou_em": "2026-11-06"
+   },
+   "A Série Pokémon: Horizontes": {
+    "entrou_em": "2026-10-12"
+   },
+   "Avatar: Os Sete Refúgios": {
+    "entrou_em": "2026-10-12"
+   },
+   "Awkwafina - A Cozinheira Improvável": {
+    "entrou_em": "2026-11-27"
+   },
+   "Cyberpunk: Mercenários": {
+    "entrou_em": "2026-10-20"
+   },
+   "De Mal a Pior": {
+    "entrou_em": "2026-11-06"
+   },
+   "Delegado": {
+    "entrou_em": "2026-11-27"
+   },
+   "Diários de Armário: Coven Academy": {
+    "entrou_em": "2026-11-14"
+   },
+   "Doc": {
+    "entrou_em": "2026-10-12"
+   },
+   "Dragon Ball Super: Beerus": {
+    "entrou_em": "2026-11-22"
+   },
+   "Grey's Anatomy": {
+    "entrou_em": "2026-10-12"
+   },
+   "Kill Jackie": {
+    "entrou_em": "2026-10-12"
+   },
+   "Line of Fire": {
+    "entrou_em": "2026-11-03"
+   },
+   "Noturno": {
+    "entrou_em": "2026-11-20"
+   },
+   "O Instituto": {
+    "entrou_em": "2026-11-22"
+   },
+   "O Senhor dos Anéis: Os Anéis de Poder": {
+    "entrou_em": "2026-11-11"
+   },
+   "Percy Jackson e os Olimpianos": {
+    "entrou_em": "2026-11-27"
+   },
+   "Red River": {
+    "entrou_em": "2026-12-02"
+   },
+   "Scrubs": {
+    "entrou_em": "2026-12-02"
+   },
+   "Segurança Nacional": {
+    "entrou_em": "2026-11-27"
+   },
+   "St. Denis Medical": {
+    "entrou_em": "2026-11-03"
+   },
+   "Tudo É Justo": {
+    "entrou_em": "2026-11-18"
+   }
+  },
+  "estreias": {
+   "9-1-1: Nashville|": {
+    "entrou_em": "2026-10-12"
+   },
+   "9-1-1|": {
+    "entrou_em": "2026-10-12"
+   },
+   "A Assassina (The Assassin)|": {
+    "entrou_em": "2026-10-24"
+   },
+   "A Especialista (The Savant)|": {
+    "entrou_em": "2026-10-12"
+   },
+   "A Série Pokémon: Horizontes|T4": {
+    "entrou_em": "2026-10-18"
+   },
+   "Ahsoka|T2": {
+    "entrou_em": "2026-10-12"
+   },
+   "As Bruxas Mayfair|": {
+    "entrou_em": "2026-10-24"
+   },
+   "Avatar: Os Sete Refúgios|T2": {
+    "entrou_em": "2026-11-13"
+   },
+   "Baywatch|": {
+    "entrou_em": "2026-10-30"
+   },
+   "Coven Academy|": {
+    "entrou_em": "2026-11-03"
+   },
+   "Disney Twisted-Wonderland: A Série|T2": {
+    "entrou_em": "2026-10-31"
+   },
+   "Doc|": {
+    "entrou_em": "2026-10-12"
+   },
+   "Fire Country|": {
+    "entrou_em": "2026-10-12"
+   },
+   "Grey's Anatomy|": {
+    "entrou_em": "2026-10-12"
+   },
+   "Harry Potter: A Série|T1": {
+    "entrou_em": "2026-12-02"
+   },
+   "Invencível|T5": {
+    "entrou_em": "2026-11-20"
+   },
+   "Neuromancer|T1": {
+    "entrou_em": "2026-10-12"
+   },
+   "One Piece|dublagem do arco País de Wano": {
+    "entrou_em": "2026-11-20"
+   },
+   "Only Murders in the Building|T6": {
+    "entrou_em": "2026-11-18"
+   },
+   "Seu Amigão da Vizinhança: Homem-Aranha|T2": {
+    "entrou_em": "2026-10-12"
+   },
+   "Silo|T4": {
+    "entrou_em": "2026-10-12"
+   },
+   "St. Denis Medical|": {
+    "entrou_em": "2026-10-12"
+   },
+   "Ted: A Série Animada|T1": {
+    "entrou_em": "2026-11-18"
+   },
+   "The Pitt|T3": {
+    "entrou_em": "2026-11-26"
+   },
+   "Uma Mente Excepcional|T3": {
+    "entrou_em": "2026-11-21"
+   }
+  }
+ }
+}
