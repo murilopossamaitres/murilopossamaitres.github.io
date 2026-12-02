@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — terça-feira, 1 de dezembro de 2026",
-  "atualizado_em": "2026-12-02T16:33-03:00",
+  "atualizado_em": "2026-12-02T16:48-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -685,15 +685,7 @@
           "brasil": "Crunchyroll (1x22 no ar desde terça-feira, 1º de dezembro de 2026; legendado)",
           "notas": [
             "Sem nome oficial em português na Crunchyroll Brasil (nome em inglês do TVmaze). O 1x21 foi visto em 26/11/2026. Semanal às terças; o final da temporada (1x24) sai na terça-feira, 15 de dezembro de 2026. Não é final de temporada nem de série"
-          ],
-          "campos_novos": [
-            "progresso",
-            "proximo",
-            "brasil",
-            "notas:Sem nome oficial em português na Crunchyroll Brasil (nome em inglês do TVmaze). O 1x21 foi visto em 26/11/2026. Semanal às terças; o final da temporada (1x24) sai na terça-feira, 15 de dezembro de 2026. Não é final de temporada nem de série"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-03T00:00-03:00"
+          ]
         },
         {
           "nome": "Tudo É Justo",

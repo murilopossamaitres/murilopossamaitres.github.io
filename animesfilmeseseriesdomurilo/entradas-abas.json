@@ -1,5 +1,5 @@
 {
- "_leia": "Data de entrada de cada item nas abas Atrasadas e Estreias (build.py, registrar_entradas_abas). Chave em atrasadas = nome da série; em estreias = nome|temporada. entrou_em = AAAA-MM-DD no horário de Brasília. O selo Novo só vale nesse dia; se o item sai e volta, vale a nova data. Não apague este arquivo.",
+ "_leia": "Data de entrada de cada item nas abas Atrasadas e Estreias (build.py, registrar_entradas_abas). Chave em atrasadas = nome da série; em estreias = nome|temporada. entrou_em = AAAA-MM-DD no horário de Brasília. Em Atrasadas, entrou_em é a data de lançamento do episódio pendente mais antigo (não o dia seguinte). Em Estreias, é o dia em que o item entrou na aba. O selo Novo só vale nesse dia; se o item sai e volta, vale a nova data. Não apague este arquivo.",
  "abas": {
   "atrasadas": {
    "12 12 12": {
@@ -18,10 +18,10 @@
     "entrou_em": "2026-10-12"
    },
    "Avatar: Os Sete Refúgios": {
-    "entrou_em": "2026-10-12"
+    "entrou_em": "2026-10-09"
    },
    "Awkwafina - A Cozinheira Improvável": {
-    "entrou_em": "2026-11-27"
+    "entrou_em": "2026-11-25"
    },
    "Cyberpunk: Mercenários": {
     "entrou_em": "2026-10-20"
@@ -42,7 +42,7 @@
     "entrou_em": "2026-11-22"
    },
    "Grey's Anatomy": {
-    "entrou_em": "2026-10-12"
+    "entrou_em": "2026-10-07"
    },
    "Kill Jackie": {
     "entrou_em": "2026-10-12"
@@ -63,10 +63,10 @@
     "entrou_em": "2026-11-27"
    },
    "Red River": {
-    "entrou_em": "2026-12-02"
+    "entrou_em": "2026-12-01"
    },
    "Segurança Nacional": {
-    "entrou_em": "2026-11-27"
+    "entrou_em": "2026-11-22"
    },
    "St. Denis Medical": {
     "entrou_em": "2026-11-03"
