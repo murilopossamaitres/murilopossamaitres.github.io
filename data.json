@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — terça-feira, 1 de dezembro de 2026",
-  "atualizado_em": "2026-12-03T12:37-03:00",
+  "atualizado_em": "2026-12-03T12:47-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -17,13 +17,13 @@
           "notas": [],
           "proximo": {
             "codigo": "1x23",
-            "titulo_en": null,
+            "titulo_en": "Three-armed God of Death",
             "titulo_pt": null,
             "rotulo": "hoje"
           },
           "ep_titulos": {
             "1x23": {
-              "en": null,
+              "en": "Three-armed God of Death",
               "pt": null
             }
           },
@@ -37,7 +37,7 @@
             "ep_titulos"
           ],
           "novo": true,
-          "novo_ate": "2026-12-04T12:37-03:00"
+          "novo_ate": "2026-12-04T12:47-03:00"
         }
       ]
     },
