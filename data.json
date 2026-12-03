@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — terça-feira, 1 de dezembro de 2026",
-  "atualizado_em": "2026-12-02T16:48-03:00",
+  "atualizado_em": "2026-12-02T21:20-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -447,15 +447,15 @@
           "nome_original": null,
           "status": "🟢",
           "progresso": {
-            "texto": "461/472",
-            "vistos": 461,
+            "texto": "462/472",
+            "vistos": 462,
             "total": 472
           },
           "proximo": {
-            "texto": "22x14 - Wrecking Ball",
-            "codigo": "22x14",
-            "titulo_en": "Wrecking Ball",
-            "titulo_pt": null,
+            "texto": "22x15 - Take Me to the River",
+            "codigo": "22x15",
+            "titulo_en": "Take Me to the River",
+            "titulo_pt": "Leve-me para o Rio",
             "rotulo": "próximo",
             "duracao": "43 min"
           },

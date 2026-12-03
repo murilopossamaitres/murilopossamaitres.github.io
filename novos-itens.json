@@ -330,8 +330,8 @@
    }
   },
   "ativas_atrasadas|Grey's Anatomy": {
-   "hash": "ca1f9c382f4a0ad9",
-   "desde": "2026-12-02T16:16-03:00",
+   "hash": "6e6076013a9f594c",
+   "desde": "2026-12-02T21:20-03:00",
    "campos": {
     "nome": {
      "hash": "77dd6894e4aa3c00",
@@ -346,12 +346,12 @@
      "desde": "2026-10-30T05:35-03:00"
     },
     "progresso": {
-     "hash": "b0706c2019d64080",
-     "desde": "2026-12-02T16:16-03:00"
+     "hash": "4689d3fd1afdd89c",
+     "desde": "2026-12-02T21:20-03:00"
     },
     "proximo": {
-     "hash": "1a8e4d7d18917a8b",
-     "desde": "2026-12-02T16:16-03:00"
+     "hash": "3360e3e71862f414",
+     "desde": "2026-12-02T21:20-03:00"
     },
     "brasil": {
      "hash": "8d08809cfb4b6521",
