@@ -330,8 +330,8 @@
    }
   },
   "ativas_atrasadas|Grey's Anatomy": {
-   "hash": "3acb0994e669f5f4",
-   "desde": "2026-12-03T15:01-03:00",
+   "hash": "7fb54af57914fbad",
+   "desde": "2026-12-03T20:44-03:00",
    "campos": {
     "nome": {
      "hash": "77dd6894e4aa3c00",
@@ -346,20 +346,20 @@
      "desde": "2026-10-30T05:35-03:00"
     },
     "progresso": {
-     "hash": "2c58dd4d55b58543",
-     "desde": "2026-12-03T15:00-03:00"
+     "hash": "895b1daa66cded32",
+     "desde": "2026-12-03T20:43-03:00"
     },
     "proximo": {
-     "hash": "c22d1b023f196b88",
-     "desde": "2026-12-03T15:01-03:00"
+     "hash": "362435fc5adac59f",
+     "desde": "2026-12-03T20:44-03:00"
     },
     "brasil": {
      "hash": "8d08809cfb4b6521",
      "desde": "2026-10-30T05:35-03:00"
     },
-    "notas:22x15 \"Leve-me para o Rio\" (EN: \"Take Me to the River\"; títulos oficiais no Disney+ BR) visto em 03/12/2026 ~13h06 (horário de Brasília) no Banco de Séries (nota 8,5, média 8,12 com 781 notas) e no Bingebase (nota 9; o Bingebase traz o PT \"Leve-me ao rio\", vale o Disney+). Bingers marcado por outro processo. T22 15/18. Próximo: 22x16 \"Ainda Sinto\" (EN: \"Feel It Still\"; Disney+ BR), no ar no Disney+ Brasil desde 07/10/2026 (T22 inteira, Guia Disney+ Brasil). O 22x18 é o final da temporada; não é final de série. 22x10 a 22x12 vistos em 02/12/2026; 22x08 \"Heavy on Me\" visto em 12/11/2026.": {
+    "notas:22x16 \"Ainda Sinto\" (EN: \"Feel It Still\"; títulos oficiais no Disney+ BR) visto em 03/12/2026 20h39 (horário de Brasília) no Banco de Séries (nota 8,5, média 8,33 com 777 notas) e no Bingebase (nota 9). Bingers marcado via API /scrobble com nota 4,5. T22 16/18. Próximo: 22x17 \"Através do Fogo\" (EN: \"Through the Fire\"; Disney+ BR), no ar no Disney+ Brasil desde 07/10/2026 (T22 inteira, Guia Disney+ Brasil). O 22x18 é o final da temporada; não é final de série. 22x15 \"Leve-me para o Rio\" (EN: \"Take Me to the River\") visto em 03/12/2026 ~13h06; 22x10 a 22x12 vistos em 02/12/2026; 22x08 \"Heavy on Me\" visto em 12/11/2026.": {
      "hash": "1",
-     "desde": "2026-12-03T15:01-03:00"
+     "desde": "2026-12-03T20:44-03:00"
     }
    }
   },
