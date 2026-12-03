@@ -1,105 +1,11 @@
 {
   "titulo": "📺 Séries — terça-feira, 1 de dezembro de 2026",
-  "atualizado_em": "2026-12-02T21:20-03:00",
+  "atualizado_em": "2026-12-03T05:31-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
       "emoji": "🎬",
-      "itens": [
-        {
-          "nome": "Tudo É Justo",
-          "nome_original": "All's Fair",
-          "episodios": "2x07",
-          "progresso": {
-            "texto": "14/16",
-            "vistos": 14,
-            "total": 16
-          },
-          "brasil": "Disney+, hoje",
-          "notas": [],
-          "ep_titulos": {
-            "2x07": {
-              "en": "Frenemies",
-              "pt": "Aminimigo"
-            }
-          },
-          "duracao": "40 min",
-          "campos_novos": [
-            "nome",
-            "nome_original",
-            "episodios",
-            "progresso",
-            "brasil",
-            "ep_titulos",
-            "duracao"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-03T16:12-03:00"
-        },
-        {
-          "nome": "Tudo É Justo",
-          "nome_original": "All's Fair",
-          "episodios": "2x08",
-          "progresso": {
-            "texto": "14/16",
-            "vistos": 14,
-            "total": 16
-          },
-          "brasil": "Disney+, hoje",
-          "notas": [
-            "Final da temporada"
-          ],
-          "ep_titulos": {
-            "2x08": {
-              "en": "Carr Crash",
-              "pt": "Batida de Carr"
-            }
-          },
-          "duracao": "40 min",
-          "campos_novos": [
-            "nome",
-            "nome_original",
-            "episodios",
-            "progresso",
-            "brasil",
-            "ep_titulos",
-            "duracao",
-            "notas:Final da temporada"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-03T16:12-03:00"
-        },
-        {
-          "nome": "Scrubs",
-          "nome_original": null,
-          "episodios": "2x09",
-          "progresso": {
-            "texto": "8/10",
-            "vistos": 8,
-            "total": 10
-          },
-          "brasil": "Disney+, hoje, às 22h",
-          "notas": [],
-          "ep_titulos": {
-            "2x09": {
-              "en": "My Worthless Peon",
-              "pt": null
-            }
-          },
-          "duracao": "31 min",
-          "campos_novos": [
-            "nome",
-            "nome_original",
-            "episodios",
-            "progresso",
-            "brasil",
-            "ep_titulos",
-            "duracao"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-03T16:08-03:00"
-        }
-      ]
+      "itens": []
     },
     "novidades": {
       "titulo": "Novidades de streaming no Brasil",
@@ -452,7 +358,7 @@
             "total": 472
           },
           "proximo": {
-            "texto": "22x15 - Take Me to the River",
+            "texto": "22x15 - Take Me to the River / Leve-me para o Rio",
             "codigo": "22x15",
             "titulo_en": "Take Me to the River",
             "titulo_pt": "Leve-me para o Rio",
@@ -847,19 +753,7 @@
           "brasil": "Disney+ (a data do 2x09 no Brasil não foi confirmada no Disney+: a página do Disney+ diz que os novos episódios saem às quintas, e o Estreou lista o 2x09 hoje às 22h; vale o que aparecer no app)",
           "notas": [
             "Sem nome em português (o Disney+ mantém o nome em inglês). O 2x08 \"My Emergency\" foi visto em 12/11/2026. O final da temporada (2x10, EN: \"My Wonderful Life\") sai na quarta-feira, 9 de dezembro de 2026. Não é final de temporada nem de série"
-          ],
-          "campos_novos": [
-            "nome",
-            "nome_original",
-            "status",
-            "progresso",
-            "proximo",
-            "transmissao",
-            "brasil",
-            "notas:Sem nome em português (o Disney+ mantém o nome em inglês). O 2x08 \"My Emergency\" foi visto em 12/11/2026. O final da temporada (2x10, EN: \"My Wonderful Life\") sai na quarta-feira, 9 de dezembro de 2026. Não é final de temporada nem de série"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-03T05:29-03:00"
+          ]
         }
       ]
     },
