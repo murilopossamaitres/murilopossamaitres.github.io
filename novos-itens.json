@@ -2904,6 +2904,40 @@
      "desde": "2026-12-02T16:08-03:00"
     }
    }
+  },
+  "lancamentos|The Exiled Heavy Knight Knows How to Game the System|1x23": {
+   "hash": "408a39e53daa79b7",
+   "desde": "2026-12-03T12:37-03:00",
+   "campos": {
+    "nome": {
+     "hash": "1fc0a708f3a19c4c",
+     "desde": "2026-12-03T12:36-03:00"
+    },
+    "nome_original": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-03T12:36-03:00"
+    },
+    "episodios": {
+     "hash": "acbd6b87245fc073",
+     "desde": "2026-12-03T12:36-03:00"
+    },
+    "progresso": {
+     "hash": "846b21bc0302953b",
+     "desde": "2026-12-03T12:36-03:00"
+    },
+    "brasil": {
+     "hash": "6965665dc1ca93d4",
+     "desde": "2026-12-03T12:36-03:00"
+    },
+    "ep_titulos": {
+     "hash": "ac5780b10ea7648b",
+     "desde": "2026-12-03T12:36-03:00"
+    },
+    "proximo": {
+     "hash": "cff2cf1191dd590d",
+     "desde": "2026-12-03T12:37-03:00"
+    }
+   }
   }
  }
 }

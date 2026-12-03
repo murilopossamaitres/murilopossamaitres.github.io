@@ -1,11 +1,45 @@
 {
   "titulo": "📺 Séries — terça-feira, 1 de dezembro de 2026",
-  "atualizado_em": "2026-12-03T05:31-03:00",
+  "atualizado_em": "2026-12-03T12:37-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
       "emoji": "🎬",
-      "itens": []
+      "itens": [
+        {
+          "nome": "The Exiled Heavy Knight Knows How to Game the System",
+          "nome_original": null,
+          "episodios": "1x23",
+          "progresso": {
+            "texto": "visto até 1x22"
+          },
+          "brasil": "Crunchyroll, hoje, às 12h26",
+          "notas": [],
+          "proximo": {
+            "codigo": "1x23",
+            "titulo_en": null,
+            "titulo_pt": null,
+            "rotulo": "hoje"
+          },
+          "ep_titulos": {
+            "1x23": {
+              "en": null,
+              "pt": null
+            }
+          },
+          "campos_novos": [
+            "nome",
+            "nome_original",
+            "episodios",
+            "progresso",
+            "brasil",
+            "proximo",
+            "ep_titulos"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-04T12:37-03:00"
+        }
+      ]
     },
     "novidades": {
       "titulo": "Novidades de streaming no Brasil",
