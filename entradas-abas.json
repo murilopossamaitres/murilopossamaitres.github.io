@@ -1,5 +1,5 @@
 {
- "_leia": "Data de entrada de cada item nas abas Atrasadas e Estreias (build.py, registrar_entradas_abas). Chave em atrasadas = nome da série; em estreias = nome|temporada. entrou_em = AAAA-MM-DD no horário de Brasília. Em Atrasadas, entrou_em é a data de lançamento do episódio pendente mais antigo (não o dia seguinte). Em Estreias, é o dia em que o item entrou na aba. O selo Novo só vale nesse dia; se o item sai e volta, vale a nova data. Não apague este arquivo.",
+ "_leia": "Data de entrada de cada item nas abas Atrasadas, Estreias e Por data (build.py, registrar_entradas_abas). Chave em atrasadas = nome da série; em estreias = nome|temporada; em por_data = nome|SxEE. entrou_em = AAAA-MM-DD no horário de Brasília. Em Atrasadas, entrou_em é a data de lançamento do episódio pendente mais antigo (não o dia seguinte). Em Estreias e em Por data, é o dia em que o item entrou na aba. Em Por data, o episódio que lança hoje entra no próprio dia; se não houver histórico, os demais (já na aba) entram com a data de ontem e não ganham selo. O selo Novo só vale no dia de entrou_em; se o item sai e volta, vale a nova data. Não apague este arquivo.",
  "abas": {
   "atrasadas": {
    "12 12 12": {
@@ -153,6 +153,233 @@
    },
    "Uma Mente Excepcional|T3": {
     "entrou_em": "2026-11-21"
+   }
+  },
+  "por_data": {
+   "Grey's Anatomy|22x16": {
+    "entrou_em": "2026-12-02"
+   },
+   "Grey's Anatomy|22x17": {
+    "entrou_em": "2026-12-02"
+   },
+   "Grey's Anatomy|22x18": {
+    "entrou_em": "2026-12-02"
+   },
+   "Avatar: Os Sete Refúgios|1x01": {
+    "entrou_em": "2026-12-02"
+   },
+   "Avatar: Os Sete Refúgios|1x02": {
+    "entrou_em": "2026-12-02"
+   },
+   "Avatar: Os Sete Refúgios|1x03": {
+    "entrou_em": "2026-12-02"
+   },
+   "Kill Jackie|1x01": {
+    "entrou_em": "2026-12-02"
+   },
+   "Kill Jackie|1x02": {
+    "entrou_em": "2026-12-02"
+   },
+   "Kill Jackie|1x03": {
+    "entrou_em": "2026-12-02"
+   },
+   "Kill Jackie|1x04": {
+    "entrou_em": "2026-12-02"
+   },
+   "Kill Jackie|1x05": {
+    "entrou_em": "2026-12-02"
+   },
+   "Kill Jackie|1x06": {
+    "entrou_em": "2026-12-02"
+   },
+   "Kill Jackie|1x07": {
+    "entrou_em": "2026-12-02"
+   },
+   "Kill Jackie|1x08": {
+    "entrou_em": "2026-12-02"
+   },
+   "Avatar: Os Sete Refúgios|1x04": {
+    "entrou_em": "2026-12-02"
+   },
+   "Avatar: Os Sete Refúgios|1x05": {
+    "entrou_em": "2026-12-02"
+   },
+   "Avatar: Os Sete Refúgios|1x06": {
+    "entrou_em": "2026-12-02"
+   },
+   "Cyberpunk: Mercenários|2x01": {
+    "entrou_em": "2026-12-02"
+   },
+   "Cyberpunk: Mercenários|2x02": {
+    "entrou_em": "2026-12-02"
+   },
+   "Cyberpunk: Mercenários|2x03": {
+    "entrou_em": "2026-12-02"
+   },
+   "Cyberpunk: Mercenários|2x04": {
+    "entrou_em": "2026-12-02"
+   },
+   "Cyberpunk: Mercenários|2x05": {
+    "entrou_em": "2026-12-02"
+   },
+   "Cyberpunk: Mercenários|2x06": {
+    "entrou_em": "2026-12-02"
+   },
+   "Cyberpunk: Mercenários|2x07": {
+    "entrou_em": "2026-12-02"
+   },
+   "Cyberpunk: Mercenários|2x08": {
+    "entrou_em": "2026-12-02"
+   },
+   "Cyberpunk: Mercenários|2x09": {
+    "entrou_em": "2026-12-02"
+   },
+   "Cyberpunk: Mercenários|2x10": {
+    "entrou_em": "2026-12-02"
+   },
+   "Avatar: Os Sete Refúgios|1x07": {
+    "entrou_em": "2026-12-02"
+   },
+   "Avatar: Os Sete Refúgios|1x08": {
+    "entrou_em": "2026-12-02"
+   },
+   "Avatar: Os Sete Refúgios|1x09": {
+    "entrou_em": "2026-12-02"
+   },
+   "Avatar: Os Sete Refúgios|1x10": {
+    "entrou_em": "2026-12-02"
+   },
+   "Avatar: Os Sete Refúgios|1x11": {
+    "entrou_em": "2026-12-02"
+   },
+   "Avatar: Os Sete Refúgios|1x12": {
+    "entrou_em": "2026-12-02"
+   },
+   "Avatar: Os Sete Refúgios|1x13": {
+    "entrou_em": "2026-12-02"
+   },
+   "De Mal a Pior|1x01": {
+    "entrou_em": "2026-12-02"
+   },
+   "De Mal a Pior|1x02": {
+    "entrou_em": "2026-12-02"
+   },
+   "De Mal a Pior|1x03": {
+    "entrou_em": "2026-12-02"
+   },
+   "De Mal a Pior|1x04": {
+    "entrou_em": "2026-12-02"
+   },
+   "De Mal a Pior|1x05": {
+    "entrou_em": "2026-12-02"
+   },
+   "De Mal a Pior|1x06": {
+    "entrou_em": "2026-12-02"
+   },
+   "O Senhor dos Anéis: Os Anéis de Poder|3x01": {
+    "entrou_em": "2026-12-02"
+   },
+   "O Senhor dos Anéis: Os Anéis de Poder|3x02": {
+    "entrou_em": "2026-12-02"
+   },
+   "O Senhor dos Anéis: Os Anéis de Poder|3x03": {
+    "entrou_em": "2026-12-02"
+   },
+   "O Senhor dos Anéis: Os Anéis de Poder|3x04": {
+    "entrou_em": "2026-12-02"
+   },
+   "O Senhor dos Anéis: Os Anéis de Poder|3x05": {
+    "entrou_em": "2026-12-02"
+   },
+   "O Senhor dos Anéis: Os Anéis de Poder|3x06": {
+    "entrou_em": "2026-12-02"
+   },
+   "Dragon Ball Super: Beerus|1x07": {
+    "entrou_em": "2026-12-02"
+   },
+   "O Instituto|2x03": {
+    "entrou_em": "2026-12-02"
+   },
+   "Segurança Nacional|1x01": {
+    "entrou_em": "2026-12-02"
+   },
+   "Blade Runner 2099|1x01": {
+    "entrou_em": "2026-12-02"
+   },
+   "Blade Runner 2099|1x02": {
+    "entrou_em": "2026-12-02"
+   },
+   "Blade Runner 2099|1x03": {
+    "entrou_em": "2026-12-02"
+   },
+   "Blade Runner 2099|1x04": {
+    "entrou_em": "2026-12-02"
+   },
+   "Blade Runner 2099|1x05": {
+    "entrou_em": "2026-12-02"
+   },
+   "Blade Runner 2099|1x06": {
+    "entrou_em": "2026-12-02"
+   },
+   "Blade Runner 2099|1x07": {
+    "entrou_em": "2026-12-02"
+   },
+   "Blade Runner 2099|1x08": {
+    "entrou_em": "2026-12-02"
+   },
+   "O Senhor dos Anéis: Os Anéis de Poder|3x07": {
+    "entrou_em": "2026-12-02"
+   },
+   "O Senhor dos Anéis: Os Anéis de Poder|3x08": {
+    "entrou_em": "2026-12-02"
+   },
+   "12 12 12|1x04": {
+    "entrou_em": "2026-12-02"
+   },
+   "Awkwafina - A Cozinheira Improvável|1x05": {
+    "entrou_em": "2026-12-02"
+   },
+   "Noturno|1x06": {
+    "entrou_em": "2026-12-02"
+   },
+   "Tudo É Justo|2x06": {
+    "entrou_em": "2026-12-02"
+   },
+   "Line of Fire|1x04": {
+    "entrou_em": "2026-12-02"
+   },
+   "Delegado|1x05": {
+    "entrou_em": "2026-12-02"
+   },
+   "Percy Jackson e os Olimpianos|3x03": {
+    "entrou_em": "2026-12-02"
+   },
+   "Percy Jackson e os Olimpianos|3x04": {
+    "entrou_em": "2026-12-02"
+   },
+   "Dragon Ball Super: Beerus|1x08": {
+    "entrou_em": "2026-12-02"
+   },
+   "O Instituto|2x04": {
+    "entrou_em": "2026-12-02"
+   },
+   "Segurança Nacional|1x02": {
+    "entrou_em": "2026-12-02"
+   },
+   "Red River|1x22": {
+    "entrou_em": "2026-12-02"
+   },
+   "Scrubs|2x09": {
+    "entrou_em": "2026-12-02"
+   },
+   "Tudo É Justo|2x07": {
+    "entrou_em": "2026-12-02"
+   },
+   "Tudo É Justo|2x08": {
+    "entrou_em": "2026-12-02"
+   },
+   "The Exiled Heavy Knight Knows How to Game the System|1x23": {
+    "entrou_em": "2026-12-03"
    }
   }
  }

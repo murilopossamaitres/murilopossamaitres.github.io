@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — terça-feira, 1 de dezembro de 2026",
-  "atualizado_em": "2026-12-03T12:47-03:00",
+  "atualizado_em": "2026-12-03T15:01-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -387,21 +387,21 @@
           "nome_original": null,
           "status": "🟢",
           "progresso": {
-            "texto": "462/472",
-            "vistos": 462,
+            "texto": "463/472",
+            "vistos": 463,
             "total": 472
           },
           "proximo": {
-            "texto": "22x15 - Take Me to the River / Leve-me para o Rio",
-            "codigo": "22x15",
-            "titulo_en": "Take Me to the River",
-            "titulo_pt": "Leve-me para o Rio",
+            "texto": "22x16 - Feel It Still / Ainda Sinto",
+            "codigo": "22x16",
+            "titulo_en": "Feel It Still",
+            "titulo_pt": "Ainda Sinto",
             "rotulo": "próximo",
             "duracao": "43 min"
           },
           "brasil": "T1 a T22 no Disney+ (T23 no ar nos EUA desde quinta-feira, 15 de outubro de 2026)",
           "notas": [
-            "22x10 a 22x12 vistos em 02/12/2026 (Bingers; último visto 22x12). 22x08 EN: \"Heavy on Me\" visto em 12/11/2026 no Banco de Séries (serieid 5577; nota 8,5, média 8,25), Bingers (nota 4,5) e Bingebase (nota 9, média 8,7). Sem título em português (o Disney+ mantém os nomes em inglês nesta temporada). Não é final de temporada nem de série."
+            "22x15 \"Leve-me para o Rio\" (EN: \"Take Me to the River\"; títulos oficiais no Disney+ BR) visto em 03/12/2026 ~13h06 (horário de Brasília) no Banco de Séries (nota 8,5, média 8,12 com 781 notas) e no Bingebase (nota 9; o Bingebase traz o PT \"Leve-me ao rio\", vale o Disney+). Bingers marcado por outro processo. T22 15/18. Próximo: 22x16 \"Ainda Sinto\" (EN: \"Feel It Still\"; Disney+ BR), no ar no Disney+ Brasil desde 07/10/2026 (T22 inteira, Guia Disney+ Brasil). O 22x18 é o final da temporada; não é final de série. 22x10 a 22x12 vistos em 02/12/2026; 22x08 \"Heavy on Me\" visto em 12/11/2026."
           ]
         },
         {
