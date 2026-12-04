@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — terça-feira, 1 de dezembro de 2026",
-  "atualizado_em": "2026-12-04T01:30-03:00",
+  "atualizado_em": "2026-12-04T05:38-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -829,6 +829,28 @@
           ]
         },
         {
+          "nome": "The Exiled Heavy Knight Knows How to Game the System",
+          "nome_original": null,
+          "status": "🟢",
+          "progresso": {
+            "texto": "22/26",
+            "vistos": 22,
+            "total": 26
+          },
+          "proximo": {
+            "texto": "1x23 - Three-armed God of Death",
+            "codigo": "1x23",
+            "titulo_en": "Three-armed God of Death",
+            "titulo_pt": null,
+            "rotulo": "próximo",
+            "duracao": "30 min"
+          },
+          "brasil": "Crunchyroll (1x23 no ar desde quinta-feira, 3 de dezembro de 2026; legendado)",
+          "notas": [
+            "Sem nome oficial em português na Crunchyroll Brasil (nome em inglês do TVmaze; página da Crunchyroll não pôde ser conferida sem navegador). O 1x22 foi visto em 26/11/2026. Semanal às quintas; o final da temporada (1x26) sai na quinta-feira, 24 de dezembro de 2026. Não é final de temporada nem de série"
+          ]
+        },
+        {
           "nome": "Tudo É Justo",
           "nome_original": "All's Fair",
           "status": "🟢",
@@ -1518,9 +1540,14 @@
             "ofertas": [],
             "fonte_url": "https://itunes.apple.com/lookup?id=6811235064&country=br",
             "fonte_nome": "Apple TV Brasil",
-            "obs": "Pré-venda na Apple TV só nos EUA (lançamento digital lá em terça-feira, 8 de dezembro de 2026); o título não existe na loja brasileira",
+            "obs": "Pré-venda na Apple TV só nos EUA (lançamento digital lá em terça-feira, 15 de dezembro de 2026); o título não existe na loja brasileira",
             "verificado_em": "2026-12-02"
-          }
+          },
+          "campos_novos": [
+            "encomenda"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-05T05:38-03:00"
         },
         {
           "titulo": "Batman: A Queda do Morcego - Parte 3",

@@ -828,8 +828,8 @@
    }
   },
   "filmes|Batman: Knightfall Part 2: Knightquest|2026": {
-   "hash": "a107a92b5ed1be2b",
-   "desde": "2026-10-23T16:53-03:00",
+   "hash": "03df08358c7a7311",
+   "desde": "2026-12-04T05:38-03:00",
    "campos": {
     "titulo": {
      "hash": "e7b9ac8aaaf825d8",
@@ -860,8 +860,8 @@
      "desde": "2026-10-22T08:00-03:00"
     },
     "encomenda": {
-     "hash": "52a612996f5bc31f",
-     "desde": "2026-10-23T16:58-03:00"
+     "hash": "36ff01c08dc143e0",
+     "desde": "2026-12-04T05:38-03:00"
     }
    }
   },
@@ -1125,48 +1125,6 @@
     }
    }
   },
-  "lancamentos|Delegado": {
-   "hash": "a637eb08789f7ced",
-   "desde": "2026-11-27T05:34-03:00",
-   "campos": {
-    "nome": {
-     "hash": "3bca49533e333c72",
-     "desde": "2026-10-31T05:49-03:00"
-    },
-    "nome_original": {
-     "hash": "2be88ca4242c76e8",
-     "desde": "2026-10-31T05:49-03:00"
-    },
-    "episodios": {
-     "hash": "7f849f69c560f277",
-     "desde": "2026-11-27T05:34-03:00"
-    },
-    "progresso": {
-     "hash": "25998e074d5482c6",
-     "desde": "2026-11-27T05:34-03:00"
-    },
-    "titulo_pt_nota": {
-     "hash": "2b128611c29c495f",
-     "desde": "2026-11-27T05:34-03:00"
-    },
-    "transmissao": {
-     "hash": "d46ef29b6299e2af",
-     "desde": "2026-11-27T05:34-03:00"
-    },
-    "brasil": {
-     "hash": "a759e9e4a76a6658",
-     "desde": "2026-11-27T05:34-03:00"
-    },
-    "duracao": {
-     "hash": "8a1f870ffe6dc138",
-     "desde": "2026-11-27T05:34-03:00"
-    },
-    "notas:Título oficial (série brasileira). O 1x04 \"Velhos Amigos\" foi visto em 24/11/2026. O 1x06 (\"Tempo que Corre, Verdade que Foge\") sai na sexta-feira, 4 de dezembro de 2026, e o final da temporada (1x07, \"Cair pra Cima\") na sexta-feira, 11 de dezembro de 2026. Não é final de temporada nem de série": {
-     "hash": "1",
-     "desde": "2026-11-27T05:34-03:00"
-    }
-   }
-  },
   "novidades|Disney Twisted-Wonderland: A Série|T2": {
    "hash": "bf4d785071b901ef",
    "desde": "2026-11-01T05:43-03:00",
@@ -1420,82 +1378,6 @@
     "notas:Título oficial no Brasil: \"De Mal a Pior\"": {
      "hash": "1",
      "desde": "2026-11-06T05:47-03:00"
-    }
-   }
-  },
-  "episodio_hoje|Delegado": {
-   "hash": "8e9e15a8f4f79e10",
-   "desde": "2026-11-27T05:34-03:00",
-   "campos": {
-    "nome": {
-     "hash": "3bca49533e333c72",
-     "desde": "2026-11-06T05:47-03:00"
-    },
-    "nome_original": {
-     "hash": "2be88ca4242c76e8",
-     "desde": "2026-11-06T05:47-03:00"
-    },
-    "status": {
-     "hash": "6045bfc7dbf0dcb4",
-     "desde": "2026-11-06T05:47-03:00"
-    },
-    "progresso": {
-     "hash": "36ecdbf6609b67b4",
-     "desde": "2026-11-27T05:34-03:00"
-    },
-    "proximo": {
-     "hash": "190f3a30c4c8e81b",
-     "desde": "2026-11-27T05:34-03:00"
-    },
-    "transmissao": {
-     "hash": "9c6863804a79c0c3",
-     "desde": "2026-11-27T05:34-03:00"
-    },
-    "brasil": {
-     "hash": "1d6a34d1933bd106",
-     "desde": "2026-11-27T05:34-03:00"
-    },
-    "notas:Título oficial (série brasileira). O 1x04 \"Velhos Amigos\" foi visto em 24/11/2026. O 1x06 sai na sexta-feira, 4 de dezembro de 2026, e o final da temporada (1x07, \"Cair pra Cima\") na sexta-feira, 11 de dezembro de 2026. Não é final de temporada nem de série": {
-     "hash": "1",
-     "desde": "2026-11-27T05:34-03:00"
-    }
-   }
-  },
-  "episodio_hoje|Awkwafina - A Cozinheira Improvável": {
-   "hash": "1169b5115459e714",
-   "desde": "2026-11-27T05:34-03:00",
-   "campos": {
-    "nome": {
-     "hash": "c91926cfb4199386",
-     "desde": "2026-11-06T05:47-03:00"
-    },
-    "nome_original": {
-     "hash": "81259bf2a451298b",
-     "desde": "2026-11-27T05:34-03:00"
-    },
-    "status": {
-     "hash": "6045bfc7dbf0dcb4",
-     "desde": "2026-11-13T05:43-03:00"
-    },
-    "progresso": {
-     "hash": "36ecdbf6609b67b4",
-     "desde": "2026-11-27T05:34-03:00"
-    },
-    "proximo": {
-     "hash": "3cadad388512ca44",
-     "desde": "2026-11-27T05:34-03:00"
-    },
-    "transmissao": {
-     "hash": "b39e4375af2dee0f",
-     "desde": "2026-11-27T05:34-03:00"
-    },
-    "brasil": {
-     "hash": "4c12608653688fde",
-     "desde": "2026-11-13T05:43-03:00"
-    },
-    "notas:\"Nora Aprende a Servir\" é o título oficial. O 1x04 \"Tiki no Havaí\" foi visto em 23/11/2026. 8 episódios; o 1x06 (\"Nora Cria o Cardápio\", \"Nora Designs Her Menu\", tradução própria) sai na sexta-feira, 4 de dezembro de 2026 (TVmaze), e o final da temporada (1x08, \"Inauguração\") na sexta-feira, 18 de dezembro de 2026. Não é final de temporada nem de série": {
-     "hash": "1",
-     "desde": "2026-11-27T05:34-03:00"
     }
    }
   },
@@ -2016,44 +1898,6 @@
     "texto": {
      "hash": "403757c4c4d14050",
      "desde": "2026-11-20T05:45-03:00"
-    }
-   }
-  },
-  "episodio_hoje|Percy Jackson e os Olimpianos": {
-   "hash": "227b202e25d0d333",
-   "desde": "2026-11-27T05:34-03:00",
-   "campos": {
-    "nome": {
-     "hash": "89de2f96358bc93d",
-     "desde": "2026-11-20T05:45-03:00"
-    },
-    "nome_original": {
-     "hash": "695f84b65a06db45",
-     "desde": "2026-11-20T05:45-03:00"
-    },
-    "status": {
-     "hash": "6045bfc7dbf0dcb4",
-     "desde": "2026-11-20T05:45-03:00"
-    },
-    "progresso": {
-     "hash": "523b0a3a643d3543",
-     "desde": "2026-11-27T05:34-03:00"
-    },
-    "proximo": {
-     "hash": "4898335490ff922c",
-     "desde": "2026-11-27T05:34-03:00"
-    },
-    "transmissao": {
-     "hash": "9f07e73622dd0c21",
-     "desde": "2026-11-27T05:34-03:00"
-    },
-    "brasil": {
-     "hash": "25e2cab9a534a1d8",
-     "desde": "2026-11-27T05:34-03:00"
-    },
-    "notas:Títulos oficiais no Disney+. O 3x02 foi visto em 26/11/2026. O 3x05 e o 3x06 saem na sexta-feira, 4 de dezembro de 2026, e o final da temporada (3x07 e 3x08) na sexta-feira, 11 de dezembro de 2026. Não é final de temporada nem de série": {
-     "hash": "1",
-     "desde": "2026-11-27T05:34-03:00"
     }
    }
   },
@@ -2868,6 +2712,40 @@
     "duracao": {
      "hash": "e9dc3acfbcab597c",
      "desde": "2026-12-04T01:30-03:00"
+    }
+   }
+  },
+  "episodio_recente|The Exiled Heavy Knight Knows How to Game the System": {
+   "hash": "eb62a38266e18f65",
+   "desde": "2026-12-04T05:38-03:00",
+   "campos": {
+    "nome": {
+     "hash": "1fc0a708f3a19c4c",
+     "desde": "2026-12-04T05:38-03:00"
+    },
+    "nome_original": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-04T05:38-03:00"
+    },
+    "status": {
+     "hash": "6045bfc7dbf0dcb4",
+     "desde": "2026-12-04T05:38-03:00"
+    },
+    "progresso": {
+     "hash": "0a2bf0801e76adeb",
+     "desde": "2026-12-04T05:38-03:00"
+    },
+    "proximo": {
+     "hash": "f475f15cd8af6171",
+     "desde": "2026-12-04T05:38-03:00"
+    },
+    "brasil": {
+     "hash": "2ae9a922008a17fe",
+     "desde": "2026-12-04T05:38-03:00"
+    },
+    "notas:Sem nome oficial em português na Crunchyroll Brasil (nome em inglês do TVmaze; página da Crunchyroll não pôde ser conferida sem navegador). O 1x22 foi visto em 26/11/2026. Semanal às quintas; o final da temporada (1x26) sai na quinta-feira, 24 de dezembro de 2026. Não é final de temporada nem de série": {
+     "hash": "1",
+     "desde": "2026-12-04T05:38-03:00"
     }
    }
   }
