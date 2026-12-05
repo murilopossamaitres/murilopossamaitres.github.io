@@ -330,8 +330,8 @@
    }
   },
   "ativas_atrasadas|Grey's Anatomy": {
-   "hash": "7fb54af57914fbad",
-   "desde": "2026-12-03T20:44-03:00",
+   "hash": "6b99572d9cd5bbf6",
+   "desde": "2026-12-04T21:31-03:00",
    "campos": {
     "nome": {
      "hash": "77dd6894e4aa3c00",
@@ -346,20 +346,20 @@
      "desde": "2026-10-30T05:35-03:00"
     },
     "progresso": {
-     "hash": "895b1daa66cded32",
-     "desde": "2026-12-03T20:43-03:00"
+     "hash": "016f6d210ea9f7b5",
+     "desde": "2026-12-04T21:31-03:00"
     },
     "proximo": {
-     "hash": "362435fc5adac59f",
-     "desde": "2026-12-03T20:44-03:00"
+     "hash": "2a0c6411ce7a4871",
+     "desde": "2026-12-04T21:31-03:00"
     },
     "brasil": {
      "hash": "8d08809cfb4b6521",
      "desde": "2026-10-30T05:35-03:00"
     },
-    "notas:22x16 \"Ainda Sinto\" (EN: \"Feel It Still\"; títulos oficiais no Disney+ BR) visto em 03/12/2026 20h39 (horário de Brasília) no Banco de Séries (nota 8,5, média 8,33 com 777 notas) e no Bingebase (nota 9). Bingers marcado via API /scrobble com nota 4,5. T22 16/18. Próximo: 22x17 \"Através do Fogo\" (EN: \"Through the Fire\"; Disney+ BR), no ar no Disney+ Brasil desde 07/10/2026 (T22 inteira, Guia Disney+ Brasil). O 22x18 é o final da temporada; não é final de série. 22x15 \"Leve-me para o Rio\" (EN: \"Take Me to the River\") visto em 03/12/2026 ~13h06; 22x10 a 22x12 vistos em 02/12/2026; 22x08 \"Heavy on Me\" visto em 12/11/2026.": {
+    "notas:22x17 \"Através do Fogo\" (EN: \"Through the Fire\"; títulos oficiais no Disney+ BR) visto em 04/12/2026 21h30 (horário de Brasília) no Banco de Séries (nota 8,5, média 8,33 com 774 notas) e no Bingebase (nota 10, média 9,5 com 9 notas; «Vou ver depois» para anteriores). Bingers marcado via API /scrobble com nota 4,5. T22 17/18. Próximo: 22x18 \"Ponte Sobre Água Turbulentas\" (EN: \"Bridge Over Troubled Water\"; Disney+ BR), no ar no Disney+ Brasil desde 07/10/2026 (T22 inteira, Guia Disney+ Brasil). O 22x18 é o final da temporada; não é final de série. 22x16 \"Ainda Sinto\" (EN: \"Feel It Still\") visto em 03/12/2026 20h39; 22x15 \"Leve-me para o Rio\" (EN: \"Take Me to the River\") visto em 03/12/2026 ~13h06.": {
      "hash": "1",
-     "desde": "2026-12-03T20:44-03:00"
+     "desde": "2026-12-04T21:31-03:00"
     }
    }
   },
@@ -1788,48 +1788,6 @@
     "notas:Nome em português ainda não divulgado. O 2x05 \"Liberty Sem Amarras\" foi visto em 25/11/2026. O 2x07 (EN: \"Frenemies\") sai na quarta-feira, 2 de dezembro de 2026, segundo o Guia Disney+ Brasil e a Exame; a Oficina da Net (lista da semana, 23/11) listou o 2x06 e o 2x07 em 25/11, sem confirmação de que o 2x07 tenha entrado; em 27/11 o Banco de Séries passou a contar 16 episódios (inclui o 2x07), e o Bingers segue com o próximo 2x06. O final da temporada (2x08, EN: \"Carr Crash\") é na quarta-feira, 2 de dezembro de 2026 (Bingebase: 09/12; o Olhar Digital, em 30/11, lista o episódio 8 como final de temporada no Disney+ na quarta-feira, 2 de dezembro de 2026). Não é final de temporada nem de série. Em 02/12/2026: Disney+ (artigo oficial \"Explore o Disney+\"), Exame e Largão do Controle dão o 2x07 e o 2x08 (final) juntos hoje; o Maratonr lista o 2x07 (\"Aminimigo\") já em 25/11 e o Estadão fala em 7 episódios disponíveis; o Bingers ainda aponta o próximo 2x06": {
      "hash": "1",
      "desde": "2026-12-02T05:29-03:00"
-    }
-   }
-  },
-  "lancamentos|Percy Jackson e os Olimpianos": {
-   "hash": "3ef3f1cece2f3d48",
-   "desde": "2026-11-27T20:42-03:00",
-   "campos": {
-    "nome": {
-     "hash": "89de2f96358bc93d",
-     "desde": "2026-11-20T05:45-03:00"
-    },
-    "nome_original": {
-     "hash": "695f84b65a06db45",
-     "desde": "2026-11-20T05:45-03:00"
-    },
-    "episodios": {
-     "hash": "15aae51f55af94ac",
-     "desde": "2026-11-27T20:42-03:00"
-    },
-    "progresso": {
-     "hash": "0ead36e6aa61c418",
-     "desde": "2026-11-27T20:42-03:00"
-    },
-    "titulo_pt_nota": {
-     "hash": "a91c80395602c47e",
-     "desde": "2026-11-27T20:42-03:00"
-    },
-    "transmissao": {
-     "hash": "aeb96a8945f6d195",
-     "desde": "2026-11-27T20:42-03:00"
-    },
-    "brasil": {
-     "hash": "8b962e35d2d82e15",
-     "desde": "2026-11-27T20:42-03:00"
-    },
-    "duracao": {
-     "hash": "d13829dac20f8209",
-     "desde": "2026-11-20T05:45-03:00"
-    },
-    "notas:Título oficial no Disney+ (TechTudo, Exame e Capricho). O 3x05 (\"Eu Tenho um Problema Sério\") e o 3x06 (\"Eu Luto com o Gêmeo Malvado do Papai Noel\") saem na sexta-feira, 4 de dezembro de 2026, e o final da temporada (3x08, \"Os Deuses Votam em Como Nos Matar\") na sexta-feira, 11 de dezembro de 2026. Não é final de temporada nem de série": {
-     "hash": "1",
-     "desde": "2026-11-27T20:42-03:00"
     }
    }
   },

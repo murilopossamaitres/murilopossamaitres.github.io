@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — terça-feira, 1 de dezembro de 2026",
-  "atualizado_em": "2026-12-04T15:47-03:00",
+  "atualizado_em": "2026-12-04T21:31-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -588,21 +588,21 @@
           "nome_original": null,
           "status": "🟢",
           "progresso": {
-            "texto": "464/472",
-            "vistos": 464,
+            "texto": "465/472",
+            "vistos": 465,
             "total": 472
           },
           "proximo": {
-            "texto": "22x17 - Through the Fire / Através do Fogo",
-            "codigo": "22x17",
-            "titulo_en": "Through the Fire",
-            "titulo_pt": "Através do Fogo",
+            "texto": "22x18 - Bridge over Troubled Water",
+            "codigo": "22x18",
+            "titulo_en": "Bridge over Troubled Water",
+            "titulo_pt": "Ponte Sobre Água Turbulentas",
             "rotulo": "próximo",
             "duracao": "43 min"
           },
           "brasil": "T1 a T22 no Disney+ (T23 no ar nos EUA desde quinta-feira, 15 de outubro de 2026)",
           "notas": [
-            "22x16 \"Ainda Sinto\" (EN: \"Feel It Still\"; títulos oficiais no Disney+ BR) visto em 03/12/2026 20h39 (horário de Brasília) no Banco de Séries (nota 8,5, média 8,33 com 777 notas) e no Bingebase (nota 9). Bingers marcado via API /scrobble com nota 4,5. T22 16/18. Próximo: 22x17 \"Através do Fogo\" (EN: \"Through the Fire\"; Disney+ BR), no ar no Disney+ Brasil desde 07/10/2026 (T22 inteira, Guia Disney+ Brasil). O 22x18 é o final da temporada; não é final de série. 22x15 \"Leve-me para o Rio\" (EN: \"Take Me to the River\") visto em 03/12/2026 ~13h06; 22x10 a 22x12 vistos em 02/12/2026; 22x08 \"Heavy on Me\" visto em 12/11/2026."
+            "22x17 \"Através do Fogo\" (EN: \"Through the Fire\"; títulos oficiais no Disney+ BR) visto em 04/12/2026 21h30 (horário de Brasília) no Banco de Séries (nota 8,5, média 8,33 com 774 notas) e no Bingebase (nota 10, média 9,5 com 9 notas; «Vou ver depois» para anteriores). Bingers marcado via API /scrobble com nota 4,5. T22 17/18. Próximo: 22x18 \"Ponte Sobre Água Turbulentas\" (EN: \"Bridge Over Troubled Water\"; Disney+ BR), no ar no Disney+ Brasil desde 07/10/2026 (T22 inteira, Guia Disney+ Brasil). O 22x18 é o final da temporada; não é final de série. 22x16 \"Ainda Sinto\" (EN: \"Feel It Still\") visto em 03/12/2026 20h39; 22x15 \"Leve-me para o Rio\" (EN: \"Take Me to the River\") visto em 03/12/2026 ~13h06."
           ]
         },
         {
