@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#1c1f26" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f7f4ee" media="(prefers-color-scheme: light)">
+<meta name="description" content="How Murilo Possamai Tres builds with Grok Bot: specialized agents, company back office, a 24/7 café on X, and a public TV-show tracker.">
+<title>Murilo Possamai Tres — Building with Grok</title>
+<style>
+:root{
+ --bg:#1c1f26;--bg2:#21252d;--line:#343945;
+ --txt:#e6e6e6;--txt2:#cfd2d8;--mut:#a3a8b3;--hdr:#232731;
+ --c:#93aad3;--link:#93aad3;
+}
+@media (prefers-color-scheme: light){:root{
+ --bg:#f7f4ee;--bg2:#f2eee6;--line:#e3dccf;
+ --txt:#33363b;--txt2:#45484e;--mut:#6b6f76;--hdr:#efe9de;
+ --c:#4a6ca3;--link:#4a6ca3;
+}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--txt);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;
+ -webkit-font-smoothing:antialiased}
+header.top{padding:32px 20px 22px;background:var(--hdr);border-bottom:1px solid var(--line)}
+header.top h1{margin:0;font-size:1.85rem;line-height:1.2;letter-spacing:-.01em;font-weight:750}
+header.top h1 span{color:var(--c)}
+main{padding:4px 14px 44px;max-width:760px;margin:0 auto}
+article{margin:26px 0 0;padding:22px 18px 8px;border-radius:20px;background:var(--bg2);
+ border:1px solid var(--line);border-top:3px solid var(--c)}
+p{margin:0 0 16px;color:var(--txt2);overflow-wrap:anywhere}
+p.links{margin:22px 0 12px;padding-top:16px;border-top:1px solid var(--line);color:var(--mut)}
+p.links a{color:var(--link);text-decoration:none;font-weight:650}
+p.links a:hover,p.links a:focus-visible{text-decoration:underline;text-decoration-thickness:2px}
+p.links .sep{margin:0 .6em;color:var(--mut)}
+a{color:var(--link)}
+@media (min-width:700px){
+ body{font-size:16.5px}
+ header.top{padding:44px 32px 28px}
+ header.top h1{font-size:2.2rem}
+ main{padding:4px 28px 52px}
+ article{padding:26px 28px 16px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+<h1>Murilo Possamai Tres — <span>Building with Grok</span></h1>
+</header>
+<main>
+<article>
+<p>I build a personal operating system on Grok Bot: 17 specialized agents plus my own infrastructure, automating both everyday life and two projects I run.</p>
+<p>For 2PiR Engenharia, my civil-engineering firm, agents post incoming invoices and bills into OneDrive ledgers, issue weekday payment briefings, check account inflows, remind me about municipal service tax, download official e-invoices, and back up the company folder.</p>
+<p>Brasiletto Café is a fictional café I created on X. A custom 24/7 assistant (S.A.R.A.) takes orders in DMs, publishes them on the timeline, and runs a daily special, backed by an always-on server and Telegram bots.</p>
+<p>I also built a public tracker of the anime, movies, and series I watch (Brazilian release dates, progress and schedule) on GitHub Pages, updated automatically every day and whenever I log an episode. A webhook server delivers role-play turns from X Chat and Telegram so an agent can draft the next turn and send it only after I approve. Other agents watch several inboxes, compare and track purchases, review card statements, draft WhatsApp and X replies in the right language, monitor university grades from a Brazil-based VPS, log books, and follow music releases. I set up a personal Google OAuth app, manage iCloud contacts over CardDAV, and use Cloudflare Workers and DNS.</p>
+<p>Roughly 60–70 scheduled routines plus event-driven webhooks and 24/7 bots, and nothing is sent, posted or paid without my approval.</p>
+<p class="links"><a href="https://murilopossamaitres.github.io">Live tracker</a><span class="sep">·</span><a href="https://github.com/murilopossamaitres">GitHub</a><span class="sep">·</span><a href="https://x.com/GrtDoRS">X</a></p>
+</article>
+</main>
+</body>
+</html>
