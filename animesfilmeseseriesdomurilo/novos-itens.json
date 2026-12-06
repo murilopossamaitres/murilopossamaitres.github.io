@@ -1495,132 +1495,6 @@
     }
    }
   },
-  "lancamentos|Dragon Ball Super: Beerus": {
-   "hash": "19052b21437c3bb9",
-   "desde": "2026-11-29T05:40-03:00",
-   "campos": {
-    "nome": {
-     "hash": "af6533b8671afb89",
-     "desde": "2026-11-15T05:32-03:00"
-    },
-    "nome_original": {
-     "hash": "2be88ca4242c76e8",
-     "desde": "2026-11-15T05:32-03:00"
-    },
-    "episodios": {
-     "hash": "307e7479b9553dc7",
-     "desde": "2026-11-29T05:40-03:00"
-    },
-    "progresso": {
-     "hash": "d88da5b25b839c62",
-     "desde": "2026-11-29T05:40-03:00"
-    },
-    "titulo_pt_nota": {
-     "hash": "a0cd9ae40ceae31f",
-     "desde": "2026-11-29T05:40-03:00"
-    },
-    "transmissao": {
-     "hash": "f7b824bcfa54cf4e",
-     "desde": "2026-11-15T05:32-03:00"
-    },
-    "brasil": {
-     "hash": "98e32f0fe2e02e90",
-     "desde": "2026-11-29T05:40-03:00"
-    },
-    "duracao": {
-     "hash": "d1e3ca772a8f8a49",
-     "desde": "2026-11-15T05:32-03:00"
-    },
-    "notas:Segue a saga do Freeza Dourado; não é final de temporada nem de série (19 episódios, até domingo, 14 de fevereiro de 2027). O 1x07 ainda não foi visto. Depois chega ao Disney+ (quarta-feira, 2 de dezembro de 2026), à HBO Max (sexta-feira, 4 de dezembro de 2026) e à Netflix (sábado, 5 de dezembro de 2026), segundo o Geekdama; o 1x09 sai no domingo, 6 de dezembro de 2026, às 13h, na Crunchyroll": {
-     "hash": "1",
-     "desde": "2026-11-29T05:40-03:00"
-    }
-   }
-  },
-  "lancamentos|Overgeared": {
-   "hash": "e4cfbf76125fdbda",
-   "desde": "2026-11-29T05:40-03:00",
-   "campos": {
-    "nome": {
-     "hash": "074a984872e1e4d8",
-     "desde": "2026-11-15T05:32-03:00"
-    },
-    "nome_original": {
-     "hash": "2be88ca4242c76e8",
-     "desde": "2026-11-15T05:32-03:00"
-    },
-    "episodios": {
-     "hash": "32cefd129206a158",
-     "desde": "2026-11-29T05:40-03:00"
-    },
-    "progresso": {
-     "hash": "d7ab564899592208",
-     "desde": "2026-11-29T05:40-03:00"
-    },
-    "titulo_pt_nota": {
-     "hash": "a70827f37a3214c5",
-     "desde": "2026-11-29T05:40-03:00"
-    },
-    "transmissao": {
-     "hash": "fbf6a8b72eb11616",
-     "desde": "2026-11-15T05:32-03:00"
-    },
-    "brasil": {
-     "hash": "daac1f7cc8fefb02",
-     "desde": "2026-11-22T05:38-03:00"
-    },
-    "duracao": {
-     "hash": "b7b5d4ea7ac1a1f4",
-     "desde": "2026-11-15T05:32-03:00"
-    },
-    "notas:O Banco de Séries e o Bingers marcam as datas às sextas (1x10 na sexta-feira, 4 de dezembro de 2026); o 1x11 sai no domingo, 6 de dezembro de 2026, e o final da temporada (1x12) no domingo, 13 de dezembro de 2026. Não é final de temporada nem de série": {
-     "hash": "1",
-     "desde": "2026-11-29T05:40-03:00"
-    }
-   }
-  },
-  "lancamentos|O Instituto": {
-   "hash": "29aa6964b8c13619",
-   "desde": "2026-11-29T05:40-03:00",
-   "campos": {
-    "nome": {
-     "hash": "431bbe6e81675e5a",
-     "desde": "2026-11-15T05:32-03:00"
-    },
-    "nome_original": {
-     "hash": "e91ae47023f9f183",
-     "desde": "2026-11-15T05:32-03:00"
-    },
-    "episodios": {
-     "hash": "e44c92aff5dee07d",
-     "desde": "2026-11-29T05:40-03:00"
-    },
-    "progresso": {
-     "hash": "0ead36e6aa61c418",
-     "desde": "2026-11-29T05:40-03:00"
-    },
-    "titulo_pt_nota": {
-     "hash": "c8079cbce48c4365",
-     "desde": "2026-11-29T05:40-03:00"
-    },
-    "transmissao": {
-     "hash": "295323f7e3d823b0",
-     "desde": "2026-11-15T05:32-03:00"
-    },
-    "brasil": {
-     "hash": "025679f84499e885",
-     "desde": "2026-11-29T05:40-03:00"
-    },
-    "duracao": {
-     "hash": "465d9e1d17ada73d",
-     "desde": "2026-11-15T05:32-03:00"
-    },
-    "notas:O 2x03 ainda não foi visto (10/12). Semanal aos domingos; o 2x05 (\"The Scraper\") sai no domingo, 6 de dezembro de 2026, e o final da temporada (2x08, EN: \"The Other Side\") no domingo, 27 de dezembro de 2026. Nomes em português não divulgados. Não é final de temporada nem de série": {
-     "hash": "1",
-     "desde": "2026-11-29T05:40-03:00"
-    }
-   }
-  },
   "novidades|Only Murders in the Building|T6": {
    "hash": "2567468517d0ad58",
    "desde": "2026-12-01T05:33-03:00",
@@ -2780,6 +2654,40 @@
     "ep_titulos": {
      "hash": "efe20ea779e9299b",
      "desde": "2026-12-06T05:29-03:00"
+    }
+   }
+  },
+  "filmes|Spider-Man: Beyond the Spider-Verse|2027": {
+   "hash": "e88782f3b5193b59",
+   "desde": "2026-12-06T10:12-03:00",
+   "campos": {
+    "titulo": {
+     "hash": "1d3cd6a8124e71a9",
+     "desde": "2026-12-06T10:12-03:00"
+    },
+    "titulo_original": {
+     "hash": "27e04ea0d8be7a3c",
+     "desde": "2026-12-06T10:12-03:00"
+    },
+    "ano": {
+     "hash": "a91b2ee6e16204bd",
+     "desde": "2026-12-06T10:12-03:00"
+    },
+    "tipo_lancamento": {
+     "hash": "661dca9f115f5f43",
+     "desde": "2026-12-06T10:12-03:00"
+    },
+    "cinema_brasil": {
+     "hash": "0c42344947bfa983",
+     "desde": "2026-12-06T10:12-03:00"
+    },
+    "aluguel_compra": {
+     "hash": "b638090d496b9b37",
+     "desde": "2026-12-06T10:12-03:00"
+    },
+    "streaming": {
+     "hash": "24a0b52d88f407a7",
+     "desde": "2026-12-06T10:12-03:00"
     }
    }
   }

@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — terça-feira, 1 de dezembro de 2026",
-  "atualizado_em": "2026-12-06T05:30-03:00",
+  "atualizado_em": "2026-12-06T10:12-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -1364,6 +1364,54 @@
             "fonte_nome": null,
             "verificado_em": "2026-12-02"
           }
+        },
+        {
+          "titulo": "Homem-Aranha: Além do Aranhaverso",
+          "titulo_original": "Spider-Man: Beyond the Spider-Verse",
+          "ano": "2027",
+          "tipo_lancamento": {
+            "emoji": "🏷️",
+            "rotulo": "Tipo de lançamento",
+            "valor": "cinema, depois aluguel/compra e streaming (Sony Pictures Animation; no Brasil, distribuição Sony Pictures, segundo o AdoroCinema)",
+            "notas": []
+          },
+          "cinema_brasil": {
+            "emoji": "🎟️",
+            "rotulo": "Cinema no Brasil",
+            "valor": "quinta-feira, 17 de junho de 2027 (AdoroCinema, distribuidor Sony Pictures; Letterboxd também lista essa data no Brasil)",
+            "notas": [
+              "EUA: sexta-feira, 18 de junho de 2027 (oficial, Sony Pictures Animation). A página da Sony Pictures Brasil ainda não tem ficha do filme (conferido em 06/12/2026)."
+            ]
+          },
+          "aluguel_compra": {
+            "emoji": "🛒",
+            "rotulo": "Aluguel e compra",
+            "valor": "sem data no Brasil",
+            "notas": [
+              "Data de aluguel e compra ainda não anunciada"
+            ],
+            "linhas": []
+          },
+          "streaming": {
+            "emoji": "📺",
+            "rotulo": "Streaming",
+            "valor": "sem data no Brasil",
+            "notas": [
+              "Plataforma e data no Brasil ainda não anunciadas"
+            ],
+            "linhas": []
+          },
+          "campos_novos": [
+            "titulo",
+            "titulo_original",
+            "ano",
+            "tipo_lancamento",
+            "cinema_brasil",
+            "aluguel_compra",
+            "streaming"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-07T10:12-03:00"
         },
         {
           "titulo": "Batman: A Queda do Morcego - Parte 2",
