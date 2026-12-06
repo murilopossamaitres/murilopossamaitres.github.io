@@ -1457,40 +1457,6 @@
     }
    }
   },
-  "episodio_recente|12 12 12": {
-   "hash": "e0741c529c99d3dc",
-   "desde": "2026-11-28T14:08-03:00",
-   "campos": {
-    "nome": {
-     "hash": "6222d69713141e91",
-     "desde": "2026-11-14T05:41-03:00"
-    },
-    "nome_original": {
-     "hash": "2be88ca4242c76e8",
-     "desde": "2026-11-14T05:41-03:00"
-    },
-    "status": {
-     "hash": "6045bfc7dbf0dcb4",
-     "desde": "2026-11-18T21:15-03:00"
-    },
-    "progresso": {
-     "hash": "b7d477ada76c6bfd",
-     "desde": "2026-11-27T05:34-03:00"
-    },
-    "proximo": {
-     "hash": "c665bfc7599f3778",
-     "desde": "2026-11-27T05:34-03:00"
-    },
-    "brasil": {
-     "hash": "b6ccf655620ca83a",
-     "desde": "2026-11-28T14:08-03:00"
-    },
-    "notas:Título oficial na Apple TV Brasil. 8 episódios no total; o 1x05 (\"Um pelo Dinheiro, Dois pelo Show\", \"One for the Money, Two for the Show\", tradução própria) sai na sexta-feira, 4 de dezembro de 2026 (TVmaze), e o final da temporada (1x08, \"Os Bancos Têm Que Pagar\") na sexta-feira, 25 de dezembro de 2026. Não é final de temporada nem de série": {
-     "hash": "1",
-     "desde": "2026-11-27T05:34-03:00"
-    }
-   }
-  },
   "episodio_recente|Diários de Armário: Coven Academy": {
    "hash": "8c8f5af1ec21f9f0",
    "desde": "2026-11-24T05:42-03:00",
@@ -2704,6 +2670,116 @@
     "notas:Sem nome oficial em português na Crunchyroll Brasil (nome em inglês do TVmaze; página da Crunchyroll não pôde ser conferida sem navegador). O 1x22 foi visto em 26/11/2026. Semanal às quintas; o final da temporada (1x26) sai na quinta-feira, 24 de dezembro de 2026. Não é final de temporada nem de série": {
      "hash": "1",
      "desde": "2026-12-04T05:38-03:00"
+    }
+   }
+  },
+  "lancamentos|Dragon Ball Super: Beerus|1x09": {
+   "hash": "8e29d776a30836b9",
+   "desde": "2026-12-06T05:30-03:00",
+   "campos": {
+    "nome": {
+     "hash": "af6533b8671afb89",
+     "desde": "2026-12-06T05:29-03:00"
+    },
+    "nome_original": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-06T05:29-03:00"
+    },
+    "episodios": {
+     "hash": "79622485f01535c7",
+     "desde": "2026-12-06T05:29-03:00"
+    },
+    "progresso": {
+     "hash": "8313af5fe2dc9e25",
+     "desde": "2026-12-06T05:29-03:00"
+    },
+    "brasil": {
+     "hash": "9ea25c6cfa20c020",
+     "desde": "2026-12-06T05:29-03:00"
+    },
+    "proximo": {
+     "hash": "288c1c7b66b31682",
+     "desde": "2026-12-06T05:29-03:00"
+    },
+    "ep_titulos": {
+     "hash": "e30c2227d00e43f8",
+     "desde": "2026-12-06T05:30-03:00"
+    },
+    "duracao": {
+     "hash": "d1e3ca772a8f8a49",
+     "desde": "2026-12-06T05:29-03:00"
+    }
+   }
+  },
+  "lancamentos|O Instituto|2x05": {
+   "hash": "92ec8cac43c7980e",
+   "desde": "2026-12-06T05:29-03:00",
+   "campos": {
+    "nome": {
+     "hash": "431bbe6e81675e5a",
+     "desde": "2026-12-06T05:29-03:00"
+    },
+    "nome_original": {
+     "hash": "e91ae47023f9f183",
+     "desde": "2026-12-06T05:29-03:00"
+    },
+    "episodios": {
+     "hash": "67003d1f2e03c729",
+     "desde": "2026-12-06T05:29-03:00"
+    },
+    "progresso": {
+     "hash": "d7ab564899592208",
+     "desde": "2026-12-06T05:29-03:00"
+    },
+    "brasil": {
+     "hash": "eb8d0ad92d4cc720",
+     "desde": "2026-12-06T05:29-03:00"
+    },
+    "proximo": {
+     "hash": "e5e0c6cbc74c372a",
+     "desde": "2026-12-06T05:29-03:00"
+    },
+    "ep_titulos": {
+     "hash": "6b88b8af0f642e57",
+     "desde": "2026-12-06T05:29-03:00"
+    },
+    "duracao": {
+     "hash": "465d9e1d17ada73d",
+     "desde": "2026-12-06T05:29-03:00"
+    }
+   }
+  },
+  "lancamentos|Overgeared|1x11": {
+   "hash": "1c38f1a14ebdd7ae",
+   "desde": "2026-12-06T05:29-03:00",
+   "campos": {
+    "nome": {
+     "hash": "074a984872e1e4d8",
+     "desde": "2026-12-06T05:29-03:00"
+    },
+    "nome_original": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-06T05:29-03:00"
+    },
+    "episodios": {
+     "hash": "e1c16650c6e64dd2",
+     "desde": "2026-12-06T05:29-03:00"
+    },
+    "progresso": {
+     "hash": "058089f736d331d3",
+     "desde": "2026-12-06T05:29-03:00"
+    },
+    "brasil": {
+     "hash": "ab026dd7e2ad7ab6",
+     "desde": "2026-12-06T05:29-03:00"
+    },
+    "proximo": {
+     "hash": "e066a7f2a7006118",
+     "desde": "2026-12-06T05:29-03:00"
+    },
+    "ep_titulos": {
+     "hash": "efe20ea779e9299b",
+     "desde": "2026-12-06T05:29-03:00"
     }
    }
   }

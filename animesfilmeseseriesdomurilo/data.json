@@ -1,11 +1,123 @@
 {
   "titulo": "📺 Séries — terça-feira, 1 de dezembro de 2026",
-  "atualizado_em": "2026-12-05T05:29-03:00",
+  "atualizado_em": "2026-12-06T05:30-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
       "emoji": "🎬",
-      "itens": []
+      "itens": [
+        {
+          "nome": "Dragon Ball Super: Beerus",
+          "nome_original": null,
+          "episodios": "1x09",
+          "progresso": {
+            "texto": "6/8",
+            "vistos": 6,
+            "total": 8
+          },
+          "brasil": "Crunchyroll, hoje, às 13h",
+          "notas": [],
+          "proximo": {
+            "texto": "1x07 - Resurrection 'F'",
+            "codigo": "1x07",
+            "titulo_en": "Resurrection 'F'",
+            "titulo_pt": null,
+            "rotulo": "próximo",
+            "duracao": "30 min"
+          },
+          "ep_titulos": {
+            "1x09": {
+              "en": "Clash 'F'",
+              "pt": null
+            }
+          },
+          "duracao": "30 min",
+          "campos_novos": [
+            "nome",
+            "nome_original",
+            "episodios",
+            "progresso",
+            "brasil",
+            "proximo",
+            "ep_titulos",
+            "duracao"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-07T05:30-03:00"
+        },
+        {
+          "nome": "O Instituto",
+          "nome_original": "The Institute",
+          "episodios": "2x05",
+          "progresso": {
+            "texto": "10/12",
+            "vistos": 10,
+            "total": 12
+          },
+          "brasil": "MGM+, hoje",
+          "notas": [],
+          "proximo": {
+            "texto": "2x03 - Double Cross / Traição",
+            "codigo": "2x03",
+            "titulo_en": "Double Cross",
+            "titulo_pt": "Traição",
+            "rotulo": "próximo",
+            "duracao": "60 min"
+          },
+          "ep_titulos": {
+            "2x05": {
+              "en": "The Scraper",
+              "pt": null
+            }
+          },
+          "duracao": "60 min",
+          "campos_novos": [
+            "nome",
+            "nome_original",
+            "episodios",
+            "progresso",
+            "brasil",
+            "proximo",
+            "ep_titulos",
+            "duracao"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-07T05:29-03:00"
+        },
+        {
+          "nome": "Overgeared",
+          "nome_original": null,
+          "episodios": "1x11",
+          "progresso": {
+            "texto": "visto até 1x10"
+          },
+          "brasil": "Crunchyroll, hoje, às 11h30",
+          "notas": [],
+          "proximo": {
+            "codigo": "1x11",
+            "titulo_en": null,
+            "titulo_pt": null,
+            "rotulo": "hoje"
+          },
+          "ep_titulos": {
+            "1x11": {
+              "en": null,
+              "pt": null
+            }
+          },
+          "campos_novos": [
+            "nome",
+            "nome_original",
+            "episodios",
+            "progresso",
+            "brasil",
+            "proximo",
+            "ep_titulos"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-07T05:29-03:00"
+        }
+      ]
     },
     "novidades": {
       "titulo": "Novidades de streaming no Brasil",
@@ -1307,12 +1419,7 @@
             "fonte_nome": "Apple TV Brasil",
             "obs": "Pré-venda na Apple TV só nos EUA (lançamento digital lá em terça-feira, 15 de dezembro de 2026); o título não existe na loja brasileira",
             "verificado_em": "2026-12-02"
-          },
-          "campos_novos": [
-            "encomenda"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-05T05:38-03:00"
+          }
         },
         {
           "titulo": "Batman: A Queda do Morcego - Parte 3",
