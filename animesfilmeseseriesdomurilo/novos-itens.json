@@ -265,40 +265,6 @@
     }
    }
   },
-  "ativas_atrasadas|Carrie, a Estranha": {
-   "hash": "4c05a5b342f70905",
-   "desde": "2026-11-30T05:36-03:00",
-   "campos": {
-    "nome": {
-     "hash": "d3140ae839a7accf",
-     "desde": "2026-10-22T08:00-03:00"
-    },
-    "nome_original": {
-     "hash": "e306fa9d3cecd1fe",
-     "desde": "2026-10-22T08:00-03:00"
-    },
-    "status": {
-     "hash": "052c04d5c6954d95",
-     "desde": "2026-10-22T08:00-03:00"
-    },
-    "progresso": {
-     "hash": "8313af5fe2dc9e25",
-     "desde": "2026-11-30T05:36-03:00"
-    },
-    "proximo": {
-     "hash": "3cf76aacde59537d",
-     "desde": "2026-11-30T05:36-03:00"
-    },
-    "brasil": {
-     "hash": "913f7d37de364ad0",
-     "desde": "2026-11-26T21:40-03:00"
-    },
-    "notas:Minissérie. Título oficial no Brasil: \"Carrie, a Estranha\" (Prime Video Brasil; algumas fontes usam \"Carrie: A Estranha\"). Os 1x01 a 1x03 foram vistos em 26/11 e 27/11/2026; o 1x04 \"Artes Cênicas\" (\"Dramatic Arts\", título oficial no Prime Video Brasil) foi visto em 27/11/2026 (Banco 9, média 8,57, 4/8; Bingers 4,5; Bingebase 9, média 9,0, 4/8, às 20h41). O 1x05 \"Educação Física\" e o 1x06 \"Economia Básica\" (títulos oficiais no Prime Video Brasil) foram vistos em 29/11/2026 (Bingers, 6/8); o Banco de Séries não foi conferido hoje (último dado salvo: 4/8). Não é final de temporada nem de série. O final da minissérie é o 1x08 (\"Física Avançada\"), já no ar": {
-     "hash": "1",
-     "desde": "2026-11-30T05:36-03:00"
-    }
-   }
-  },
   "ativas_atrasadas|Doc": {
    "hash": "491e380875ddb290",
    "desde": "2026-11-17T05:41-03:00",
@@ -638,8 +604,8 @@
    }
   },
   "filmes|Clayface|2026": {
-   "hash": "9beed947c58fc14a",
-   "desde": "2026-12-01T05:33-03:00",
+   "hash": "5952eed181bb6daf",
+   "desde": "2026-12-07T05:38-03:00",
    "campos": {
     "titulo": {
      "hash": "9421afa00c039721",
@@ -670,8 +636,8 @@
      "desde": "2026-10-24T05:40-03:00"
     },
     "encomenda": {
-     "hash": "2bb9bcccd6c47311",
-     "desde": "2026-12-01T05:33-03:00"
+     "hash": "fdb861db32f0e8cb",
+     "desde": "2026-12-07T05:38-03:00"
     }
    }
   },

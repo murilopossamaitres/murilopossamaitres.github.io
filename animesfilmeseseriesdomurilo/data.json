@@ -1,162 +1,11 @@
 {
   "titulo": "📺 Séries — terça-feira, 1 de dezembro de 2026",
-  "atualizado_em": "2026-12-06T22:33-03:00",
+  "atualizado_em": "2026-12-07T05:38-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
       "emoji": "🎬",
-      "itens": [
-        {
-          "nome": "Dragon Ball Super: Beerus",
-          "nome_original": null,
-          "episodios": "1x09",
-          "progresso": {
-            "texto": "6/8",
-            "vistos": 6,
-            "total": 8
-          },
-          "brasil": "Crunchyroll, hoje, às 13h",
-          "notas": [],
-          "proximo": {
-            "texto": "1x07 - Resurrection 'F'",
-            "codigo": "1x07",
-            "titulo_en": "Resurrection 'F'",
-            "titulo_pt": null,
-            "rotulo": "próximo",
-            "duracao": "30 min"
-          },
-          "ep_titulos": {
-            "1x09": {
-              "en": "Clash 'F'",
-              "pt": null
-            }
-          },
-          "duracao": "30 min",
-          "campos_novos": [
-            "nome",
-            "nome_original",
-            "episodios",
-            "progresso",
-            "brasil",
-            "proximo",
-            "ep_titulos",
-            "duracao"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-07T05:30-03:00"
-        },
-        {
-          "nome": "Segurança Nacional",
-          "nome_original": "Secret Service",
-          "episodios": "1x03",
-          "progresso": {
-            "texto": "0/5",
-            "vistos": 0,
-            "total": 5
-          },
-          "brasil": "MGM+, hoje",
-          "notas": [],
-          "proximo": {
-            "texto": "1x01 - Episode 01",
-            "codigo": "1x01",
-            "titulo_en": "Episode 01",
-            "titulo_pt": "Episode 01",
-            "rotulo": "próximo",
-            "duracao": "47 min"
-          },
-          "ep_titulos": {
-            "1x03": {
-              "en": null,
-              "pt": "Episode 03"
-            }
-          },
-          "duracao": "47 min",
-          "campos_novos": [
-            "nome",
-            "nome_original",
-            "episodios",
-            "progresso",
-            "brasil",
-            "proximo",
-            "ep_titulos",
-            "duracao"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-07T12:08-03:00"
-        },
-        {
-          "nome": "O Instituto",
-          "nome_original": "The Institute",
-          "episodios": "2x05",
-          "progresso": {
-            "texto": "10/12",
-            "vistos": 10,
-            "total": 12
-          },
-          "brasil": "MGM+, hoje",
-          "notas": [],
-          "proximo": {
-            "texto": "2x03 - Double Cross / Traição",
-            "codigo": "2x03",
-            "titulo_en": "Double Cross",
-            "titulo_pt": "Traição",
-            "rotulo": "próximo",
-            "duracao": "60 min"
-          },
-          "ep_titulos": {
-            "2x05": {
-              "en": "The Scraper",
-              "pt": "O Raspador"
-            }
-          },
-          "duracao": "60 min",
-          "campos_novos": [
-            "nome",
-            "nome_original",
-            "episodios",
-            "progresso",
-            "brasil",
-            "proximo",
-            "ep_titulos",
-            "duracao"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-07T12:08-03:00"
-        },
-        {
-          "nome": "Overgeared",
-          "nome_original": null,
-          "episodios": "1x11",
-          "progresso": {
-            "texto": "visto até 1x10"
-          },
-          "brasil": "Crunchyroll, hoje, às 11h30",
-          "notas": [],
-          "proximo": {
-            "codigo": "1x11",
-            "titulo_en": null,
-            "titulo_pt": null,
-            "rotulo": "hoje"
-          },
-          "ep_titulos": {
-            "1x11": {
-              "en": null,
-              "pt": null
-            }
-          },
-          "campos_novos": [
-            "nome",
-            "nome_original",
-            "episodios",
-            "progresso",
-            "brasil",
-            "proximo",
-            "ep_titulos"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-07T05:29-03:00"
-        }
-      ]
+      "itens": []
     },
     "novidades": {
       "titulo": "Novidades de streaming no Brasil",
@@ -1175,19 +1024,19 @@
             "ofertas": [
               {
                 "loja": "Apple TV",
-                "tipo": "pré-venda",
-                "preco": "R$ 59,90",
+                "tipo": "compra e aluguel",
+                "preco": "compra R$ 59,90 · aluguel R$ 49,90",
                 "data_brasil": "2026-12-06",
                 "url": "https://tv.apple.com/br/movie/cara-de-barro/umc.cmc.56mz6mpp2rr4knrdvkv2xinxh",
-                "fonte": "pré-venda vista pelo Murilo (23/10/2026) e na loja Apple TV Brasil (30/10/2026) ; data 06/12/2026: Warner Bros. Home Entertainment, anunciado em 30/11/2026 (Rolling Stone Brasil, IGN Brasil, Cinefolia, Repórter Geek, A Tarde)"
+                "fonte": "API UTS da Apple TV BR em 07/12/2026: compra R$ 59,90 e aluguel R$ 49,90 (SD/HD), já disponível (lançamento 06/12/2026, Warner Bros. Home Entertainment)"
               },
               {
                 "loja": "Prime Video",
-                "tipo": "pré-venda",
+                "tipo": "compra e aluguel",
                 "preco": "R$ 59,90",
                 "data_brasil": "2026-12-06",
                 "url": "https://www.amazon.com.br/dp/B0H4CTFMYZ",
-                "fonte": "pré-venda vista na loja Prime Video Brasil (30/10/2026) ; data 06/12/2026: Warner Bros. Home Entertainment, anunciado em 30/11/2026 (Rolling Stone Brasil, IGN Brasil, Cinefolia, Repórter Geek, A Tarde)"
+                "fonte": "amazon.com.br (busca de vídeo) em 07/12/2026: Cara-de-Barro com \"para alugar\" e \"para comprar\" (já disponível desde 06/12/2026)"
               },
               {
                 "loja": "Claro tv+",
@@ -1195,14 +1044,19 @@
                 "preco": null,
                 "data_brasil": "2026-12-06",
                 "url": "https://www.clarotvmais.com.br/",
-                "fonte": "anunciado pela Warner Bros. em 30/11/2026 (imprensa); ainda não listado na Claro tv+ em 01/12/2026"
+                "fonte": "anunciado pela Warner Bros. em 30/11/2026 (imprensa) para 06/12/2026; página da Claro tv+ não verificável sem navegador em 07/12/2026"
               }
             ],
             "fonte_url": "https://tv.apple.com/br/movie/cara-de-barro/umc.cmc.56mz6mpp2rr4knrdvkv2xinxh",
             "fonte_nome": "Apple TV Brasil e Prime Video Brasil",
-            "obs": "01/12/2026: Warner anunciou compra e aluguel digital no Brasil em domingo, 06/12/2026 (Amazon Prime Video, Claro TV+, YouTube, Apple TV e Mercado Play; aluguel por 48 h; preço do aluguel não divulgado). Pré-venda R$ 59,90 confirmada na Apple TV BR (API UTS) e no amazon.com.br.",
-            "verificado_em": "2026-12-02"
-          }
+            "obs": "07/12/2026: compra e aluguel já disponíveis na Apple TV BR (compra R$ 59,90, aluguel R$ 49,90) e no Prime Video/amazon.com.br; Claro tv+, YouTube e Mercado Play anunciados pela Warner (aluguel por 48 h).",
+            "verificado_em": "2026-12-07"
+          },
+          "campos_novos": [
+            "encomenda"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-08T05:38-03:00"
         },
         {
           "titulo": "Godzilla Minus Zero",
@@ -1248,7 +1102,7 @@
             "ofertas": [],
             "fonte_url": "https://www.justwatch.com/br/filme/godzilla-minus-zero",
             "fonte_nome": "JustWatch Brasil",
-            "verificado_em": "2026-12-02"
+            "verificado_em": "2026-12-07"
           }
         },
         {
@@ -1310,7 +1164,7 @@
             "ofertas": [],
             "fonte_url": null,
             "fonte_nome": null,
-            "verificado_em": "2026-12-02"
+            "verificado_em": "2026-12-07"
           }
         },
         {
@@ -1359,7 +1213,7 @@
             "ofertas": [],
             "fonte_url": null,
             "fonte_nome": null,
-            "verificado_em": "2026-12-02"
+            "verificado_em": "2026-12-07"
           }
         },
         {
@@ -1401,7 +1255,7 @@
             "ofertas": [],
             "fonte_url": null,
             "fonte_nome": null,
-            "verificado_em": "2026-12-02"
+            "verificado_em": "2026-12-07"
           }
         },
         {
@@ -1505,7 +1359,7 @@
             "fonte_url": "https://itunes.apple.com/lookup?id=6811235064&country=br",
             "fonte_nome": "Apple TV Brasil",
             "obs": "Pré-venda na Apple TV só nos EUA (lançamento digital lá em terça-feira, 15 de dezembro de 2026); o título não existe na loja brasileira",
-            "verificado_em": "2026-12-02"
+            "verificado_em": "2026-12-07"
           }
         },
         {
@@ -1554,7 +1408,7 @@
             "ofertas": [],
             "fonte_url": null,
             "fonte_nome": null,
-            "verificado_em": "2026-12-02"
+            "verificado_em": "2026-12-07"
           }
         }
       ]
