@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — terça-feira, 1 de dezembro de 2026",
-  "atualizado_em": "2026-12-08T10:19-03:00",
+  "atualizado_em": "2026-12-08T10:49-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -1175,13 +1175,7 @@
             "fonte_nome": "Apple TV Brasil e Prime Video Brasil",
             "obs": "07/12/2026: compra e aluguel já disponíveis na Apple TV BR (compra R$ 59,90, aluguel R$ 49,90) e no Prime Video/amazon.com.br; Claro tv+, YouTube e Mercado Play anunciados pela Warner (aluguel por 48 h).",
             "verificado_em": "2026-12-08"
-          },
-          "campos_novos": [
-            "aluguel_compra",
-            "encomenda"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-09T00:00-03:00"
+          }
         },
         {
           "titulo": "Godzilla Minus Zero",

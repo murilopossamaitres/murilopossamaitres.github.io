@@ -604,270 +604,333 @@
    }
   },
   "filmes|Clayface|2026": {
-   "hash": "d48362f09b493b69",
-   "desde": "2026-12-08T05:41-03:00",
+   "hash": "bdece0a991f7fa2b",
+   "desde": "2026-12-07T05:38-03:00",
    "campos": {
     "titulo": {
      "hash": "9421afa00c039721",
-     "desde": "2026-10-24T05:40-03:00"
+     "desde": "2026-10-24T05:40-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "titulo_original": {
      "hash": "8a9eeaf3e75b189d",
-     "desde": "2026-10-24T05:40-03:00"
+     "desde": "2026-10-24T05:40-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "ano": {
      "hash": "08cca676f7f4bb6d",
-     "desde": "2026-10-24T05:40-03:00"
+     "desde": "2026-10-24T05:40-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "tipo_lancamento": {
-     "hash": "6351847d230a83f4",
-     "desde": "2026-10-24T05:40-03:00"
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-10-24T05:40-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "cinema_brasil": {
-     "hash": "c74e08d2200490ce",
-     "desde": "2026-10-24T05:40-03:00"
+     "hash": "764bf19212fa1833",
+     "desde": "2026-10-24T05:40-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "aluguel_compra": {
-     "hash": "02161f4d576f3bbb",
-     "desde": "2026-12-08T05:41-03:00"
+     "hash": "6aac3408655deac6",
+     "desde": "2026-12-07T05:38-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "streaming": {
-     "hash": "c2849bef4af013a7",
-     "desde": "2026-10-24T05:40-03:00"
+     "hash": "963d966ad9fcde5d",
+     "desde": "2026-10-24T05:40-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "encomenda": {
-     "hash": "762108a6b5162fd5",
-     "desde": "2026-12-08T05:41-03:00"
+     "hash": "ae319fd31fbf8efa",
+     "desde": "2026-12-07T05:38-03:00",
+     "assinatura": "novidade-filme-v1"
     }
-   }
+   },
+   "assinatura": "novidade-filme-v1"
   },
   "filmes|Godzilla Minus Zero|2026": {
-   "hash": "5b524408960111d1",
+   "hash": "fe87dc3a8ddb7af5",
    "desde": "2026-11-06T05:47-03:00",
    "campos": {
     "titulo": {
      "hash": "66e1c65a66ab6c7a",
-     "desde": "2026-10-22T08:00-03:00"
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "titulo_original": {
      "hash": "66e1c65a66ab6c7a",
-     "desde": "2026-10-22T08:00-03:00"
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "ano": {
      "hash": "08cca676f7f4bb6d",
-     "desde": "2026-10-22T08:00-03:00"
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "tipo_lancamento": {
-     "hash": "38b747c93c24f692",
-     "desde": "2026-10-22T08:00-03:00"
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "cinema_brasil": {
-     "hash": "c4862fc6eff4e8bc",
-     "desde": "2026-11-06T05:47-03:00"
+     "hash": "980b57b504a4000b",
+     "desde": "2026-11-06T05:47-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "aluguel_compra": {
-     "hash": "2fb7f9f2ddf0567b",
-     "desde": "2026-11-05T06:25-03:00"
+     "hash": "11ded836a3164ed4",
+     "desde": "2026-11-05T06:25-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "streaming": {
-     "hash": "5a8fe042371d71b8",
-     "desde": "2026-10-22T08:00-03:00"
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "encomenda": {
-     "hash": "e15727c674d751c4",
-     "desde": "2026-10-23T16:58-03:00"
+     "hash": "90835e99c37aa875",
+     "desde": "2026-10-23T16:58-03:00",
+     "assinatura": "novidade-filme-v1"
     }
-   }
+   },
+   "assinatura": "novidade-filme-v1"
   },
   "filmes|The Hunger Games: Sunrise on the Reaping|2026": {
-   "hash": "e79a359c09a0fac8",
+   "hash": "c3527d077aba7c2e",
    "desde": "2026-11-28T05:43-03:00",
    "campos": {
     "titulo": {
      "hash": "7e3559599265631e",
-     "desde": "2026-10-22T08:00-03:00"
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "titulo_original": {
      "hash": "c5daa7a43f8e95db",
-     "desde": "2026-10-22T08:00-03:00"
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "ano": {
      "hash": "08cca676f7f4bb6d",
-     "desde": "2026-10-22T08:00-03:00"
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "tipo_lancamento": {
-     "hash": "5dadb10d2d78503c",
-     "desde": "2026-10-22T08:00-03:00"
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "cinema_brasil": {
-     "hash": "ba74c189d1c2c9a6",
-     "desde": "2026-11-28T05:43-03:00"
+     "hash": "e96adaeccfb344a5",
+     "desde": "2026-11-28T05:43-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "aluguel_compra": {
-     "hash": "80ed77467a1bfd1f",
-     "desde": "2026-10-22T08:00-03:00"
+     "hash": "8017c6bdb5964e79",
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "streaming": {
-     "hash": "d79ca38cc5f5d31c",
-     "desde": "2026-10-22T08:00-03:00"
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "encomenda": {
-     "hash": "f7d3081b5c3ef4d1",
-     "desde": "2026-10-23T16:58-03:00"
+     "hash": "90835e99c37aa875",
+     "desde": "2026-10-23T16:58-03:00",
+     "assinatura": "novidade-filme-v1"
     }
-   }
+   },
+   "assinatura": "novidade-filme-v1"
   },
   "filmes|Hexed|2026": {
-   "hash": "75e289b982e22ad0",
+   "hash": "7daf69525edd82c8",
    "desde": "2026-11-28T05:43-03:00",
    "campos": {
     "titulo": {
      "hash": "99c05a332c40071f",
-     "desde": "2026-10-22T08:00-03:00"
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "titulo_original": {
      "hash": "5e760e98f9970f92",
-     "desde": "2026-10-22T08:00-03:00"
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "ano": {
      "hash": "08cca676f7f4bb6d",
-     "desde": "2026-10-22T08:00-03:00"
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "tipo_lancamento": {
-     "hash": "f13cc3118564e010",
-     "desde": "2026-10-22T08:00-03:00"
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "cinema_brasil": {
-     "hash": "fce49d096fa81300",
-     "desde": "2026-11-28T05:43-03:00"
+     "hash": "696788fd45e1e299",
+     "desde": "2026-11-28T05:43-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "aluguel_compra": {
-     "hash": "8ab75fffd8246a31",
-     "desde": "2026-10-22T08:00-03:00"
+     "hash": "11ded836a3164ed4",
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "streaming": {
-     "hash": "28152142c01aa037",
-     "desde": "2026-10-22T08:00-03:00"
+     "hash": "3f081ab5405cf168",
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "encomenda": {
-     "hash": "f7d3081b5c3ef4d1",
-     "desde": "2026-10-23T16:58-03:00"
+     "hash": "90835e99c37aa875",
+     "desde": "2026-10-23T16:58-03:00",
+     "assinatura": "novidade-filme-v1"
     }
-   }
+   },
+   "assinatura": "novidade-filme-v1"
   },
   "filmes|Narnia: The Magician's Nephew|2027": {
-   "hash": "ec0cbfe44002c6c6",
+   "hash": "de12322d1e901804",
    "desde": "2026-10-23T16:53-03:00",
    "campos": {
     "titulo": {
      "hash": "afd2316c0ecd2d45",
-     "desde": "2026-10-22T08:00-03:00"
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "titulo_original": {
      "hash": "4b06ac1fcbdf56b7",
-     "desde": "2026-10-22T08:00-03:00"
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "ano": {
      "hash": "a91b2ee6e16204bd",
-     "desde": "2026-10-22T08:00-03:00"
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "tipo_lancamento": {
-     "hash": "300fecfef0285674",
-     "desde": "2026-10-22T08:00-03:00"
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "cinema_brasil": {
-     "hash": "7df0d84d71566798",
-     "desde": "2026-10-22T08:00-03:00"
+     "hash": "eb8dcb67af747ed6",
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "aluguel_compra": {
-     "hash": "374d9f13790b209f",
-     "desde": "2026-10-22T08:00-03:00"
+     "hash": "11ded836a3164ed4",
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "streaming": {
-     "hash": "0a77576f7e0a6f17",
-     "desde": "2026-10-22T08:00-03:00"
+     "hash": "9010f14f95e1f162",
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "encomenda": {
-     "hash": "f7d3081b5c3ef4d1",
-     "desde": "2026-10-23T16:58-03:00"
+     "hash": "90835e99c37aa875",
+     "desde": "2026-10-23T16:58-03:00",
+     "assinatura": "novidade-filme-v1"
     }
-   }
+   },
+   "assinatura": "novidade-filme-v1"
   },
   "filmes|Batman: Knightfall Part 2: Knightquest|2026": {
-   "hash": "03df08358c7a7311",
+   "hash": "a866e321e4e54b4e",
    "desde": "2026-12-04T05:38-03:00",
    "campos": {
     "titulo": {
      "hash": "e7b9ac8aaaf825d8",
-     "desde": "2026-10-22T08:00-03:00"
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "titulo_original": {
      "hash": "efce3f38a3ebccc7",
-     "desde": "2026-10-22T08:00-03:00"
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "ano": {
      "hash": "08cca676f7f4bb6d",
-     "desde": "2026-10-22T08:00-03:00"
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "tipo_lancamento": {
-     "hash": "f3724e13cae1bcef",
-     "desde": "2026-10-22T08:00-03:00"
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "cinema_brasil": {
-     "hash": "a7ab0807338823fe",
-     "desde": "2026-10-22T08:00-03:00"
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "aluguel_compra": {
-     "hash": "4321832984f6cb9a",
-     "desde": "2026-10-22T08:00-03:00"
+     "hash": "c80ab20a0d3680d2",
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "streaming": {
-     "hash": "d84a801a2a3c2133",
-     "desde": "2026-10-22T08:00-03:00"
+     "hash": "963d966ad9fcde5d",
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "encomenda": {
-     "hash": "36ff01c08dc143e0",
-     "desde": "2026-12-04T05:38-03:00"
+     "hash": "90835e99c37aa875",
+     "desde": "2026-12-04T05:38-03:00",
+     "assinatura": "novidade-filme-v1"
     }
-   }
+   },
+   "assinatura": "novidade-filme-v1"
   },
   "filmes|Batman: Knightfall Part 3: KnightsEnd|2027": {
-   "hash": "0f8b88743ac2414b",
+   "hash": "a5b3507d05c88721",
    "desde": "2026-10-23T16:53-03:00",
    "campos": {
     "titulo": {
      "hash": "4028a0b8683d5626",
-     "desde": "2026-10-22T08:00-03:00"
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "titulo_original": {
      "hash": "43918492734894c9",
-     "desde": "2026-10-22T08:00-03:00"
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "ano": {
      "hash": "a91b2ee6e16204bd",
-     "desde": "2026-10-22T08:00-03:00"
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "tipo_lancamento": {
-     "hash": "3818e9e23ac8959d",
-     "desde": "2026-10-22T08:00-03:00"
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "cinema_brasil": {
-     "hash": "a7ab0807338823fe",
-     "desde": "2026-10-22T08:00-03:00"
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "aluguel_compra": {
-     "hash": "69768a3043220921",
-     "desde": "2026-10-22T08:00-03:00"
+     "hash": "8698082e381ce937",
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "streaming": {
-     "hash": "c1c03ed58686e69e",
-     "desde": "2026-10-22T08:00-03:00"
+     "hash": "963d966ad9fcde5d",
+     "desde": "2026-10-22T08:00-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "encomenda": {
-     "hash": "f7d3081b5c3ef4d1",
-     "desde": "2026-10-23T16:58-03:00"
+     "hash": "90835e99c37aa875",
+     "desde": "2026-10-23T16:58-03:00",
+     "assinatura": "novidade-filme-v1"
     }
-   }
+   },
+   "assinatura": "novidade-filme-v1"
   },
   "novidades_sem_data|9-1-1": {
    "hash": "3cc9c0cd0763f700",
@@ -2582,38 +2645,46 @@
    }
   },
   "filmes|Spider-Man: Beyond the Spider-Verse|2027": {
-   "hash": "e88782f3b5193b59",
+   "hash": "0ef35d001392bb7b",
    "desde": "2026-12-06T10:12-03:00",
    "campos": {
     "titulo": {
      "hash": "1d3cd6a8124e71a9",
-     "desde": "2026-12-06T10:12-03:00"
+     "desde": "2026-12-06T10:12-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "titulo_original": {
      "hash": "27e04ea0d8be7a3c",
-     "desde": "2026-12-06T10:12-03:00"
+     "desde": "2026-12-06T10:12-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "ano": {
      "hash": "a91b2ee6e16204bd",
-     "desde": "2026-12-06T10:12-03:00"
+     "desde": "2026-12-06T10:12-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "tipo_lancamento": {
-     "hash": "661dca9f115f5f43",
-     "desde": "2026-12-06T10:12-03:00"
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-12-06T10:12-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "cinema_brasil": {
-     "hash": "0c42344947bfa983",
-     "desde": "2026-12-06T10:12-03:00"
+     "hash": "0588978cd38ff631",
+     "desde": "2026-12-06T10:12-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "aluguel_compra": {
-     "hash": "b638090d496b9b37",
-     "desde": "2026-12-06T10:12-03:00"
+     "hash": "11ded836a3164ed4",
+     "desde": "2026-12-06T10:12-03:00",
+     "assinatura": "novidade-filme-v1"
     },
     "streaming": {
-     "hash": "24a0b52d88f407a7",
-     "desde": "2026-12-06T10:12-03:00"
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-12-06T10:12-03:00",
+     "assinatura": "novidade-filme-v1"
     }
-   }
+   },
+   "assinatura": "novidade-filme-v1"
   },
   "lancamentos|Segurança Nacional|1x03": {
    "hash": "ccd2aab9ebbdcb4e",
