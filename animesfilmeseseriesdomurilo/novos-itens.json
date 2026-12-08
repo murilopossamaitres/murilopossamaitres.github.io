@@ -232,8 +232,8 @@
    }
   },
   "ativas_atrasadas|Avatar: Os Sete Refúgios": {
-   "hash": "c6d82a4eba325ae5",
-   "desde": "2026-12-08T18:31-03:00",
+   "hash": "92911b283e6a9fc5",
+   "desde": "2026-12-08T18:51-03:00",
    "campos": {
     "nome": {
      "hash": "8e3d6bcdb708e1b8",
@@ -248,20 +248,20 @@
      "desde": "2026-10-30T05:35-03:00"
     },
     "progresso": {
-     "hash": "3df86076cfc49909",
-     "desde": "2026-12-08T13:02-03:00"
+     "hash": "2ccb36217229f428",
+     "desde": "2026-12-08T18:51-03:00"
     },
     "proximo": {
-     "hash": "12382b8e28896f4d",
-     "desde": "2026-12-08T18:31-03:00"
+     "hash": "1f755ecc6e3416af",
+     "desde": "2026-12-08T18:51-03:00"
     },
     "brasil": {
      "hash": "4af60a34e2ce7f14",
      "desde": "2026-10-31T05:49-03:00"
     },
-    "notas:Eps 7 a 13 ainda sem nome em português": {
+    "notas:Nomes em português dos episódios 1x01 a 1x13 conferidos no Apple TV BR (canal Paramount+) em 08/12/2026": {
      "hash": "1",
-     "desde": "2026-10-30T05:35-03:00"
+     "desde": "2026-12-08T18:51-03:00"
     }
    }
   },
