@@ -604,8 +604,8 @@
    }
   },
   "filmes|Clayface|2026": {
-   "hash": "5952eed181bb6daf",
-   "desde": "2026-12-07T05:38-03:00",
+   "hash": "d48362f09b493b69",
+   "desde": "2026-12-08T05:41-03:00",
    "campos": {
     "titulo": {
      "hash": "9421afa00c039721",
@@ -628,16 +628,16 @@
      "desde": "2026-10-24T05:40-03:00"
     },
     "aluguel_compra": {
-     "hash": "c4d9a81063891fbe",
-     "desde": "2026-12-01T05:33-03:00"
+     "hash": "02161f4d576f3bbb",
+     "desde": "2026-12-08T05:41-03:00"
     },
     "streaming": {
      "hash": "c2849bef4af013a7",
      "desde": "2026-10-24T05:40-03:00"
     },
     "encomenda": {
-     "hash": "fdb861db32f0e8cb",
-     "desde": "2026-12-07T05:38-03:00"
+     "hash": "762108a6b5162fd5",
+     "desde": "2026-12-08T05:41-03:00"
     }
    }
   },
@@ -866,48 +866,6 @@
     "encomenda": {
      "hash": "f7d3081b5c3ef4d1",
      "desde": "2026-10-23T16:58-03:00"
-    }
-   }
-  },
-  "lancamentos|Red River": {
-   "hash": "b315000f27e38dbf",
-   "desde": "2026-12-01T05:33-03:00",
-   "campos": {
-    "nome": {
-     "hash": "5c176d96f17747d7",
-     "desde": "2026-10-27T05:38-03:00"
-    },
-    "nome_original": {
-     "hash": "2be88ca4242c76e8",
-     "desde": "2026-10-27T05:38-03:00"
-    },
-    "episodios": {
-     "hash": "83f06512bbeab16d",
-     "desde": "2026-12-01T05:33-03:00"
-    },
-    "progresso": {
-     "hash": "629523646edfaf6c",
-     "desde": "2026-12-01T05:33-03:00"
-    },
-    "titulo_pt_nota": {
-     "hash": "4d6774ad4c96fa01",
-     "desde": "2026-12-01T05:33-03:00"
-    },
-    "transmissao": {
-     "hash": "248b8f9a78b8cef9",
-     "desde": "2026-10-27T05:38-03:00"
-    },
-    "brasil": {
-     "hash": "f172952db28fd031",
-     "desde": "2026-10-27T05:38-03:00"
-    },
-    "duracao": {
-     "hash": "d1e3ca772a8f8a49",
-     "desde": "2026-11-10T05:38-03:00"
-    },
-    "notas:Semanal às terças; o final da temporada (1x24) sai na terça-feira, 15 de dezembro de 2026. Nome em inglês do TVmaze (a Crunchyroll ainda não divulgou o nome em português). 1x21 visto em 26/11/2026. Não é final de temporada nem de série": {
-     "hash": "1",
-     "desde": "2026-12-01T05:33-03:00"
     }
    }
   },
@@ -1530,8 +1488,8 @@
    }
   },
   "episodio_recente|Red River": {
-   "hash": "44e2d61e55facb48",
-   "desde": "2026-12-02T05:29-03:00",
+   "hash": "88405e788578da79",
+   "desde": "2026-12-08T05:40-03:00",
    "campos": {
     "nome": {
      "hash": "5c176d96f17747d7",
@@ -1550,16 +1508,16 @@
      "desde": "2026-12-02T05:29-03:00"
     },
     "proximo": {
-     "hash": "4d5c46b36749d1af",
-     "desde": "2026-12-02T05:29-03:00"
+     "hash": "189fa33315d97681",
+     "desde": "2026-12-08T05:38-03:00"
     },
     "brasil": {
      "hash": "bed66db575ef9497",
      "desde": "2026-12-02T05:29-03:00"
     },
-    "notas:Sem nome oficial em português na Crunchyroll Brasil (nome em inglês do TVmaze). O 1x21 foi visto em 26/11/2026. Semanal às terças; o final da temporada (1x24) sai na terça-feira, 15 de dezembro de 2026. Não é final de temporada nem de série": {
+    "notas:O 1x22 na Crunchyroll Brasil chama-se «As chamas da guerra se acendem» (conferido no navegador em 08/12/2026). O 1x21 foi visto em 26/11/2026. Semanal às terças; o final da temporada (1x24) sai na terça-feira, 15 de dezembro de 2026. Não é final de temporada nem de série": {
      "hash": "1",
-     "desde": "2026-12-02T05:29-03:00"
+     "desde": "2026-12-08T05:40-03:00"
     }
    }
   },
@@ -2692,6 +2650,146 @@
     "duracao": {
      "hash": "e9dc3acfbcab597c",
      "desde": "2026-12-06T12:08-03:00"
+    }
+   }
+  },
+  "lancamentos|Only Murders in the Building|6x01": {
+   "hash": "4fa424596559e6e0",
+   "desde": "2026-12-08T05:38-03:00",
+   "campos": {
+    "nome": {
+     "hash": "155ebfa932e4c098",
+     "desde": "2026-12-08T05:38-03:00"
+    },
+    "nome_original": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-08T05:38-03:00"
+    },
+    "episodios": {
+     "hash": "baf1c77d92c91b14",
+     "desde": "2026-12-08T05:38-03:00"
+    },
+    "progresso": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-08T05:38-03:00"
+    },
+    "brasil": {
+     "hash": "27ec253f2e098185",
+     "desde": "2026-12-08T05:38-03:00"
+    },
+    "proximo": {
+     "hash": "8be411916a464651",
+     "desde": "2026-12-08T05:38-03:00"
+    },
+    "ep_titulos": {
+     "hash": "53a341d6cb1f1d98",
+     "desde": "2026-12-08T05:38-03:00"
+    }
+   }
+  },
+  "lancamentos|Only Murders in the Building|6x02": {
+   "hash": "9415b6dfea99ca6a",
+   "desde": "2026-12-08T05:38-03:00",
+   "campos": {
+    "nome": {
+     "hash": "155ebfa932e4c098",
+     "desde": "2026-12-08T05:38-03:00"
+    },
+    "nome_original": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-08T05:38-03:00"
+    },
+    "episodios": {
+     "hash": "a507bf8a8efe1fec",
+     "desde": "2026-12-08T05:38-03:00"
+    },
+    "progresso": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-08T05:38-03:00"
+    },
+    "brasil": {
+     "hash": "27ec253f2e098185",
+     "desde": "2026-12-08T05:38-03:00"
+    },
+    "proximo": {
+     "hash": "d011544544a17c15",
+     "desde": "2026-12-08T05:38-03:00"
+    },
+    "ep_titulos": {
+     "hash": "93a45369f7d02118",
+     "desde": "2026-12-08T05:38-03:00"
+    }
+   }
+  },
+  "lancamentos|Red River|1x23": {
+   "hash": "a89eae3d17fa2628",
+   "desde": "2026-12-08T05:38-03:00",
+   "campos": {
+    "nome": {
+     "hash": "5c176d96f17747d7",
+     "desde": "2026-12-08T05:38-03:00"
+    },
+    "nome_original": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-08T05:38-03:00"
+    },
+    "episodios": {
+     "hash": "acbd6b87245fc073",
+     "desde": "2026-12-08T05:38-03:00"
+    },
+    "progresso": {
+     "hash": "cc277d173679686c",
+     "desde": "2026-12-08T05:38-03:00"
+    },
+    "brasil": {
+     "hash": "95fc2cde49e5de6d",
+     "desde": "2026-12-08T05:38-03:00"
+    },
+    "proximo": {
+     "hash": "189fa33315d97681",
+     "desde": "2026-12-08T05:38-03:00"
+    },
+    "ep_titulos": {
+     "hash": "b314a023f74573e8",
+     "desde": "2026-12-08T05:38-03:00"
+    },
+    "duracao": {
+     "hash": "d1e3ca772a8f8a49",
+     "desde": "2026-12-08T05:38-03:00"
+    }
+   }
+  },
+  "episodio_recente|Overgeared": {
+   "hash": "59defb928286a1dd",
+   "desde": "2026-12-08T05:40-03:00",
+   "campos": {
+    "nome": {
+     "hash": "074a984872e1e4d8",
+     "desde": "2026-12-08T05:38-03:00"
+    },
+    "nome_original": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-08T05:38-03:00"
+    },
+    "status": {
+     "hash": "6045bfc7dbf0dcb4",
+     "desde": "2026-12-08T05:38-03:00"
+    },
+    "progresso": {
+     "hash": "d7ab564899592208",
+     "desde": "2026-12-08T05:38-03:00"
+    },
+    "proximo": {
+     "hash": "0da8731da6bfff56",
+     "desde": "2026-12-08T05:38-03:00"
+    },
+    "brasil": {
+     "hash": "1ddd13680026ea4d",
+     "desde": "2026-12-08T05:38-03:00"
+    },
+    "notas:O 1x10 foi visto em 29/11/2026. O 1x11 saiu no domingo, 6 de dezembro de 2026, às 11h30, na Crunchyroll Brasil (padrão semanal; TVmaze). Nome em inglês: Cursed Pope (TVmaze, 08/12/2026). No catálogo pt-BR da Crunchyroll o 1x11 chama-se só «Episódio 11» (nome genérico oficial, conferido no navegador em 08/12/2026). O final da temporada (1x12) sai no domingo, 13 de dezembro de 2026, às 11h30.": {
+     "hash": "1",
+     "desde": "2026-12-08T05:40-03:00"
     }
    }
   }
