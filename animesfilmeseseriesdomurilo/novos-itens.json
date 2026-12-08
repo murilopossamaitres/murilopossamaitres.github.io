@@ -2905,6 +2905,48 @@
     }
    },
    "assinatura": "novidade-filme-v1"
+  },
+  "filmes|Sonic the Hedgehog 4|2027": {
+   "hash": "e64339f74e367e6b",
+   "desde": "2026-12-08T20:29-03:00",
+   "campos": {
+    "titulo": {
+     "hash": "833eeb91daef6f71",
+     "desde": "2026-12-08T20:29-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "titulo_original": {
+     "hash": "aa889e2d70999103",
+     "desde": "2026-12-08T20:29-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "ano": {
+     "hash": "a91b2ee6e16204bd",
+     "desde": "2026-12-08T20:29-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "tipo_lancamento": {
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-12-08T20:29-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "cinema_brasil": {
+     "hash": "5c247d5771728211",
+     "desde": "2026-12-08T20:29-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "aluguel_compra": {
+     "hash": "11ded836a3164ed4",
+     "desde": "2026-12-08T20:29-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "streaming": {
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-12-08T20:29-03:00",
+     "assinatura": "novidade-filme-v1"
+    }
+   },
+   "assinatura": "novidade-filme-v1"
   }
  }
 }

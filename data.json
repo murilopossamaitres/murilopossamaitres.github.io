@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — terça-feira, 1 de dezembro de 2026",
-  "atualizado_em": "2026-12-08T19:06-03:00",
+  "atualizado_em": "2026-12-08T20:29-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -1376,6 +1376,55 @@
             "fonte_nome": null,
             "verificado_em": "2026-12-07"
           }
+        },
+        {
+          "titulo": "Sonic 4 - O Filme",
+          "titulo_original": "Sonic the Hedgehog 4",
+          "ano": "2027",
+          "tipo_lancamento": {
+            "emoji": "🏷️",
+            "rotulo": "Tipo de lançamento",
+            "valor": "cinema (exclusivamente nos cinemas), depois aluguel/compra e streaming (Paramount Pictures, em associação com a Sega Sammy Group; produção Original Film, Marza Animation Planet e Blur Studio; direção de Jeff Fowler)",
+            "notas": []
+          },
+          "cinema_brasil": {
+            "emoji": "🎟️",
+            "rotulo": "Cinema no Brasil",
+            "valor": "quinta-feira, 18 de março de 2027 (Paramount Pictures Brasil, segundo Ingresso.com e Omelete; exclusivamente nos cinemas)",
+            "notas": [
+              "EUA: sexta-feira, 19 de março de 2027 (Paramount Pictures)",
+              "Teaser oficial da Paramount Pictures Brasil no YouTube: \"Sonic 4 - O Filme | TRAILER AMANHÃ\" (08/12/2026), anunciando o trailer para quarta-feira, 09/12/2026 (https://www.youtube.com/watch?v=GdxgxFceT3M). Teaser anterior: \"Sonic 4: O Filme | Teaser Trailer (2027 somente nos cinemas)\" (https://www.youtube.com/watch?v=UG3JF5lWj_0)"
+            ]
+          },
+          "aluguel_compra": {
+            "emoji": "🛒",
+            "rotulo": "Aluguel e compra",
+            "valor": "sem data no Brasil",
+            "notas": [
+              "Conferido em 08/12/2026: o filme ainda não aparece na Apple TV Brasil (busca da API do tv.apple.com/br e iTunes BR), no amazon.com.br nem no Prime Video; a Claro tv+ não lista o título. Data de aluguel e compra ainda não anunciada"
+            ],
+            "linhas": []
+          },
+          "streaming": {
+            "emoji": "📺",
+            "rotulo": "Streaming",
+            "valor": "sem data no Brasil",
+            "notas": [
+              "Plataforma e data de streaming no Brasil ainda não anunciadas"
+            ],
+            "linhas": []
+          },
+          "campos_novos": [
+            "titulo",
+            "titulo_original",
+            "ano",
+            "tipo_lancamento",
+            "cinema_brasil",
+            "aluguel_compra",
+            "streaming"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-09T00:00-03:00"
         },
         {
           "titulo": "Godzilla e Kong: Supernova",
