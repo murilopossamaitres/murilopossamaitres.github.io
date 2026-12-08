@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — terça-feira, 1 de dezembro de 2026",
-  "atualizado_em": "2026-12-08T10:49-03:00",
+  "atualizado_em": "2026-12-08T13:02-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -370,15 +370,15 @@
           "nome_original": "Avatar: Seven Havens",
           "status": "🔴",
           "progresso": {
-            "texto": "0/13",
-            "vistos": 0,
+            "texto": "2/13",
+            "vistos": 2,
             "total": 13
           },
           "proximo": {
-            "texto": "1x01 - On the Horizon",
-            "codigo": "1x01",
-            "titulo_en": "On the Horizon",
-            "titulo_pt": null,
+            "texto": "1x03 - The Order",
+            "codigo": "1x03",
+            "titulo_en": "The Order",
+            "titulo_pt": "A ordem",
             "rotulo": "próximo",
             "duracao": "22 min"
           },
