@@ -2863,6 +2863,48 @@
      "desde": "2026-12-08T05:40-03:00"
     }
    }
+  },
+  "filmes|Godzilla x Kong: Supernova|2027": {
+   "hash": "d6945818424cf38f",
+   "desde": "2026-12-08T19:06-03:00",
+   "campos": {
+    "titulo": {
+     "hash": "6b2e0a60e6954f35",
+     "desde": "2026-12-08T19:06-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "titulo_original": {
+     "hash": "543cf933a1f658c4",
+     "desde": "2026-12-08T19:06-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "ano": {
+     "hash": "a91b2ee6e16204bd",
+     "desde": "2026-12-08T19:06-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "tipo_lancamento": {
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-12-08T19:06-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "cinema_brasil": {
+     "hash": "90b9fbfe6d8c1c01",
+     "desde": "2026-12-08T19:06-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "aluguel_compra": {
+     "hash": "11ded836a3164ed4",
+     "desde": "2026-12-08T19:06-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "streaming": {
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-12-08T19:06-03:00",
+     "assinatura": "novidade-filme-v1"
+    }
+   },
+   "assinatura": "novidade-filme-v1"
   }
  }
 }

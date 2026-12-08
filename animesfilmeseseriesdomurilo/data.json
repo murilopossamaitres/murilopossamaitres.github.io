@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — terça-feira, 1 de dezembro de 2026",
-  "atualizado_em": "2026-12-08T18:51-03:00",
+  "atualizado_em": "2026-12-08T19:06-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -1376,6 +1376,55 @@
             "fonte_nome": null,
             "verificado_em": "2026-12-07"
           }
+        },
+        {
+          "titulo": "Godzilla e Kong: Supernova",
+          "titulo_original": "Godzilla x Kong: Supernova",
+          "ano": "2027",
+          "tipo_lancamento": {
+            "emoji": "🏷️",
+            "rotulo": "Tipo de lançamento",
+            "valor": "cinema (somente nos cinemas), depois aluguel/compra e streaming (Warner Bros. Pictures e Legendary Pictures; direção de Grant Sputore)",
+            "notas": []
+          },
+          "cinema_brasil": {
+            "emoji": "🎟️",
+            "rotulo": "Cinema no Brasil",
+            "valor": "quinta-feira, 25 de março de 2027 (oficial no Brasil, Warner Bros. Pictures Brasil; somente nos cinemas)",
+            "notas": [
+              "EUA e Canadá: sexta-feira, 26 de março de 2027; estreia internacional a partir de quarta-feira, 24 de março de 2027 (descrição do trailer oficial da Warner Bros.)",
+              "Trailer teaser oficial dublado: Warner Bros. Pictures Brasil no YouTube, publicado em 08/12/2026 (https://www.youtube.com/watch?v=NcB0h2bB_0Y)"
+            ]
+          },
+          "aluguel_compra": {
+            "emoji": "🛒",
+            "rotulo": "Aluguel e compra",
+            "valor": "sem data no Brasil",
+            "notas": [
+              "Conferido em 08/12/2026: o filme ainda não aparece na Apple TV Brasil (busca da API do tv.apple.com/br e iTunes BR), no amazon.com.br nem no Prime Video; a Claro tv+ não lista o título. Data de aluguel e compra ainda não anunciada"
+            ],
+            "linhas": []
+          },
+          "streaming": {
+            "emoji": "📺",
+            "rotulo": "Streaming",
+            "valor": "sem data no Brasil",
+            "notas": [
+              "Plataforma e data de streaming no Brasil ainda não anunciadas"
+            ],
+            "linhas": []
+          },
+          "campos_novos": [
+            "titulo",
+            "titulo_original",
+            "ano",
+            "tipo_lancamento",
+            "cinema_brasil",
+            "aluguel_compra",
+            "streaming"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-09T00:00-03:00"
         },
         {
           "titulo": "Homem-Aranha: Além do Aranhaverso",
