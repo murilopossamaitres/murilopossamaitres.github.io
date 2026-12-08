@@ -232,8 +232,8 @@
    }
   },
   "ativas_atrasadas|Avatar: Os Sete Refúgios": {
-   "hash": "57af680e20975e84",
-   "desde": "2026-12-08T13:02-03:00",
+   "hash": "c6d82a4eba325ae5",
+   "desde": "2026-12-08T18:31-03:00",
    "campos": {
     "nome": {
      "hash": "8e3d6bcdb708e1b8",
@@ -252,8 +252,8 @@
      "desde": "2026-12-08T13:02-03:00"
     },
     "proximo": {
-     "hash": "6c6d560931d5bcd2",
-     "desde": "2026-12-08T13:02-03:00"
+     "hash": "12382b8e28896f4d",
+     "desde": "2026-12-08T18:31-03:00"
     },
     "brasil": {
      "hash": "4af60a34e2ce7f14",
@@ -2060,8 +2060,8 @@
     }
    }
   },
-  "novidades|Harry Potter: A Série|T1": {
-   "hash": "3499c10a28030b9e",
+  "novidades|Harry Potter e a Pedra Filosofal|T1": {
+   "hash": "c177a877319942f5",
    "desde": "2026-12-02T05:29-03:00",
    "campos": {
     "selo": {
@@ -2077,7 +2077,7 @@
      "desde": "2026-12-02T05:29-03:00"
     },
     "nome": {
-     "hash": "e59f919ef6643a0f",
+     "hash": "a68432e67000c646",
      "desde": "2026-12-02T05:29-03:00"
     },
     "temporada": {
@@ -2089,7 +2089,7 @@
      "desde": "2026-12-02T05:29-03:00"
     },
     "texto": {
-     "hash": "2747654ec8c4e099",
+     "hash": "c262ca63531e16a1",
      "desde": "2026-12-02T05:29-03:00"
     }
    }

@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — terça-feira, 1 de dezembro de 2026",
-  "atualizado_em": "2026-12-08T13:02-03:00",
+  "atualizado_em": "2026-12-08T18:32-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -153,10 +153,10 @@
           "selo": "🆕",
           "data": "25/12",
           "dia_semana": "sex",
-          "nome": "Harry Potter: A Série",
+          "nome": "Harry Potter e a Pedra Filosofal",
           "temporada": "T1",
           "info": "HBO Max, 8 episódios; os episódios 1 e 2 saem juntos às 5h (Horário de Brasília); os demais, aos domingos às 22h, de 3 de janeiro a 7 de fevereiro de 2027 (HBO e HBO Max anunciaram em 01/12/2026; Metrópoles, UOL, O Globo, AdoroCinema)",
-          "texto": "🆕 25/12 (sex) - Harry Potter: A Série - T1 - HBO Max, 8 episódios; os episódios 1 e 2 saem juntos às 5h (Horário de Brasília); os demais, aos domingos às 22h, de 3 de janeiro a 7 de fevereiro de 2027 (HBO e HBO Max anunciaram em 01/12/2026; Metrópoles, UOL, O Globo, AdoroCinema)"
+          "texto": "🆕 25/12 (sex) - Harry Potter e a Pedra Filosofal - T1 - HBO Max, 8 episódios; os episódios 1 e 2 saem juntos às 5h (Horário de Brasília); os demais, aos domingos às 22h, de 3 de janeiro a 7 de fevereiro de 2027 (HBO e HBO Max anunciaram em 01/12/2026; Metrópoles, UOL, O Globo, AdoroCinema)"
         },
         {
           "selo": "🆕",
@@ -375,7 +375,7 @@
             "total": 13
           },
           "proximo": {
-            "texto": "1x03 - The Order",
+            "texto": "1x03 - The Order / A ordem",
             "codigo": "1x03",
             "titulo_en": "The Order",
             "titulo_pt": "A ordem",
