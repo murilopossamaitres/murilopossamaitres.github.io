@@ -330,8 +330,8 @@
    }
   },
   "ativas_atrasadas|Kill Jackie": {
-   "hash": "a3801aaaef9221d6",
-   "desde": "2026-11-07T05:44-03:00",
+   "hash": "8ad0be40523eda75",
+   "desde": "2026-12-08T21:14-03:00",
    "campos": {
     "nome": {
      "hash": "d78102ffdfed6a22",
@@ -346,12 +346,12 @@
      "desde": "2026-10-22T08:00-03:00"
     },
     "progresso": {
-     "hash": "4672e7f04f64636d",
-     "desde": "2026-10-22T08:00-03:00"
+     "hash": "e8a912e43d8ca165",
+     "desde": "2026-12-08T21:14-03:00"
     },
     "proximo": {
-     "hash": "5a33606b8b5e0946",
-     "desde": "2026-11-07T05:44-03:00"
+     "hash": "6b6685b700af683a",
+     "desde": "2026-12-08T21:14-03:00"
     },
     "brasil": {
      "hash": "34c11deb594b6e01",

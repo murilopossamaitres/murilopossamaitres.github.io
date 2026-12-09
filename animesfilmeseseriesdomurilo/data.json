@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — terça-feira, 1 de dezembro de 2026",
-  "atualizado_em": "2026-12-08T20:29-03:00",
+  "atualizado_em": "2026-12-08T21:14-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -499,15 +499,15 @@
           "nome_original": null,
           "status": "🔴",
           "progresso": {
-            "texto": "0/8",
-            "vistos": 0,
+            "texto": "1/8",
+            "vistos": 1,
             "total": 8
           },
           "proximo": {
-            "texto": "1x01 - Burning Down the House / Episódio 1",
-            "codigo": "1x01",
-            "titulo_en": "Burning Down the House",
-            "titulo_pt": "Episódio 1",
+            "texto": "1x02 - Invaders Must Die",
+            "codigo": "1x02",
+            "titulo_en": "Invaders Must Die",
+            "titulo_pt": "Episódio 2",
             "rotulo": "próximo",
             "duracao": "44 min"
           },
