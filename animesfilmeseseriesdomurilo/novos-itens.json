@@ -330,8 +330,8 @@
    }
   },
   "ativas_atrasadas|Kill Jackie": {
-   "hash": "8ad0be40523eda75",
-   "desde": "2026-12-08T21:14-03:00",
+   "hash": "67e0a01e6272cd07",
+   "desde": "2026-12-09T05:39-03:00",
    "campos": {
     "nome": {
      "hash": "d78102ffdfed6a22",
@@ -350,8 +350,8 @@
      "desde": "2026-12-08T21:14-03:00"
     },
     "proximo": {
-     "hash": "6b6685b700af683a",
-     "desde": "2026-12-08T21:14-03:00"
+     "hash": "59647bf310dd44fc",
+     "desde": "2026-12-09T05:39-03:00"
     },
     "brasil": {
      "hash": "34c11deb594b6e01",
@@ -1479,40 +1479,6 @@
     "notas:Em 24/11/2026 o Banco de Séries tirou o 1x05 e o 1x06 da contagem (passou de 4/6 para 4/4, como no Bingebase, onde eles aparecem como \"Delete Me\"); o Bingers ainda mostra o 1x05 como próximo. Sem data e sem nome divulgados; a série foi renovada": {
      "hash": "1",
      "desde": "2026-11-24T05:42-03:00"
-    }
-   }
-  },
-  "novidades|Only Murders in the Building|T6": {
-   "hash": "2567468517d0ad58",
-   "desde": "2026-12-01T05:33-03:00",
-   "campos": {
-    "selo": {
-     "hash": "fad3858ef6319302",
-     "desde": "2026-11-18T05:37-03:00"
-    },
-    "data": {
-     "hash": "338a6d012fd6a5be",
-     "desde": "2026-11-18T05:37-03:00"
-    },
-    "dia_semana": {
-     "hash": "8d435b16c2537cad",
-     "desde": "2026-11-18T05:37-03:00"
-    },
-    "nome": {
-     "hash": "155ebfa932e4c098",
-     "desde": "2026-11-18T05:37-03:00"
-    },
-    "temporada": {
-     "hash": "05d4df32a7c3c1e6",
-     "desde": "2026-11-18T05:37-03:00"
-    },
-    "info": {
-     "hash": "7b4df69b647daa82",
-     "desde": "2026-12-01T05:33-03:00"
-    },
-    "texto": {
-     "hash": "9e75a8396c50eccc",
-     "desde": "2026-12-01T05:33-03:00"
     }
    }
   },
@@ -2947,6 +2913,48 @@
     }
    },
    "assinatura": "novidade-filme-v1"
+  },
+  "lancamentos|Scrubs|2x10": {
+   "hash": "73fa3d3f84145bc6",
+   "desde": "2026-12-09T05:39-03:00",
+   "campos": {
+    "nome": {
+     "hash": "feb39182c22c93b3",
+     "desde": "2026-12-09T05:39-03:00"
+    },
+    "nome_original": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-09T05:39-03:00"
+    },
+    "episodios": {
+     "hash": "39f44ec499bb4a3a",
+     "desde": "2026-12-09T05:39-03:00"
+    },
+    "progresso": {
+     "hash": "ea3f987a1353e8c2",
+     "desde": "2026-12-09T05:39-03:00"
+    },
+    "brasil": {
+     "hash": "648a1c1e225a1a91",
+     "desde": "2026-12-09T05:39-03:00"
+    },
+    "proximo": {
+     "hash": "af3dcabd6a55a6e0",
+     "desde": "2026-12-09T05:39-03:00"
+    },
+    "ep_titulos": {
+     "hash": "a259ea0a071d56e8",
+     "desde": "2026-12-09T05:39-03:00"
+    },
+    "duracao": {
+     "hash": "19695179b049108f",
+     "desde": "2026-12-09T05:39-03:00"
+    },
+    "notas:Final da temporada": {
+     "hash": "1",
+     "desde": "2026-12-09T05:39-03:00"
+    }
+   }
   }
  }
 }

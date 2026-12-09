@@ -1,99 +1,39 @@
 {
-  "titulo": "📺 Séries — terça-feira, 1 de dezembro de 2026",
-  "atualizado_em": "2026-12-08T21:14-03:00",
+  "titulo": "📺 Séries — quarta-feira, 9 de dezembro de 2026",
+  "atualizado_em": "2026-12-09T05:39-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
       "emoji": "🎬",
       "itens": [
         {
-          "nome": "Only Murders in the Building",
+          "nome": "Scrubs",
           "nome_original": null,
-          "episodios": "6x01",
-          "progresso": null,
-          "brasil": "Disney+, hoje, às 5h",
-          "notas": [],
-          "proximo": {
-            "codigo": "6x01",
-            "titulo_en": "The Changing of the Guard",
-            "titulo_pt": "A Troca da Guarda",
-            "rotulo": "hoje"
-          },
-          "ep_titulos": {
-            "6x01": {
-              "en": "The Changing of the Guard",
-              "pt": "A Troca da Guarda"
-            }
-          },
-          "campos_novos": [
-            "nome",
-            "nome_original",
-            "episodios",
-            "progresso",
-            "brasil",
-            "proximo",
-            "ep_titulos"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-09T05:38-03:00"
-        },
-        {
-          "nome": "Only Murders in the Building",
-          "nome_original": null,
-          "episodios": "6x02",
-          "progresso": null,
-          "brasil": "Disney+, hoje, às 5h",
-          "notas": [],
-          "proximo": {
-            "codigo": "6x02",
-            "titulo_en": "The Girl with the Curls",
-            "titulo_pt": "As Garotas Cacheadas",
-            "rotulo": "hoje"
-          },
-          "ep_titulos": {
-            "6x02": {
-              "en": "The Girl with the Curls",
-              "pt": "As Garotas Cacheadas"
-            }
-          },
-          "campos_novos": [
-            "nome",
-            "nome_original",
-            "episodios",
-            "progresso",
-            "brasil",
-            "proximo",
-            "ep_titulos"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-09T05:38-03:00"
-        },
-        {
-          "nome": "Red River",
-          "nome_original": null,
-          "episodios": "1x23",
+          "episodios": "2x10",
           "progresso": {
-            "texto": "21/24",
-            "vistos": 21,
-            "total": 24
+            "texto": "8/10",
+            "vistos": 8,
+            "total": 10
           },
-          "brasil": "Crunchyroll, hoje",
-          "notas": [],
+          "brasil": "Disney+, hoje",
+          "notas": [
+            "Final da temporada"
+          ],
           "proximo": {
-            "texto": "1x22 - The Flames of War Erupt / As chamas da guerra se acendem",
-            "codigo": "1x22",
-            "titulo_en": "The Flames of War Erupt",
-            "titulo_pt": "As chamas da guerra se acendem",
-            "rotulo": "próximo",
-            "duracao": "30 min"
+            "texto": "2x09 - My Worthless Peon",
+            "codigo": "2x09",
+            "titulo_en": "My Worthless Peon",
+            "titulo_pt": "My Worthless Peon",
+            "rotulo": "hoje",
+            "duracao": "31 min"
           },
           "ep_titulos": {
-            "1x23": {
-              "en": "The Dancer of Arzawa",
+            "2x10": {
+              "en": "My Wonderful Life",
               "pt": null
             }
           },
-          "duracao": "30 min",
+          "duracao": "31 min",
           "campos_novos": [
             "nome",
             "nome_original",
@@ -102,10 +42,11 @@
             "brasil",
             "proximo",
             "ep_titulos",
-            "duracao"
+            "duracao",
+            "notas:Final da temporada"
           ],
           "novo": true,
-          "novo_ate": "2026-12-09T05:38-03:00"
+          "novo_ate": "2026-12-10T05:39-03:00"
         }
       ]
     },
@@ -113,15 +54,6 @@
       "titulo": "Novidades de streaming no Brasil",
       "emoji": "🆕",
       "itens": [
-        {
-          "selo": "🆕",
-          "data": "08/12",
-          "dia_semana": "ter",
-          "nome": "Only Murders in the Building",
-          "temporada": "T6",
-          "info": "Disney+, estreia com 2 episódios (Info Disney Hulu no X em 23/11; Portal Hulu no X em 30/11: \"Only Murders in London\", 8 de dezembro); número total de episódios no Brasil não divulgado (anunciado pelo Disney+ Brasil no X em 17/11)",
-          "texto": "🆕 08/12 (ter) - Only Murders in the Building - T6 - Disney+, estreia com 2 episódios (Info Disney Hulu no X em 23/11; Portal Hulu no X em 30/11: \"Only Murders in London\", 8 de dezembro); número total de episódios no Brasil não divulgado (anunciado pelo Disney+ Brasil no X em 17/11)"
-        },
         {
           "selo": "🆕",
           "data": "15/12",
@@ -504,7 +436,7 @@
             "total": 8
           },
           "proximo": {
-            "texto": "1x02 - Invaders Must Die",
+            "texto": "1x02 - Invaders Must Die / Episódio 2",
             "codigo": "1x02",
             "titulo_en": "Invaders Must Die",
             "titulo_pt": "Episódio 2",
@@ -1413,18 +1345,7 @@
               "Plataforma e data de streaming no Brasil ainda não anunciadas"
             ],
             "linhas": []
-          },
-          "campos_novos": [
-            "titulo",
-            "titulo_original",
-            "ano",
-            "tipo_lancamento",
-            "cinema_brasil",
-            "aluguel_compra",
-            "streaming"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-09T00:00-03:00"
+          }
         },
         {
           "titulo": "Godzilla e Kong: Supernova",
@@ -1462,18 +1383,7 @@
               "Plataforma e data de streaming no Brasil ainda não anunciadas"
             ],
             "linhas": []
-          },
-          "campos_novos": [
-            "titulo",
-            "titulo_original",
-            "ano",
-            "tipo_lancamento",
-            "cinema_brasil",
-            "aluguel_compra",
-            "streaming"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-09T00:00-03:00"
+          }
         },
         {
           "titulo": "Homem-Aranha: Além do Aranhaverso",
