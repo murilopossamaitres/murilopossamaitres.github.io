@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — quarta-feira, 9 de dezembro de 2026",
-  "atualizado_em": "2026-12-09T05:39-03:00",
+  "atualizado_em": "2026-12-09T12:31-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -431,15 +431,15 @@
           "nome_original": null,
           "status": "🔴",
           "progresso": {
-            "texto": "1/8",
-            "vistos": 1,
+            "texto": "2/8",
+            "vistos": 2,
             "total": 8
           },
           "proximo": {
-            "texto": "1x02 - Invaders Must Die / Episódio 2",
-            "codigo": "1x02",
-            "titulo_en": "Invaders Must Die",
-            "titulo_pt": "Episódio 2",
+            "texto": "1x03 - She's Gone",
+            "codigo": "1x03",
+            "titulo_en": "She's Gone",
+            "titulo_pt": "Episódio 3",
             "rotulo": "próximo",
             "duracao": "44 min"
           },
