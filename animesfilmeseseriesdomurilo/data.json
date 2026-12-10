@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — quarta-feira, 9 de dezembro de 2026",
-  "atualizado_em": "2026-12-10T05:30-03:00",
+  "atualizado_em": "2026-12-10T14:44-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -428,15 +428,15 @@
           "nome_original": null,
           "status": "🔴",
           "progresso": {
-            "texto": "4/8",
-            "vistos": 4,
+            "texto": "5/8",
+            "vistos": 5,
             "total": 8
           },
           "proximo": {
-            "texto": "1x05 - Here She Comes",
-            "codigo": "1x05",
-            "titulo_en": "Here She Comes",
-            "titulo_pt": "Episódio 5",
+            "texto": "1x06 - Me and the Devil",
+            "codigo": "1x06",
+            "titulo_en": "Me and the Devil",
+            "titulo_pt": "Episódio 6",
             "rotulo": "próximo",
             "duracao": "44 min"
           },
