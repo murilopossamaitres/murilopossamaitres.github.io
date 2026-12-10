@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — quarta-feira, 9 de dezembro de 2026",
-  "atualizado_em": "2026-12-10T14:57-03:00",
+  "atualizado_em": "2026-12-10T15:01-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -28,7 +28,7 @@
           "ep_titulos": {
             "1x24": {
               "en": "Crystal of Evil Purpose",
-              "pt": null
+              "pt": "Cristal de Propósito Maligno"
             }
           },
           "duracao": "30 min",
@@ -43,7 +43,7 @@
             "duracao"
           ],
           "novo": true,
-          "novo_ate": "2026-12-11T05:30-03:00"
+          "novo_ate": "2026-12-11T15:01-03:00"
         }
       ]
     },
