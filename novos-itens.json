@@ -2853,6 +2853,40 @@
      "desde": "2026-12-10T05:30-03:00"
     }
    }
+  },
+  "novidades|O Cavaleiro dos Sete Reinos|T2": {
+   "hash": "92c1c9172ab8d222",
+   "desde": "2026-12-10T15:34-03:00",
+   "campos": {
+    "selo": {
+     "hash": "fad3858ef6319302",
+     "desde": "2026-12-10T15:34-03:00"
+    },
+    "data": {
+     "hash": "6da0f7b86ef4bc3d",
+     "desde": "2026-12-10T15:34-03:00"
+    },
+    "dia_semana": {
+     "hash": "19f4aa09891de534",
+     "desde": "2026-12-10T15:34-03:00"
+    },
+    "nome": {
+     "hash": "220edfd610be6709",
+     "desde": "2026-12-10T15:34-03:00"
+    },
+    "temporada": {
+     "hash": "7b59824823c3bbda",
+     "desde": "2026-12-10T15:34-03:00"
+    },
+    "info": {
+     "hash": "65f408fcb0539965",
+     "desde": "2026-12-10T15:34-03:00"
+    },
+    "texto": {
+     "hash": "32e88447eb1a4329",
+     "desde": "2026-12-10T15:34-03:00"
+    }
+   }
   }
  }
 }

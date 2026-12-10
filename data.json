@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — quarta-feira, 9 de dezembro de 2026",
-  "atualizado_em": "2026-12-10T15:07-03:00",
+  "atualizado_em": "2026-12-10T15:34-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -140,6 +140,26 @@
           "temporada": "T5",
           "info": "Prime Video, número de episódios e formato não divulgados (anunciado pelo Prime Video em 19/11, com teaser; mesma data em mais de 240 países, inclusive o Brasil)",
           "texto": "🆕 17/02/2027 (qua) - Invencível - T5 - Prime Video, número de episódios e formato não divulgados (anunciado pelo Prime Video em 19/11, com teaser; mesma data em mais de 240 países, inclusive o Brasil)"
+        },
+        {
+          "selo": "🆕",
+          "data": "21/02/2027",
+          "dia_semana": "dom",
+          "nome": "O Cavaleiro dos Sete Reinos",
+          "temporada": "T2",
+          "info": "HBO Max, 6 episódios, semanal, às 23h (Horário de Brasília); anunciado pela @hbomax no X em 10/12/2026 com teaser (mesma data no teaser do YouTube da HBO Max); Glamour e Coxinha Nerd confirmam domingo, 21 de fevereiro de 2027, 23h (Brasília), na HBO Max",
+          "texto": "🆕 21/02/2027 (dom) - O Cavaleiro dos Sete Reinos - T2 - HBO Max, 6 episódios, semanal, às 23h (Horário de Brasília); anunciado pela @hbomax no X em 10/12/2026 com teaser (mesma data no teaser do YouTube da HBO Max); Glamour e Coxinha Nerd confirmam domingo, 21 de fevereiro de 2027, 23h (Brasília), na HBO Max",
+          "campos_novos": [
+            "selo",
+            "data",
+            "dia_semana",
+            "nome",
+            "temporada",
+            "info",
+            "texto"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-11T00:00-03:00"
         },
         {
           "selo": "",
