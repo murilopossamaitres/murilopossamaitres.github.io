@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — quarta-feira, 9 de dezembro de 2026",
-  "atualizado_em": "2026-12-10T14:44-03:00",
+  "atualizado_em": "2026-12-10T14:54-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -433,7 +433,7 @@
             "total": 8
           },
           "proximo": {
-            "texto": "1x06 - Me and the Devil",
+            "texto": "1x06 - Me and the Devil / Episódio 6",
             "codigo": "1x06",
             "titulo_en": "Me and the Devil",
             "titulo_pt": "Episódio 6",
@@ -1420,7 +1420,7 @@
           }
         },
         {
-          "titulo": "Batman: A Queda do Morcego - Parte 2",
+          "titulo": "Batman: Knightfall Part 2: Knightquest",
           "titulo_original": "Batman: Knightfall Part 2: Knightquest",
           "ano": "2026",
           "tipo_lancamento": {
@@ -1428,7 +1428,7 @@
             "rotulo": "Tipo de lançamento",
             "valor": "direto no digital (aluguel/compra), depois streaming",
             "notas": [
-              "Título em português ainda não oficial (vem do TMDB pt-BR)"
+              "Sem título oficial em português no Brasil até 10/12/2026: a Apple TV Brasil só tem a Parte 1 («Batman: A Queda do Morcego - Parte 1»); a Parte 2 não está nas lojas brasileiras. O nome em português do TMDB não é oficial e saiu do site; fica o título original"
             ]
           },
           "cinema_brasil": {
@@ -1473,10 +1473,15 @@
             "fonte_nome": "Apple TV Brasil",
             "obs": "Pré-venda na Apple TV só nos EUA (lançamento digital lá em terça-feira, 15 de dezembro de 2026); o título não existe na loja brasileira",
             "verificado_em": "2026-12-07"
-          }
+          },
+          "campos_novos": [
+            "titulo"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-11T00:00-03:00"
         },
         {
-          "titulo": "Batman: A Queda do Morcego - Parte 3",
+          "titulo": "Batman: Knightfall Part 3: KnightsEnd",
           "titulo_original": "Batman: Knightfall Part 3: KnightsEnd",
           "ano": "2027",
           "tipo_lancamento": {
@@ -1484,7 +1489,7 @@
             "rotulo": "Tipo de lançamento",
             "valor": "direto no digital (aluguel/compra), depois streaming",
             "notas": [
-              "Título em português ainda não oficial (vem do TMDB pt-BR); o subtítulo original também é provisório"
+              "Sem título oficial em português no Brasil até 10/12/2026 (a Parte 3 não está nas lojas brasileiras). O nome em português do TMDB não é oficial e saiu do site; fica o título original, cujo subtítulo também é provisório"
             ]
           },
           "cinema_brasil": {
@@ -1522,7 +1527,12 @@
             "fonte_url": null,
             "fonte_nome": null,
             "verificado_em": "2026-12-07"
-          }
+          },
+          "campos_novos": [
+            "titulo"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-11T00:00-03:00"
         }
       ]
     }

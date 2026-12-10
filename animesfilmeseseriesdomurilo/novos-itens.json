@@ -330,8 +330,8 @@
    }
   },
   "ativas_atrasadas|Kill Jackie": {
-   "hash": "c8976e166a9b9631",
-   "desde": "2026-12-10T14:44-03:00",
+   "hash": "5d9b5af2f7e20a3b",
+   "desde": "2026-12-10T14:54-03:00",
    "campos": {
     "nome": {
      "hash": "d78102ffdfed6a22",
@@ -350,8 +350,8 @@
      "desde": "2026-12-10T14:44-03:00"
     },
     "proximo": {
-     "hash": "7bd68a7fbbcf0eac",
-     "desde": "2026-12-10T14:44-03:00"
+     "hash": "ffbc9785c8dd95e0",
+     "desde": "2026-12-10T14:54-03:00"
     },
     "brasil": {
      "hash": "34c11deb594b6e01",
@@ -839,12 +839,12 @@
    "assinatura": "novidade-filme-v1"
   },
   "filmes|Batman: Knightfall Part 2: Knightquest|2026": {
-   "hash": "a866e321e4e54b4e",
-   "desde": "2026-12-04T05:38-03:00",
+   "hash": "ddceea90441f5bf0",
+   "desde": "2026-12-10T14:54-03:00",
    "campos": {
     "titulo": {
-     "hash": "e7b9ac8aaaf825d8",
-     "desde": "2026-10-22T08:00-03:00",
+     "hash": "efce3f38a3ebccc7",
+     "desde": "2026-12-10T14:54-03:00",
      "assinatura": "novidade-filme-v1"
     },
     "titulo_original": {
@@ -886,12 +886,12 @@
    "assinatura": "novidade-filme-v1"
   },
   "filmes|Batman: Knightfall Part 3: KnightsEnd|2027": {
-   "hash": "a5b3507d05c88721",
-   "desde": "2026-10-23T16:53-03:00",
+   "hash": "ecf2447463cc7944",
+   "desde": "2026-12-10T14:54-03:00",
    "campos": {
     "titulo": {
-     "hash": "4028a0b8683d5626",
-     "desde": "2026-10-22T08:00-03:00",
+     "hash": "43918492734894c9",
+     "desde": "2026-12-10T14:54-03:00",
      "assinatura": "novidade-filme-v1"
     },
     "titulo_original": {
