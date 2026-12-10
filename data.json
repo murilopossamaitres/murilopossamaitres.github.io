@@ -1,39 +1,37 @@
 {
   "titulo": "📺 Séries — quarta-feira, 9 de dezembro de 2026",
-  "atualizado_em": "2026-12-09T19:12-03:00",
+  "atualizado_em": "2026-12-10T05:30-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
       "emoji": "🎬",
       "itens": [
         {
-          "nome": "Scrubs",
+          "nome": "The Exiled Heavy Knight Knows How to Game the System",
           "nome_original": null,
-          "episodios": "2x10",
+          "episodios": "1x24",
           "progresso": {
-            "texto": "8/10",
-            "vistos": 8,
-            "total": 10
+            "texto": "22/26",
+            "vistos": 22,
+            "total": 26
           },
-          "brasil": "Disney+, hoje",
-          "notas": [
-            "Final da temporada"
-          ],
+          "brasil": "Crunchyroll, hoje",
+          "notas": [],
           "proximo": {
-            "texto": "2x09 - My Worthless Peon",
-            "codigo": "2x09",
-            "titulo_en": "My Worthless Peon",
-            "titulo_pt": "My Worthless Peon",
-            "rotulo": "hoje",
-            "duracao": "31 min"
+            "texto": "1x23 - Three-armed God of Death / Deus da Morte de três braços",
+            "codigo": "1x23",
+            "titulo_en": "Three-armed God of Death",
+            "titulo_pt": "Deus da Morte de três braços",
+            "rotulo": "próximo",
+            "duracao": "30 min"
           },
           "ep_titulos": {
-            "2x10": {
-              "en": "My Wonderful Life",
+            "1x24": {
+              "en": "Crystal of Evil Purpose",
               "pt": null
             }
           },
-          "duracao": "31 min",
+          "duracao": "30 min",
           "campos_novos": [
             "nome",
             "nome_original",
@@ -42,11 +40,10 @@
             "brasil",
             "proximo",
             "ep_titulos",
-            "duracao",
-            "notas:Final da temporada"
+            "duracao"
           ],
           "novo": true,
-          "novo_ate": "2026-12-10T05:39-03:00"
+          "novo_ate": "2026-12-11T05:30-03:00"
         }
       ]
     },
@@ -431,15 +428,15 @@
           "nome_original": null,
           "status": "🔴",
           "progresso": {
-            "texto": "3/8",
-            "vistos": 3,
+            "texto": "4/8",
+            "vistos": 4,
             "total": 8
           },
           "proximo": {
-            "texto": "1x04 - Cocaine Blues",
-            "codigo": "1x04",
-            "titulo_en": "Cocaine Blues",
-            "titulo_pt": "Episódio 4",
+            "texto": "1x05 - Here She Comes",
+            "codigo": "1x05",
+            "titulo_en": "Here She Comes",
+            "titulo_pt": "Episódio 5",
             "rotulo": "próximo",
             "duracao": "44 min"
           },

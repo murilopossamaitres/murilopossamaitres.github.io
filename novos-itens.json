@@ -330,8 +330,8 @@
    }
   },
   "ativas_atrasadas|Kill Jackie": {
-   "hash": "8ecbff559515651c",
-   "desde": "2026-12-09T19:12-03:00",
+   "hash": "6f75a930fecfa4f2",
+   "desde": "2026-12-10T05:30-03:00",
    "campos": {
     "nome": {
      "hash": "d78102ffdfed6a22",
@@ -346,12 +346,12 @@
      "desde": "2026-10-22T08:00-03:00"
     },
     "progresso": {
-     "hash": "50f9b5b0f749313a",
-     "desde": "2026-12-09T19:12-03:00"
+     "hash": "0ead36e6aa61c418",
+     "desde": "2026-12-10T05:30-03:00"
     },
     "proximo": {
-     "hash": "4c98adc74139fdc6",
-     "desde": "2026-12-09T19:12-03:00"
+     "hash": "f35c8a38c6155272",
+     "desde": "2026-12-10T05:30-03:00"
     },
     "brasil": {
      "hash": "34c11deb594b6e01",
@@ -2847,6 +2847,44 @@
     "notas:Final da temporada": {
      "hash": "1",
      "desde": "2026-12-09T05:39-03:00"
+    }
+   }
+  },
+  "lancamentos|The Exiled Heavy Knight Knows How to Game the System|1x24": {
+   "hash": "80854a3a53b0b5cb",
+   "desde": "2026-12-10T05:30-03:00",
+   "campos": {
+    "nome": {
+     "hash": "1fc0a708f3a19c4c",
+     "desde": "2026-12-10T05:30-03:00"
+    },
+    "nome_original": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-10T05:30-03:00"
+    },
+    "episodios": {
+     "hash": "c01cbb6e5df79597",
+     "desde": "2026-12-10T05:30-03:00"
+    },
+    "progresso": {
+     "hash": "0a2bf0801e76adeb",
+     "desde": "2026-12-10T05:30-03:00"
+    },
+    "brasil": {
+     "hash": "95fc2cde49e5de6d",
+     "desde": "2026-12-10T05:30-03:00"
+    },
+    "proximo": {
+     "hash": "28f99d022c03fba1",
+     "desde": "2026-12-10T05:30-03:00"
+    },
+    "ep_titulos": {
+     "hash": "0aeb496f4e738b6f",
+     "desde": "2026-12-10T05:30-03:00"
+    },
+    "duracao": {
+     "hash": "d1e3ca772a8f8a49",
+     "desde": "2026-12-10T05:30-03:00"
     }
    }
   }

@@ -159,9 +159,6 @@
    }
   },
   "por_data": {
-   "Kill Jackie|1x04": {
-    "entrou_em": "2026-12-02"
-   },
    "Kill Jackie|1x05": {
     "entrou_em": "2026-12-02"
    },
@@ -392,6 +389,9 @@
    },
    "Scrubs|2x10": {
     "entrou_em": "2026-12-09"
+   },
+   "The Exiled Heavy Knight Knows How to Game the System|1x24": {
+    "entrou_em": "2026-12-10"
    }
   }
  }
