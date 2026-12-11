@@ -126,6 +126,12 @@
       "em_dia_ate": "1x08",
       "em_dia_em": "2026-11-30",
       "obs": "1x07 e 1x08 vistos em 30/11/2026 (Bingers, 8/8, status caught_up); minissérie completa. Banco de Séries não conferido em 01/12 (sem navegador logado); finalizada só quando Banco e Bingers concordarem"
+    },
+    {
+      "nome": "Kill Jackie",
+      "em_dia_ate": "1x08",
+      "em_dia_em": "2026-12-10",
+      "obs": "1x08 \"Wind of Change\" / \"Episódio 8\" (Globoplay), final da minissérie, visto em 10/12/2026 (Murilo confirmou 22h58 que viu o final; Bingers 8/8, status caught_up, 1x08 marcado via API com nota 4,5). 1x06 e 1x07 já estavam no Bingers. Banco de Séries e Bingebase marcados por outro caminho no navegador. Minissérie completa (8/8), 0 pendentes."
     }
   ]
 }
