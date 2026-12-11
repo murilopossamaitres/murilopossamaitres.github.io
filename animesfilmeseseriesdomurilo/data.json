@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — quarta-feira, 9 de dezembro de 2026",
-  "atualizado_em": "2026-12-11T05:58-03:00",
+  "atualizado_em": "2026-12-11T08:50-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -1463,6 +1463,59 @@
             "fonte_nome": null,
             "verificado_em": "2026-12-07"
           }
+        },
+        {
+          "titulo": "OPERATION NIGHTFALL",
+          "titulo_original": "OPERATION NIGHTFALL",
+          "ano": "2027",
+          "tipo_lancamento": {
+            "emoji": "🏷️",
+            "rotulo": "Tipo de lançamento",
+            "valor": "curta-metragem animado de VALORANT (24 min), estúdio Fortiche (Arcane), sobre a agente Fade; estreia presencial em cidades selecionadas, depois watch parties online e lançamento completo no YouTube",
+            "notas": [
+              "Título oficial no Brasil: OPERATION NIGHTFALL. A Riot Games Brasil e o @VALORANTBrasil mantêm o título em inglês, sem nome separado em português (conferido em 11/12/2026)"
+            ]
+          },
+          "cinema_brasil": {
+            "emoji": "🎟️",
+            "rotulo": "Cinema no Brasil",
+            "valor": "sem cinema no Brasil anunciado; estreia presencial em cidades selecionadas na sexta-feira, 22 de janeiro de 2027 (oficial, Riot Games / VALORANT)",
+            "notas": [
+              "Watch parties online no sábado, 23 de janeiro de 2027; lançamento completo no YouTube no domingo, 24 de janeiro de 2027 (descrição do trailer oficial do canal VALORANT no YouTube: https://www.youtube.com/watch?v=ndjQ7H1lAgI)"
+            ]
+          },
+          "aluguel_compra": {
+            "emoji": "🛒",
+            "rotulo": "Aluguel e compra",
+            "valor": "não anunciado",
+            "notas": [
+              "Nenhum aluguel ou compra digital anunciado"
+            ],
+            "linhas": []
+          },
+          "streaming": {
+            "emoji": "📺",
+            "rotulo": "Streaming",
+            "valor": null,
+            "notas": [],
+            "linhas": [
+              {
+                "loja": "YouTube",
+                "texto": "domingo, 24 de janeiro de 2027 (lançamento completo, oficial)"
+              }
+            ]
+          },
+          "campos_novos": [
+            "titulo",
+            "titulo_original",
+            "ano",
+            "tipo_lancamento",
+            "cinema_brasil",
+            "aluguel_compra",
+            "streaming"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-12T00:00-03:00"
         },
         {
           "titulo": "Nárnia: O Sobrinho do Mago",

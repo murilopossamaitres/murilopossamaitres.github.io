@@ -2899,6 +2899,48 @@
      "desde": "2026-12-11T00:22-03:00"
     }
    }
+  },
+  "filmes|OPERATION NIGHTFALL|2027": {
+   "hash": "3ef8f4f645f8cda7",
+   "desde": "2026-12-11T08:50-03:00",
+   "campos": {
+    "titulo": {
+     "hash": "8a14a1b45411f30e",
+     "desde": "2026-12-11T08:50-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "titulo_original": {
+     "hash": "8a14a1b45411f30e",
+     "desde": "2026-12-11T08:50-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "ano": {
+     "hash": "a91b2ee6e16204bd",
+     "desde": "2026-12-11T08:50-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "tipo_lancamento": {
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-12-11T08:50-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "cinema_brasil": {
+     "hash": "aec50d2f64a95fed",
+     "desde": "2026-12-11T08:50-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "aluguel_compra": {
+     "hash": "11ded836a3164ed4",
+     "desde": "2026-12-11T08:50-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "streaming": {
+     "hash": "7db5fbcee53ec178",
+     "desde": "2026-12-11T08:50-03:00",
+     "assinatura": "novidade-filme-v1"
+    }
+   },
+   "assinatura": "novidade-filme-v1"
   }
  }
 }
