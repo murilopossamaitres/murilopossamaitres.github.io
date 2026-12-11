@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — quarta-feira, 9 de dezembro de 2026",
-  "atualizado_em": "2026-12-11T05:31-03:00",
+  "atualizado_em": "2026-12-11T05:58-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -188,8 +188,8 @@
           },
           "ep_titulos": {
             "3x07": {
-              "en": "I Put on A Few Million Extra Pounds",
-              "pt": null
+              "en": "I Put on a Few Million Extra Pounds",
+              "pt": "Levanto Alguns Milhões de Quilos"
             }
           },
           "duracao": "47 min",
@@ -205,7 +205,7 @@
             "notas:Final da temporada"
           ],
           "novo": true,
-          "novo_ate": "2026-12-12T00:22-03:00"
+          "novo_ate": "2026-12-12T05:58-03:00"
         },
         {
           "nome": "Percy Jackson e os Olimpianos",
@@ -231,7 +231,7 @@
           "ep_titulos": {
             "3x08": {
               "en": "The Gods Vote How to Kill Us",
-              "pt": null
+              "pt": "Os Deuses Votam em Como Nos Matar"
             }
           },
           "duracao": "47 min",
@@ -247,7 +247,7 @@
             "notas:Final da temporada"
           ],
           "novo": true,
-          "novo_ate": "2026-12-12T00:22-03:00"
+          "novo_ate": "2026-12-12T05:58-03:00"
         }
       ]
     },
@@ -847,10 +847,10 @@
             "total": 16
           },
           "proximo": {
-            "texto": "2x06 - Queens",
+            "texto": "2x06 - Queens / Rainhas",
             "codigo": "2x06",
             "titulo_en": "Queens",
-            "titulo_pt": "Queens",
+            "titulo_pt": "Rainhas",
             "rotulo": "próximo",
             "duracao": "40 min"
           },

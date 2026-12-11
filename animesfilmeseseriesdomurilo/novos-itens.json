@@ -1551,8 +1551,8 @@
    }
   },
   "episodio_recente|Tudo É Justo": {
-   "hash": "50e310344fb2ed2a",
-   "desde": "2026-12-06T12:08-03:00",
+   "hash": "0a8da5de218b1ee6",
+   "desde": "2026-12-11T05:58-03:00",
    "campos": {
     "nome": {
      "hash": "0670b39301f63d8f",
@@ -1571,8 +1571,8 @@
      "desde": "2026-11-27T05:34-03:00"
     },
     "proximo": {
-     "hash": "d7412f0fb1aefc71",
-     "desde": "2026-12-06T12:08-03:00"
+     "hash": "5235ffd7d2c920cf",
+     "desde": "2026-12-11T05:58-03:00"
     },
     "brasil": {
      "hash": "df3e542293131659",
@@ -2817,8 +2817,8 @@
    }
   },
   "lancamentos|Percy Jackson e os Olimpianos|3x07": {
-   "hash": "0843bde75999ea0a",
-   "desde": "2026-12-11T00:22-03:00",
+   "hash": "da1ae53df63bea89",
+   "desde": "2026-12-11T05:58-03:00",
    "campos": {
     "nome": {
      "hash": "89de2f96358bc93d",
@@ -2845,8 +2845,8 @@
      "desde": "2026-12-11T00:22-03:00"
     },
     "ep_titulos": {
-     "hash": "689fd248009ab620",
-     "desde": "2026-12-11T00:22-03:00"
+     "hash": "66fce866476cf5ba",
+     "desde": "2026-12-11T05:58-03:00"
     },
     "duracao": {
      "hash": "e9dc3acfbcab597c",
@@ -2859,8 +2859,8 @@
    }
   },
   "lancamentos|Percy Jackson e os Olimpianos|3x08": {
-   "hash": "72b4dce492070d0e",
-   "desde": "2026-12-11T00:22-03:00",
+   "hash": "eb1df535fae16f31",
+   "desde": "2026-12-11T05:58-03:00",
    "campos": {
     "nome": {
      "hash": "89de2f96358bc93d",
@@ -2887,8 +2887,8 @@
      "desde": "2026-12-11T00:22-03:00"
     },
     "ep_titulos": {
-     "hash": "c5220a24def88335",
-     "desde": "2026-12-11T00:22-03:00"
+     "hash": "a4a8a565a5d6cbba",
+     "desde": "2026-12-11T05:58-03:00"
     },
     "duracao": {
      "hash": "e9dc3acfbcab597c",
