@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — quarta-feira, 9 de dezembro de 2026",
-  "atualizado_em": "2026-12-11T08:50-03:00",
+  "atualizado_em": "2026-12-11T12:49-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -512,15 +512,15 @@
           "nome_original": "Avatar: Seven Havens",
           "status": "🔴",
           "progresso": {
-            "texto": "3/13",
-            "vistos": 3,
+            "texto": "5/13",
+            "vistos": 5,
             "total": 13
           },
           "proximo": {
-            "texto": "1x04 - The Faceless / Os sem-rosto",
-            "codigo": "1x04",
-            "titulo_en": "The Faceless",
-            "titulo_pt": "Os sem-rosto",
+            "texto": "1x06 - Night of the Afflicted",
+            "codigo": "1x06",
+            "titulo_en": "Night of the Afflicted",
+            "titulo_pt": "A noite dos afligidos",
             "rotulo": "próximo",
             "duracao": "22 min"
           },
