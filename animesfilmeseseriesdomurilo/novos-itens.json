@@ -1023,38 +1023,38 @@
    }
   },
   "novidades_sem_data|Doc": {
-   "hash": "519a00b595802e94",
-   "desde": "2026-12-01T05:33-03:00",
+   "hash": "1e4d9bf51f8cb2bc",
+   "desde": "2026-12-12T05:32-03:00",
    "campos": {
     "nome": {
      "hash": "7422fe767aae04dd",
      "desde": "2026-10-28T00:00-03:00"
     },
     "info": {
-     "hash": "fc23bde22c74a78a",
-     "desde": "2026-12-01T05:33-03:00"
+     "hash": "76d95b18cc2b5c91",
+     "desde": "2026-12-12T05:32-03:00"
     },
     "texto": {
-     "hash": "bfc964bf4e060f79",
-     "desde": "2026-12-01T05:33-03:00"
+     "hash": "4a20ec94dea00c9a",
+     "desde": "2026-12-12T05:32-03:00"
     }
    }
   },
   "novidades_sem_data|Fire Country": {
-   "hash": "44c601d8d8caa8a4",
-   "desde": "2026-11-15T05:32-03:00",
+   "hash": "afefa2b6816d1ed2",
+   "desde": "2026-12-12T05:32-03:00",
    "campos": {
     "nome": {
      "hash": "a676f45ccbd87618",
      "desde": "2026-10-28T00:00-03:00"
     },
     "info": {
-     "hash": "3985ae5bedc26870",
-     "desde": "2026-11-15T05:32-03:00"
+     "hash": "646b926ab26caade",
+     "desde": "2026-12-12T05:32-03:00"
     },
     "texto": {
-     "hash": "2a4e151910ba81ae",
-     "desde": "2026-11-15T05:32-03:00"
+     "hash": "a35dcdedb5deb466",
+     "desde": "2026-12-12T05:32-03:00"
     }
    }
   },
@@ -1077,20 +1077,20 @@
    }
   },
   "novidades_sem_data|St. Denis Medical": {
-   "hash": "0b6306c236c18789",
-   "desde": "2026-11-26T21:40-03:00",
+   "hash": "eb55c5cb58210d72",
+   "desde": "2026-12-12T05:32-03:00",
    "campos": {
     "nome": {
      "hash": "219ff27227daa1ec",
      "desde": "2026-10-28T00:00-03:00"
     },
     "info": {
-     "hash": "19efd8fb0ff89f91",
-     "desde": "2026-11-26T21:40-03:00"
+     "hash": "d71995269db8f730",
+     "desde": "2026-12-12T05:32-03:00"
     },
     "texto": {
-     "hash": "8529ffbe61bb7267",
-     "desde": "2026-11-26T21:40-03:00"
+     "hash": "547ee1ae1cca3d3a",
+     "desde": "2026-12-12T05:32-03:00"
     }
    }
   },
@@ -1823,8 +1823,8 @@
    }
   },
   "ativas_atrasadas|12 12 12": {
-   "hash": "e5c888dba8652ab9",
-   "desde": "2026-11-26T21:40-03:00",
+   "hash": "b7ad550cdc381507",
+   "desde": "2026-12-12T05:32-03:00",
    "campos": {
     "nome": {
      "hash": "6222d69713141e91",
@@ -1853,6 +1853,10 @@
     "notas:Título oficial na Apple TV Brasil. 8 episódios no total; o 1x05 (\"Um pelo dinheiro, dois pelo espetáculo\") sai na sexta-feira, 4 de dezembro de 2026 (TVmaze), e o final da temporada (1x08, \"Os Bancos Têm Que Pagar\") na sexta-feira, 25 de dezembro de 2026. Não é final de temporada nem de série": {
      "hash": "1",
      "desde": "2026-11-26T21:40-03:00"
+    },
+    "notas:Hoje, sábado, 12 de dezembro de 2026, o Apple TV Brasil libera de graça todos os episódios já disponíveis (anunciado pelo @AppleTVBrasil no X em 11/12)": {
+     "hash": "1",
+     "desde": "2026-12-12T05:32-03:00"
     }
    }
   },
@@ -2627,8 +2631,8 @@
    }
   },
   "novidades|O Cavaleiro dos Sete Reinos|T2": {
-   "hash": "92c1c9172ab8d222",
-   "desde": "2026-12-10T15:34-03:00",
+   "hash": "3ef46dac1f0541b2",
+   "desde": "2026-12-12T05:32-03:00",
    "campos": {
     "selo": {
      "hash": "fad3858ef6319302",
@@ -2651,12 +2655,12 @@
      "desde": "2026-12-10T15:34-03:00"
     },
     "info": {
-     "hash": "65f408fcb0539965",
-     "desde": "2026-12-10T15:34-03:00"
+     "hash": "26d8ec92d90b021f",
+     "desde": "2026-12-12T05:32-03:00"
     },
     "texto": {
-     "hash": "32e88447eb1a4329",
-     "desde": "2026-12-10T15:34-03:00"
+     "hash": "37cb48e43e35f667",
+     "desde": "2026-12-12T05:32-03:00"
     }
    }
   },
@@ -2941,6 +2945,40 @@
     }
    },
    "assinatura": "novidade-filme-v1"
+  },
+  "ativas_atrasadas|Scrubs": {
+   "hash": "4504ce0d89383baf",
+   "desde": "2026-12-12T05:32-03:00",
+   "campos": {
+    "nome": {
+     "hash": "feb39182c22c93b3",
+     "desde": "2026-12-12T05:32-03:00"
+    },
+    "nome_original": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-12T05:32-03:00"
+    },
+    "status": {
+     "hash": "052c04d5c6954d95",
+     "desde": "2026-12-12T05:32-03:00"
+    },
+    "progresso": {
+     "hash": "ea3f987a1353e8c2",
+     "desde": "2026-12-12T05:32-03:00"
+    },
+    "proximo": {
+     "hash": "1a7d4b9d85ff4ebb",
+     "desde": "2026-12-12T05:32-03:00"
+    },
+    "brasil": {
+     "hash": "21b59669ac2b3f9a",
+     "desde": "2026-12-12T05:32-03:00"
+    },
+    "notas:Título oficial no Disney+ BR (conferido em 06/12/2026 e 10/12/2026): o catálogo pt-br mantém os nomes em inglês: 2x09 «My Worthless Peon» e 2x10 «My Wonderful Life» (final da temporada). O 2x08 \"My Emergency\" foi visto em 12/11/2026": {
+     "hash": "1",
+     "desde": "2026-12-12T05:32-03:00"
+    }
+   }
   }
  }
 }
