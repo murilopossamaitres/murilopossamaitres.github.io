@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — sábado, 12 de dezembro de 2026",
-  "atualizado_em": "2026-12-12T05:49-03:00",
+  "atualizado_em": "2026-12-12T14:33-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -968,91 +968,6 @@
       "titulo": "Filmes",
       "emoji": "🎞️",
       "itens": [
-        {
-          "titulo": "Cara-de-Barro",
-          "titulo_original": "Clayface",
-          "ano": "2026",
-          "tipo_lancamento": {
-            "emoji": "🏷️",
-            "rotulo": "Tipo de lançamento",
-            "valor": "cinema, depois aluguel/compra e streaming (DC Studios; distribuição Warner Bros. Pictures; direção de James Watkins)",
-            "notas": []
-          },
-          "cinema_brasil": {
-            "emoji": "🎟️",
-            "rotulo": "Cinema no Brasil",
-            "valor": "quinta-feira, 22 de outubro de 2026 (oficial no Brasil, Warner Bros.; em cartaz, inclusive IMAX)",
-            "notas": [
-              "Sessões antecipadas na quarta-feira, 21 de outubro de 2026, em salas selecionadas (JWave); classificação 18 anos; EUA: sexta-feira, 23 de outubro de 2026"
-            ]
-          },
-          "aluguel_compra": {
-            "emoji": "🛒",
-            "rotulo": "Aluguel e compra",
-            "valor": null,
-            "notas": [
-              "Conferido em 01/12/2026 na Apple TV Brasil (API UTS: pré-venda R$ 59,90, sem data na loja) e no amazon.com.br (pré-venda \"para comprar\"). Data de 06/12 anunciada pela Warner Bros. Home Entertainment em 30/11/2026 (Rolling Stone Brasil, IGN Brasil, Cinefolia, Repórter Geek e A Tarde), com Amazon Prime Video, Claro TV+, YouTube, Apple TV e Mercado Play; aluguel por 48 horas; preço do aluguel não divulgado. Digital nos EUA: terça-feira, 8 de dezembro de 2026 (data de fora, só referência)"
-            ],
-            "linhas": [
-              {
-                "loja": "Apple TV",
-                "texto": "já disponível para compra (R$ 59,90) e aluguel (R$ 49,90) desde domingo, 6 de dezembro de 2026 (API UTS da Apple TV Brasil, conferida em 08/12/2026)"
-              },
-              {
-                "loja": "Prime Video (loja)",
-                "texto": "já disponível para alugar e comprar desde domingo, 6 de dezembro de 2026 (amazon.com.br, busca de vídeo, conferida em 08/12/2026)"
-              },
-              {
-                "loja": "Claro tv+",
-                "texto": "listado nos lançamentos do mês da Claro tv+ com \"Estreia em 06/12\" (página oficial claro.com.br/claro-tv-mais/cupom-de-desconto, conferida em 08/12/2026; preço não informado)"
-              }
-            ]
-          },
-          "streaming": {
-            "emoji": "📺",
-            "rotulo": "Streaming",
-            "valor": null,
-            "notas": [],
-            "linhas": [
-              {
-                "loja": "HBO Max",
-                "texto": "sem data (estimativa no Brasil, não anunciada: alguns meses depois do cinema)"
-              }
-            ]
-          },
-          "encomenda": {
-            "ofertas": [
-              {
-                "loja": "Apple TV",
-                "tipo": "compra e aluguel",
-                "preco": "compra R$ 59,90 · aluguel R$ 49,90",
-                "data_brasil": "2026-12-06",
-                "url": "https://tv.apple.com/br/movie/cara-de-barro/umc.cmc.56mz6mpp2rr4knrdvkv2xinxh",
-                "fonte": "API UTS da Apple TV BR em 07/12/2026: compra R$ 59,90 e aluguel R$ 49,90 (SD/HD), já disponível (lançamento 06/12/2026, Warner Bros. Home Entertainment)"
-              },
-              {
-                "loja": "Prime Video",
-                "tipo": "compra e aluguel",
-                "preco": "R$ 59,90",
-                "data_brasil": "2026-12-06",
-                "url": "https://www.amazon.com.br/dp/B0H4CTFMYZ",
-                "fonte": "amazon.com.br (busca de vídeo) em 07/12/2026: Cara-de-Barro com \"para alugar\" e \"para comprar\" (já disponível desde 06/12/2026)"
-              },
-              {
-                "loja": "Claro tv+",
-                "tipo": "compra e aluguel",
-                "preco": null,
-                "data_brasil": "2026-12-06",
-                "url": "https://www.clarotvmais.com.br/",
-                "fonte": "Página oficial de lançamentos do mês da Claro tv+ (claro.com.br/claro-tv-mais/cupom-de-desconto), conferida em 08/12/2026: \"Cara de Barro\" entre os lançamentos do mês, \"Estreia em 06/12\". Preço não informado. A home do clarotvmais.com.br também lista o título Cara-de-Barro."
-              }
-            ],
-            "fonte_url": "https://tv.apple.com/br/movie/cara-de-barro/umc.cmc.56mz6mpp2rr4knrdvkv2xinxh",
-            "fonte_nome": "Apple TV Brasil e Prime Video Brasil",
-            "obs": "07/12/2026: compra e aluguel já disponíveis na Apple TV BR (compra R$ 59,90, aluguel R$ 49,90) e no Prime Video/amazon.com.br; Claro tv+, YouTube e Mercado Play anunciados pela Warner (aluguel por 48 h).",
-            "verificado_em": "2026-12-08"
-          }
-        },
         {
           "titulo": "Godzilla Minus Zero",
           "titulo_original": "Godzilla Minus Zero",
