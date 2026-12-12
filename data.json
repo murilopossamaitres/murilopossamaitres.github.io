@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — quarta-feira, 9 de dezembro de 2026",
-  "atualizado_em": "2026-12-11T12:49-03:00",
+  "atualizado_em": "2026-12-11T21:28-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -512,15 +512,15 @@
           "nome_original": "Avatar: Seven Havens",
           "status": "🔴",
           "progresso": {
-            "texto": "5/13",
-            "vistos": 5,
+            "texto": "6/13",
+            "vistos": 6,
             "total": 13
           },
           "proximo": {
-            "texto": "1x06 - Night of the Afflicted",
-            "codigo": "1x06",
-            "titulo_en": "Night of the Afflicted",
-            "titulo_pt": "A noite dos afligidos",
+            "texto": "1x07 - What Lies Beneath",
+            "codigo": "1x07",
+            "titulo_en": "What Lies Beneath",
+            "titulo_pt": "O que está por baixo",
             "rotulo": "próximo",
             "duracao": "22 min"
           },
@@ -534,15 +534,15 @@
           "nome_original": "Cyberpunk: Edgerunners",
           "status": "🟢",
           "progresso": {
-            "texto": "10/20",
-            "vistos": 10,
+            "texto": "11/20",
+            "vistos": 11,
             "total": 20
           },
           "proximo": {
-            "texto": "2x01 - Last Chance for a Slow Dance / Última chance para uma dança",
-            "codigo": "2x01",
-            "titulo_en": "Last Chance for a Slow Dance",
-            "titulo_pt": "Última chance para uma dança",
+            "texto": "2x02 - Give Me Another Day",
+            "codigo": "2x02",
+            "titulo_en": "Give Me Another Day",
+            "titulo_pt": "Me dá mais um dia",
             "rotulo": "próximo",
             "duracao": "28 min"
           },

@@ -232,8 +232,8 @@
    }
   },
   "ativas_atrasadas|Avatar: Os Sete Refúgios": {
-   "hash": "5bbe3263941d2a3d",
-   "desde": "2026-12-11T12:49-03:00",
+   "hash": "57c6494b1077bedd",
+   "desde": "2026-12-11T21:28-03:00",
    "campos": {
     "nome": {
      "hash": "8e3d6bcdb708e1b8",
@@ -248,12 +248,12 @@
      "desde": "2026-10-30T05:35-03:00"
     },
     "progresso": {
-     "hash": "f1fb51ac59b55343",
-     "desde": "2026-12-11T12:49-03:00"
+     "hash": "cbefb7067e5da801",
+     "desde": "2026-12-11T21:28-03:00"
     },
     "proximo": {
-     "hash": "f5b397cc08331756",
-     "desde": "2026-12-11T12:49-03:00"
+     "hash": "100e0da5478042b5",
+     "desde": "2026-12-11T21:28-03:00"
     },
     "brasil": {
      "hash": "4af60a34e2ce7f14",
@@ -1301,8 +1301,8 @@
    }
   },
   "ativas_atrasadas|Cyberpunk: Mercenários": {
-   "hash": "4082e41fbf05a576",
-   "desde": "2026-11-07T05:44-03:00",
+   "hash": "91c2f2253df4829e",
+   "desde": "2026-12-11T21:28-03:00",
    "campos": {
     "nome": {
      "hash": "5d3ea5c2169d9bcc",
@@ -1317,12 +1317,12 @@
      "desde": "2026-11-06T05:47-03:00"
     },
     "progresso": {
-     "hash": "57ce16d6cad1950a",
-     "desde": "2026-11-06T05:47-03:00"
+     "hash": "1e51318baf4520c4",
+     "desde": "2026-12-11T21:28-03:00"
     },
     "proximo": {
-     "hash": "aa702fabe00ae2ac",
-     "desde": "2026-11-07T05:44-03:00"
+     "hash": "8795f44a504cbcb3",
+     "desde": "2026-12-11T21:28-03:00"
     },
     "brasil": {
      "hash": "3cd2623b8c1561b5",
