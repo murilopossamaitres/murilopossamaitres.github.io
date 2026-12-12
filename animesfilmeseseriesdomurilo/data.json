@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — quarta-feira, 9 de dezembro de 2026",
-  "atualizado_em": "2026-12-11T21:28-03:00",
+  "atualizado_em": "2026-12-11T22:39-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -517,7 +517,7 @@
             "total": 13
           },
           "proximo": {
-            "texto": "1x07 - What Lies Beneath",
+            "texto": "1x07 - What Lies Beneath / O que está por baixo",
             "codigo": "1x07",
             "titulo_en": "What Lies Beneath",
             "titulo_pt": "O que está por baixo",
@@ -534,15 +534,15 @@
           "nome_original": "Cyberpunk: Edgerunners",
           "status": "🟢",
           "progresso": {
-            "texto": "11/20",
-            "vistos": 11,
+            "texto": "12/20",
+            "vistos": 12,
             "total": 20
           },
           "proximo": {
-            "texto": "2x02 - Give Me Another Day",
-            "codigo": "2x02",
-            "titulo_en": "Give Me Another Day",
-            "titulo_pt": "Me dá mais um dia",
+            "texto": "2x03 - 0+2=1",
+            "codigo": "2x03",
+            "titulo_en": "0+2=1",
+            "titulo_pt": "0+2=1",
             "rotulo": "próximo",
             "duracao": "28 min"
           },
