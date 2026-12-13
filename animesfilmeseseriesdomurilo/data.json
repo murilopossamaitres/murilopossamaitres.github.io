@@ -1,11 +1,94 @@
 {
   "titulo": "📺 Séries — sábado, 12 de dezembro de 2026",
-  "atualizado_em": "2026-12-12T22:54-03:00",
+  "atualizado_em": "2026-12-13T05:30-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
       "emoji": "🎬",
-      "itens": []
+      "itens": [
+        {
+          "nome": "Dragon Ball Super: Beerus",
+          "nome_original": null,
+          "episodios": "1x10",
+          "progresso": {
+            "texto": "6/8",
+            "vistos": 6,
+            "total": 8
+          },
+          "brasil": "Crunchyroll, hoje, às 13h",
+          "notas": [],
+          "proximo": {
+            "texto": "1x07 - Resurrection 'F' / Ressurreição \"F\"",
+            "codigo": "1x07",
+            "titulo_en": "Resurrection 'F'",
+            "titulo_pt": "Ressurreição \"F\"",
+            "rotulo": "próximo",
+            "duracao": "30 min"
+          },
+          "ep_titulos": {
+            "1x10": {
+              "en": "Gold 'F'",
+              "pt": null
+            }
+          },
+          "duracao": "30 min",
+          "campos_novos": [
+            "nome",
+            "nome_original",
+            "episodios",
+            "progresso",
+            "brasil",
+            "proximo",
+            "ep_titulos",
+            "duracao"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-14T05:30-03:00"
+        },
+        {
+          "nome": "Overgeared",
+          "nome_original": null,
+          "episodios": "1x12",
+          "progresso": {
+            "texto": "11/12",
+            "vistos": 11,
+            "total": 12
+          },
+          "brasil": "Crunchyroll, hoje, às 11h30",
+          "notas": [
+            "Final da temporada"
+          ],
+          "proximo": {
+            "texto": "1x12",
+            "codigo": "1x12",
+            "titulo_en": null,
+            "titulo_pt": null,
+            "rotulo": "próximo",
+            "duracao": "24 min",
+            "lancamento": "2026-12-13T11:30-03:00"
+          },
+          "ep_titulos": {
+            "1x12": {
+              "en": null,
+              "pt": null
+            }
+          },
+          "duracao": "24 min",
+          "campos_novos": [
+            "nome",
+            "nome_original",
+            "episodios",
+            "progresso",
+            "brasil",
+            "proximo",
+            "ep_titulos",
+            "duracao",
+            "notas:Final da temporada"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-14T05:28-03:00"
+        }
+      ]
     },
     "novidades": {
       "titulo": "Novidades de streaming no Brasil",
@@ -344,7 +427,7 @@
             "rotulo": "próximo",
             "duracao": "30 min"
           },
-          "brasil": "Crunchyroll (1x07 no ar desde domingo, 22 de novembro de 2026, às 13h; 1x08 desde domingo, 29 de novembro de 2026, às 13h, legendado)",
+          "brasil": "Crunchyroll (1x07 no ar desde domingo, 22 de novembro de 2026, às 13h; 1x08 desde domingo, 29 de novembro de 2026, às 13h; 1x09 desde domingo, 6 de dezembro de 2026, às 13h; 1x10 («Gold 'F'», sem título em português ainda) no domingo, 13 de dezembro de 2026, às 13h, legendado)",
           "notas": [
             "O Banco de Séries conta 8 episódios por enquanto; a série tem 19. Abre a saga do Freeza Dourado; não é final de temporada nem de série. Chegou ao Disney+ na quarta-feira, 25 de novembro de 2026 (Critical Hits e Guia Disney+ Brasil) e à HBO Max na sexta-feira, 27 de novembro de 2026, e à Netflix no sábado, 28 de novembro de 2026 (Critical Hits e Observatório do Cinema); o 1x08 (\"Episódio 8\") saiu no domingo, 29 de novembro de 2026, às 13h, na Crunchyroll (Geekdama)."
           ]
@@ -519,7 +602,7 @@
           },
           "brasil": "MGM+ (canal no Prime Video), no ar desde domingo, 22 de novembro de 2026, às 5h, segundo o Séries em Cena",
           "notas": [
-            "T2: 2/8 visto (2x02 \"The Sanctuary\" visto em 20/11/2026). Semanal aos domingos; o 2x04 (\"Verdade e Consequência\") saiu no domingo, 29 de novembro de 2026 (confirmado pela @mgmplus no X em 25/11 e em 29/11), e o final da temporada (2x08, EN: \"The Other Side\") no domingo, 27 de dezembro de 2026. Não é final de temporada nem de série. O 2x05 («O Raspador», EN: «The Scraper») entrou no catálogo do Prime Video BR / MGM+ em 06/12/2026."
+            "T2: 2/8 visto (2x02 \"The Sanctuary\" visto em 20/11/2026). Semanal aos domingos; o 2x04 (\"Verdade e Consequência\") saiu no domingo, 29 de novembro de 2026 (confirmado pela @mgmplus no X em 25/11 e em 29/11), e o final da temporada (2x08, EN: \"The Other Side\") no domingo, 27 de dezembro de 2026. Não é final de temporada nem de série. O 2x05 («O Raspador», EN: «The Scraper») entrou no catálogo do Prime Video BR / MGM+ em 06/12/2026. O 2x06 («Dobradiça», EN: «Hinge») está no Prime Video BR / MGM+ com data de sábado, 12 de dezembro de 2026 (conferido em 13/12/2026)."
           ]
         },
         {
@@ -1012,7 +1095,7 @@
             "ofertas": [],
             "fonte_url": "https://www.justwatch.com/br/filme/godzilla-minus-zero",
             "fonte_nome": "JustWatch Brasil",
-            "verificado_em": "2026-12-07"
+            "verificado_em": "2026-12-13"
           }
         },
         {
@@ -1074,7 +1157,7 @@
             "ofertas": [],
             "fonte_url": null,
             "fonte_nome": null,
-            "verificado_em": "2026-12-07"
+            "verificado_em": "2026-12-13"
           }
         },
         {
@@ -1123,7 +1206,7 @@
             "ofertas": [],
             "fonte_url": null,
             "fonte_nome": null,
-            "verificado_em": "2026-12-07"
+            "verificado_em": "2026-12-13"
           }
         },
         {
@@ -1207,7 +1290,7 @@
             "ofertas": [],
             "fonte_url": null,
             "fonte_nome": null,
-            "verificado_em": "2026-12-07"
+            "verificado_em": "2026-12-13"
           }
         },
         {
@@ -1376,7 +1459,7 @@
             "fonte_url": "https://itunes.apple.com/lookup?id=6811235064&country=br",
             "fonte_nome": "Apple TV Brasil",
             "obs": "Pré-venda na Apple TV só nos EUA (lançamento digital lá em terça-feira, 15 de dezembro de 2026); o título não existe na loja brasileira",
-            "verificado_em": "2026-12-07"
+            "verificado_em": "2026-12-13"
           }
         },
         {
@@ -1425,7 +1508,7 @@
             "ofertas": [],
             "fonte_url": null,
             "fonte_nome": null,
-            "verificado_em": "2026-12-07"
+            "verificado_em": "2026-12-13"
           }
         }
       ]
