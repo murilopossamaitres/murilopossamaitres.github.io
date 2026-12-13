@@ -1301,8 +1301,8 @@
    }
   },
   "ativas_atrasadas|Cyberpunk: Mercenários": {
-   "hash": "b2941ac8ec65b889",
-   "desde": "2026-12-11T22:39-03:00",
+   "hash": "24cf4a6f0389b49c",
+   "desde": "2026-12-12T22:54-03:00",
    "campos": {
     "nome": {
      "hash": "5d3ea5c2169d9bcc",
@@ -1317,12 +1317,12 @@
      "desde": "2026-11-06T05:47-03:00"
     },
     "progresso": {
-     "hash": "b0785c87896c0fd0",
-     "desde": "2026-12-11T22:39-03:00"
+     "hash": "39b8643ec99d1539",
+     "desde": "2026-12-12T22:54-03:00"
     },
     "proximo": {
-     "hash": "c50a3e76201f0e2a",
-     "desde": "2026-12-11T22:39-03:00"
+     "hash": "ebe4b2e9c94678b8",
+     "desde": "2026-12-12T22:54-03:00"
     },
     "brasil": {
      "hash": "3cd2623b8c1561b5",
