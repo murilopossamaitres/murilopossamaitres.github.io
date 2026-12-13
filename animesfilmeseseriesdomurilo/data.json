@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — sábado, 12 de dezembro de 2026",
-  "atualizado_em": "2026-12-13T14:11-03:00",
+  "atualizado_em": "2026-12-13T17:44-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -409,15 +409,15 @@
           "nome_original": "Cyberpunk: Edgerunners",
           "status": "🟢",
           "progresso": {
-            "texto": "16/20",
-            "vistos": 16,
+            "texto": "18/20",
+            "vistos": 18,
             "total": 20
           },
           "proximo": {
-            "texto": "2x07 - To the Depths With You",
-            "codigo": "2x07",
-            "titulo_en": "To the Depths With You",
-            "titulo_pt": "Para as profundezas com você",
+            "texto": "2x09 - Strictly Reserved For You",
+            "codigo": "2x09",
+            "titulo_en": "Strictly Reserved For You",
+            "titulo_pt": "Reservado só para você",
             "rotulo": "próximo",
             "duracao": "28 min"
           },
