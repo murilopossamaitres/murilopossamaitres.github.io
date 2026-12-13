@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — sábado, 12 de dezembro de 2026",
-  "atualizado_em": "2026-12-13T12:21-03:00",
+  "atualizado_em": "2026-12-13T14:11-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -409,15 +409,15 @@
           "nome_original": "Cyberpunk: Edgerunners",
           "status": "🟢",
           "progresso": {
-            "texto": "14/20",
-            "vistos": 14,
+            "texto": "16/20",
+            "vistos": 16,
             "total": 20
           },
           "proximo": {
-            "texto": "2x05 - Fades (Pass the Distance) / Além da Distância",
-            "codigo": "2x05",
-            "titulo_en": "Fades (Pass the Distance)",
-            "titulo_pt": "Além da Distância",
+            "texto": "2x07 - To the Depths With You",
+            "codigo": "2x07",
+            "titulo_en": "To the Depths With You",
+            "titulo_pt": "Para as profundezas com você",
             "rotulo": "próximo",
             "duracao": "28 min"
           },
