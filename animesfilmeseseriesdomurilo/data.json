@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — sábado, 12 de dezembro de 2026",
-  "atualizado_em": "2026-12-13T10:37-03:00",
+  "atualizado_em": "2026-12-13T10:55-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -44,6 +44,84 @@
           ],
           "novo": true,
           "novo_ate": "2026-12-14T05:30-03:00"
+        },
+        {
+          "nome": "Segurança Nacional",
+          "nome_original": "Secret Service",
+          "episodios": "1x04",
+          "progresso": {
+            "texto": "0/5",
+            "vistos": 0,
+            "total": 5
+          },
+          "brasil": "MGM+, hoje",
+          "notas": [],
+          "proximo": {
+            "texto": "1x01 - Episode 01",
+            "codigo": "1x01",
+            "titulo_en": "Episode 01",
+            "titulo_pt": "Episode 01",
+            "rotulo": "próximo",
+            "duracao": "47 min"
+          },
+          "ep_titulos": {
+            "1x04": {
+              "en": null,
+              "pt": "Episode 04"
+            }
+          },
+          "duracao": "47 min",
+          "campos_novos": [
+            "nome",
+            "nome_original",
+            "episodios",
+            "progresso",
+            "brasil",
+            "proximo",
+            "ep_titulos",
+            "duracao"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-14T10:55-03:00"
+        },
+        {
+          "nome": "O Instituto",
+          "nome_original": "The Institute",
+          "episodios": "2x06",
+          "progresso": {
+            "texto": "10/12",
+            "vistos": 10,
+            "total": 12
+          },
+          "brasil": "MGM+, hoje",
+          "notas": [],
+          "proximo": {
+            "texto": "2x03 - Double Cross / Traição",
+            "codigo": "2x03",
+            "titulo_en": "Double Cross",
+            "titulo_pt": "Traição",
+            "rotulo": "próximo",
+            "duracao": "60 min"
+          },
+          "ep_titulos": {
+            "2x06": {
+              "en": "Hinge",
+              "pt": "Dobradiça"
+            }
+          },
+          "duracao": "60 min",
+          "campos_novos": [
+            "nome",
+            "nome_original",
+            "episodios",
+            "progresso",
+            "brasil",
+            "proximo",
+            "ep_titulos",
+            "duracao"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-14T10:55-03:00"
         },
         {
           "nome": "Overgeared",
