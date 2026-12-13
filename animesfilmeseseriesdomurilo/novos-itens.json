@@ -1301,8 +1301,8 @@
    }
   },
   "ativas_atrasadas|Cyberpunk: Mercenários": {
-   "hash": "6887b522e5e309d0",
-   "desde": "2026-12-13T17:44-03:00",
+   "hash": "2cd6d99aac5f2214",
+   "desde": "2026-12-13T18:12-03:00",
    "campos": {
     "nome": {
      "hash": "5d3ea5c2169d9bcc",
@@ -1321,8 +1321,8 @@
      "desde": "2026-12-13T17:44-03:00"
     },
     "proximo": {
-     "hash": "b6b808f301011a8f",
-     "desde": "2026-12-13T17:44-03:00"
+     "hash": "14951a094cec5583",
+     "desde": "2026-12-13T18:12-03:00"
     },
     "brasil": {
      "hash": "3cd2623b8c1561b5",
@@ -2833,8 +2833,8 @@
    }
   },
   "lancamentos|Overgeared|1x12": {
-   "hash": "2e80804137598089",
-   "desde": "2026-12-13T05:28-03:00",
+   "hash": "c78b1baceed6d74d",
+   "desde": "2026-12-13T18:12-03:00",
    "campos": {
     "nome": {
      "hash": "074a984872e1e4d8",
@@ -2849,20 +2849,20 @@
      "desde": "2026-12-13T05:28-03:00"
     },
     "progresso": {
-     "hash": "3694fc270e64030f",
-     "desde": "2026-12-13T05:28-03:00"
+     "hash": "d98156d1540a9f86",
+     "desde": "2026-12-13T18:12-03:00"
     },
     "brasil": {
      "hash": "ab026dd7e2ad7ab6",
      "desde": "2026-12-13T05:28-03:00"
     },
     "proximo": {
-     "hash": "ccdb66f95eec4595",
-     "desde": "2026-12-13T05:28-03:00"
+     "hash": "ea795e0bc1196c7e",
+     "desde": "2026-12-13T18:12-03:00"
     },
     "ep_titulos": {
-     "hash": "aaaabc5cf5bd503c",
-     "desde": "2026-12-13T05:28-03:00"
+     "hash": "5274b4d7b5665e79",
+     "desde": "2026-12-13T18:12-03:00"
     },
     "duracao": {
      "hash": "7650b40f4f585ada",
@@ -2989,6 +2989,40 @@
     "duracao": {
      "hash": "e9dc3acfbcab597c",
      "desde": "2026-12-13T10:55-03:00"
+    }
+   }
+  },
+  "ativas_atrasadas|Overgeared": {
+   "hash": "a293f2fb0dcf7e2b",
+   "desde": "2026-12-13T18:12-03:00",
+   "campos": {
+    "nome": {
+     "hash": "074a984872e1e4d8",
+     "desde": "2026-12-13T18:12-03:00"
+    },
+    "nome_original": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-13T18:12-03:00"
+    },
+    "status": {
+     "hash": "6045bfc7dbf0dcb4",
+     "desde": "2026-12-13T18:12-03:00"
+    },
+    "progresso": {
+     "hash": "d98156d1540a9f86",
+     "desde": "2026-12-13T18:12-03:00"
+    },
+    "proximo": {
+     "hash": "ea795e0bc1196c7e",
+     "desde": "2026-12-13T18:12-03:00"
+    },
+    "brasil": {
+     "hash": "9dbcee28ac7a6412",
+     "desde": "2026-12-13T18:12-03:00"
+    },
+    "notas:Murilo, 13/12/2026 18h10: não viu do 1x10 em diante; visto real até 1x09. Pendentes: 1x10 \"Episódio 10\" (domingo, 29/11/2026, às 11h30), 1x11 \"Episódio 11\" (domingo, 06/12/2026, às 11h30) e 1x12 \"Episódio 12\", final da temporada (domingo, 13/12/2026, às 11h30), na Crunchyroll Brasil. No catálogo pt-BR da Crunchyroll os três chamam-se só «Episódio 10», «Episódio 11» e «Episódio 12» (nomes genéricos oficiais).": {
+     "hash": "1",
+     "desde": "2026-12-13T18:12-03:00"
     }
    }
   }

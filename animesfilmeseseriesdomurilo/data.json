@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — sábado, 12 de dezembro de 2026",
-  "atualizado_em": "2026-12-13T17:44-03:00",
+  "atualizado_em": "2026-12-13T18:12-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -122,6 +122,48 @@
           ],
           "novo": true,
           "novo_ate": "2026-12-14T10:55-03:00"
+        },
+        {
+          "nome": "Overgeared",
+          "nome_original": null,
+          "episodios": "1x12",
+          "progresso": {
+            "texto": "9/12",
+            "vistos": 9,
+            "total": 12
+          },
+          "brasil": "Crunchyroll, hoje, às 11h30",
+          "notas": [
+            "Final da temporada"
+          ],
+          "proximo": {
+            "texto": "1x10 - Perfect Metal / Episódio 10",
+            "codigo": "1x10",
+            "titulo_en": "Perfect Metal",
+            "titulo_pt": "Episódio 10",
+            "rotulo": "próximo",
+            "duracao": "24 min"
+          },
+          "ep_titulos": {
+            "1x12": {
+              "en": "Satisfy",
+              "pt": "Episódio 12"
+            }
+          },
+          "duracao": "24 min",
+          "campos_novos": [
+            "nome",
+            "nome_original",
+            "episodios",
+            "progresso",
+            "brasil",
+            "proximo",
+            "ep_titulos",
+            "duracao",
+            "notas:Final da temporada"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-14T18:12-03:00"
         }
       ]
     },
@@ -414,7 +456,7 @@
             "total": 20
           },
           "proximo": {
-            "texto": "2x09 - Strictly Reserved For You",
+            "texto": "2x09 - Strictly Reserved For You / Reservado só para você",
             "codigo": "2x09",
             "titulo_en": "Strictly Reserved For You",
             "titulo_pt": "Reservado só para você",
@@ -682,6 +724,28 @@
           "brasil": "Disney+ (2x09 no ar desde quarta-feira, 2 de dezembro de 2026, segundo o Estreou; 2x10, final da temporada, desde quarta-feira, 9 de dezembro de 2026; a página do Disney+ diz que os novos episódios saem às quintas, vale o que aparecer no app)",
           "notas": [
             "Título oficial no Disney+ BR (conferido em 06/12/2026 e 10/12/2026): o catálogo pt-br mantém os nomes em inglês: 2x09 «My Worthless Peon» e 2x10 «My Wonderful Life» (final da temporada). O 2x08 \"My Emergency\" foi visto em 12/11/2026. Em 12/12/2026, a página pt-br do Disney+ BR passou a listar o 2x09 como «Meu Peão Inútil»."
+          ]
+        },
+        {
+          "nome": "Overgeared",
+          "nome_original": null,
+          "status": "🟢",
+          "progresso": {
+            "texto": "9/12",
+            "vistos": 9,
+            "total": 12
+          },
+          "proximo": {
+            "texto": "1x10 - Perfect Metal / Episódio 10",
+            "codigo": "1x10",
+            "titulo_en": "Perfect Metal",
+            "titulo_pt": "Episódio 10",
+            "rotulo": "próximo",
+            "duracao": "24 min"
+          },
+          "brasil": "Crunchyroll (1x10 no ar desde domingo, 29 de novembro de 2026, às 11h30; legendado)",
+          "notas": [
+            "Murilo, 13/12/2026 18h10: não viu do 1x10 em diante; visto real até 1x09. Pendentes: 1x10 \"Episódio 10\" (domingo, 29/11/2026, às 11h30), 1x11 \"Episódio 11\" (domingo, 06/12/2026, às 11h30) e 1x12 \"Episódio 12\", final da temporada (domingo, 13/12/2026, às 11h30), na Crunchyroll Brasil. No catálogo pt-BR da Crunchyroll os três chamam-se só «Episódio 10», «Episódio 11» e «Episódio 12» (nomes genéricos oficiais)."
           ]
         }
       ]
