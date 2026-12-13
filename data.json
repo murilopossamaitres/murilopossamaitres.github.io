@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — sábado, 12 de dezembro de 2026",
-  "atualizado_em": "2026-12-13T05:38-03:00",
+  "atualizado_em": "2026-12-13T10:37-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -1208,6 +1208,62 @@
             "fonte_nome": null,
             "verificado_em": "2026-12-13"
           }
+        },
+        {
+          "titulo": "Vingadores: Doutor Destino",
+          "titulo_original": "Avengers: Doomsday",
+          "ano": "2026",
+          "tipo_lancamento": {
+            "emoji": "🏷️",
+            "rotulo": "Tipo de lançamento",
+            "valor": "cinema (exclusivo), depois aluguel/compra e streaming (Marvel Studios / Disney)",
+            "notas": []
+          },
+          "cinema_brasil": {
+            "emoji": "🎟️",
+            "rotulo": "Cinema no Brasil",
+            "valor": "quarta-feira, 16 de dezembro de 2026 (oficial no Brasil, Disney; exclusivamente nos cinemas)",
+            "notas": [
+              "Pré-venda geral aberta na Ingresso.com desde sexta-feira, 2 de outubro de 2026 (Ingresso.com); sessões em Infinity Vision, IMAX, 3D e 4DX",
+              "EUA: sexta-feira, 18 de dezembro de 2026 (o Brasil estreia dois dias antes)",
+              "Título oficial no Brasil: Vingadores: Doutor Destino (Disney Brasil; Ingresso.com; Disney+)"
+            ]
+          },
+          "aluguel_compra": {
+            "emoji": "🛒",
+            "rotulo": "Aluguel e compra",
+            "valor": null,
+            "notas": [],
+            "linhas": [
+              {
+                "loja": null,
+                "texto": "sem data (não anunciada)"
+              }
+            ]
+          },
+          "streaming": {
+            "emoji": "📺",
+            "rotulo": "Streaming",
+            "valor": null,
+            "notas": [],
+            "linhas": [
+              {
+                "loja": "Disney+",
+                "texto": "sem data (o Disney+ Brasil confirma que virá para a plataforma, sem data anunciada)"
+              }
+            ]
+          },
+          "campos_novos": [
+            "titulo",
+            "titulo_original",
+            "ano",
+            "tipo_lancamento",
+            "cinema_brasil",
+            "aluguel_compra",
+            "streaming"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-14T00:00-03:00"
         },
         {
           "titulo": "OPERATION NIGHTFALL",
