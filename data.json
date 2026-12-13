@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — sábado, 12 de dezembro de 2026",
-  "atualizado_em": "2026-12-13T10:55-03:00",
+  "atualizado_em": "2026-12-13T11:39-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -66,7 +66,7 @@
           },
           "ep_titulos": {
             "1x04": {
-              "en": null,
+              "en": "Episode 04",
               "pt": "Episode 04"
             }
           },
@@ -82,7 +82,7 @@
             "duracao"
           ],
           "novo": true,
-          "novo_ate": "2026-12-14T10:55-03:00"
+          "novo_ate": "2026-12-14T11:39-03:00"
         },
         {
           "nome": "O Instituto",
