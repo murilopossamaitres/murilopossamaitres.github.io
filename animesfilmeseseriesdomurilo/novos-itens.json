@@ -2064,44 +2064,6 @@
     }
    }
   },
-  "episodio_hoje|Scrubs": {
-   "hash": "d21162b9817aa7a1",
-   "desde": "2026-12-06T12:08-03:00",
-   "campos": {
-    "nome": {
-     "hash": "feb39182c22c93b3",
-     "desde": "2026-12-02T05:29-03:00"
-    },
-    "nome_original": {
-     "hash": "2be88ca4242c76e8",
-     "desde": "2026-12-02T05:29-03:00"
-    },
-    "status": {
-     "hash": "6045bfc7dbf0dcb4",
-     "desde": "2026-12-02T05:29-03:00"
-    },
-    "progresso": {
-     "hash": "ea3f987a1353e8c2",
-     "desde": "2026-12-02T05:29-03:00"
-    },
-    "proximo": {
-     "hash": "af3dcabd6a55a6e0",
-     "desde": "2026-12-06T12:08-03:00"
-    },
-    "transmissao": {
-     "hash": "b8a032d97a22bfba",
-     "desde": "2026-12-02T05:29-03:00"
-    },
-    "brasil": {
-     "hash": "ed4a1f453f18dc38",
-     "desde": "2026-12-02T05:29-03:00"
-    },
-    "notas:Título oficial no Disney+ BR (conferido em 06/12/2026): o catálogo pt-br lista o 2x09 como «My Worthless Peon» (mesmo nome em inglês). O 2x08 \"My Emergency\" foi visto em 12/11/2026. O final da temporada (2x10, EN: \"My Wonderful Life\") sai na quarta-feira, 9 de dezembro de 2026. Não é final de temporada nem de série": {
-     "hash": "1",
-     "desde": "2026-12-06T12:08-03:00"
-    }
-   }
-  },
   "episodio_recente|The Exiled Heavy Knight Knows How to Game the System": {
    "hash": "0e6e312d2e313df1",
    "desde": "2026-12-08T05:42-03:00",
@@ -2133,44 +2095,6 @@
     "notas:O 1x23 na Crunchyroll Brasil chama-se «Deus da Morte de três braços» (conferido no navegador em 08/12/2026). O 1x22 foi visto em 26/11/2026. Semanal às quintas; o final da temporada (1x26) sai na quinta-feira, 24 de dezembro de 2026. Não é final de temporada nem de série": {
      "hash": "1",
      "desde": "2026-12-08T05:42-03:00"
-    }
-   }
-  },
-  "lancamentos|O Instituto|2x05": {
-   "hash": "c2e2c9855219800d",
-   "desde": "2026-12-06T12:08-03:00",
-   "campos": {
-    "nome": {
-     "hash": "431bbe6e81675e5a",
-     "desde": "2026-12-06T05:29-03:00"
-    },
-    "nome_original": {
-     "hash": "e91ae47023f9f183",
-     "desde": "2026-12-06T05:29-03:00"
-    },
-    "episodios": {
-     "hash": "67003d1f2e03c729",
-     "desde": "2026-12-06T05:29-03:00"
-    },
-    "progresso": {
-     "hash": "d7ab564899592208",
-     "desde": "2026-12-06T05:29-03:00"
-    },
-    "brasil": {
-     "hash": "eb8d0ad92d4cc720",
-     "desde": "2026-12-06T05:29-03:00"
-    },
-    "proximo": {
-     "hash": "e5e0c6cbc74c372a",
-     "desde": "2026-12-06T05:29-03:00"
-    },
-    "ep_titulos": {
-     "hash": "b2c0d6795251e85b",
-     "desde": "2026-12-06T12:08-03:00"
-    },
-    "duracao": {
-     "hash": "465d9e1d17ada73d",
-     "desde": "2026-12-06T05:29-03:00"
     }
    }
   },
@@ -2215,44 +2139,6 @@
     }
    },
    "assinatura": "novidade-filme-v1"
-  },
-  "lancamentos|Segurança Nacional|1x03": {
-   "hash": "ccd2aab9ebbdcb4e",
-   "desde": "2026-12-06T12:08-03:00",
-   "campos": {
-    "nome": {
-     "hash": "b81472730606c749",
-     "desde": "2026-12-06T12:08-03:00"
-    },
-    "nome_original": {
-     "hash": "3b0635406f6569f7",
-     "desde": "2026-12-06T12:08-03:00"
-    },
-    "episodios": {
-     "hash": "f465879e2e3e4d41",
-     "desde": "2026-12-06T12:08-03:00"
-    },
-    "progresso": {
-     "hash": "49a412bebb2fe91a",
-     "desde": "2026-12-06T12:08-03:00"
-    },
-    "brasil": {
-     "hash": "eb8d0ad92d4cc720",
-     "desde": "2026-12-06T12:08-03:00"
-    },
-    "proximo": {
-     "hash": "0355487898ee2272",
-     "desde": "2026-12-06T12:08-03:00"
-    },
-    "ep_titulos": {
-     "hash": "f7709051ef3353be",
-     "desde": "2026-12-06T12:08-03:00"
-    },
-    "duracao": {
-     "hash": "e9dc3acfbcab597c",
-     "desde": "2026-12-06T12:08-03:00"
-    }
-   }
   },
   "lancamentos|Only Murders in the Building|6x01": {
    "hash": "4fa424596559e6e0",

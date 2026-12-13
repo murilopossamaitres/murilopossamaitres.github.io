@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — sábado, 12 de dezembro de 2026",
-  "atualizado_em": "2026-12-13T11:39-03:00",
+  "atualizado_em": "2026-12-13T12:21-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -122,49 +122,6 @@
           ],
           "novo": true,
           "novo_ate": "2026-12-14T10:55-03:00"
-        },
-        {
-          "nome": "Overgeared",
-          "nome_original": null,
-          "episodios": "1x12",
-          "progresso": {
-            "texto": "11/12",
-            "vistos": 11,
-            "total": 12
-          },
-          "brasil": "Crunchyroll, hoje, às 11h30",
-          "notas": [
-            "Final da temporada"
-          ],
-          "proximo": {
-            "texto": "1x12",
-            "codigo": "1x12",
-            "titulo_en": null,
-            "titulo_pt": null,
-            "rotulo": "próximo",
-            "duracao": "24 min",
-            "lancamento": "2026-12-13T11:30-03:00"
-          },
-          "ep_titulos": {
-            "1x12": {
-              "en": null,
-              "pt": null
-            }
-          },
-          "duracao": "24 min",
-          "campos_novos": [
-            "nome",
-            "nome_original",
-            "episodios",
-            "progresso",
-            "brasil",
-            "proximo",
-            "ep_titulos",
-            "duracao",
-            "notas:Final da temporada"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-14T05:28-03:00"
         }
       ]
     },
@@ -908,29 +865,6 @@
           "notas": [
             "Título oficial no Brasil: \"Diários de Armário: Coven Academy\". Spin-off em curtas verticais (2 a 3 minutos) de Coven Academy (série separada da de 21 episódios). No Disney+ Brasil os episódios se chamam \"O Feitiço\", \"Espelho, Espelho Meu\", \"Dezesseis Desejos\" e \"O Limiar\". 1x01 a 1x04 vistos em 13/11/2026 (Banco de Séries serieid 47454)",
             "Em 24/11/2026 o Banco de Séries tirou o 1x05 e o 1x06 da contagem (passou de 4/6 para 4/4, como no Bingebase, onde eles aparecem como \"Delete Me\"); o Bingers ainda mostra o 1x05 como próximo. Sem data e sem nome divulgados; a série foi renovada"
-          ]
-        },
-        {
-          "nome": "Overgeared",
-          "nome_original": null,
-          "status": "🟢",
-          "progresso": {
-            "texto": "11/12",
-            "vistos": 11,
-            "total": 12
-          },
-          "proximo": {
-            "texto": "1x12",
-            "codigo": "1x12",
-            "titulo_en": null,
-            "titulo_pt": null,
-            "rotulo": "próximo",
-            "duracao": "24 min",
-            "lancamento": "2026-12-13T11:30-03:00"
-          },
-          "brasil": "Crunchyroll (1x11 no ar desde domingo, 6 de dezembro de 2026, às 11h30; legendado); final da temporada (1x12) no domingo, 13 de dezembro de 2026, às 11h30",
-          "notas": [
-            "O 1x11 \"Episódio 11\" foi visto em 11/12/2026 (Banco de Séries nota 8,5, média 8,45; Bingebase nota 9; Bingers nota 4,5). No catálogo pt-BR da Crunchyroll o 1x11 chama-se só «Episódio 11» (nome genérico oficial). O final da temporada (1x12) sai no domingo, 13 de dezembro de 2026, às 11h30, na Crunchyroll Brasil; o 1x12 ainda não está no catálogo (Prime Video, canal Crunchyroll, lista 11 episódios em 11/12/2026), sem título divulgado."
           ]
         }
       ]
