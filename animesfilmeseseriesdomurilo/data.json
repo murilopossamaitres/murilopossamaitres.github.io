@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — sábado, 12 de dezembro de 2026",
-  "atualizado_em": "2026-12-13T18:12-03:00",
+  "atualizado_em": "2026-12-13T21:08-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -444,28 +444,6 @@
           "brasil": "Paramount+ (Livro 1 completo: 1 a 3 no ar desde sexta-feira, 9 de outubro de 2026; 4 a 6 desde sexta-feira, 16 de outubro de 2026; 7 a 9 desde sexta-feira, 23 de outubro de 2026; 10 a 13 desde sexta-feira, 30 de outubro de 2026)",
           "notas": [
             "Nomes em português dos episódios 1x01 a 1x13 conferidos no Apple TV BR (canal Paramount+) em 08/12/2026"
-          ]
-        },
-        {
-          "nome": "Cyberpunk: Mercenários",
-          "nome_original": "Cyberpunk: Edgerunners",
-          "status": "🟢",
-          "progresso": {
-            "texto": "18/20",
-            "vistos": 18,
-            "total": 20
-          },
-          "proximo": {
-            "texto": "2x09 - Strictly Reserved For You / Reservado só para você",
-            "codigo": "2x09",
-            "titulo_en": "Strictly Reserved For You",
-            "titulo_pt": "Reservado só para você",
-            "rotulo": "próximo",
-            "duracao": "28 min"
-          },
-          "brasil": "Netflix (2ª temporada completa, 10 episódios, no ar desde terça-feira, 20 de outubro de 2026, às 4h)",
-          "notas": [
-            "Na Netflix a 2ª temporada se chama \"Cyberpunk: Mercenários 2\" (história nova, com outros protagonistas). Título em português da página da Netflix Brasil"
           ]
         },
         {
