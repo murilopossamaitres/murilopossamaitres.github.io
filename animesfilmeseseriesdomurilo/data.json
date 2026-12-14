@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — sábado, 12 de dezembro de 2026",
-  "atualizado_em": "2026-12-14T05:38-03:00",
+  "atualizado_em": "2026-12-14T13:15-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -269,15 +269,15 @@
           "nome_original": "Avatar: Seven Havens",
           "status": "🔴",
           "progresso": {
-            "texto": "8/13",
-            "vistos": 8,
+            "texto": "10/13",
+            "vistos": 10,
             "total": 13
           },
           "proximo": {
-            "texto": "1x09 - The Envoys: Part Two / Os emissários: parte dois",
-            "codigo": "1x09",
-            "titulo_en": "The Envoys: Part Two",
-            "titulo_pt": "Os emissários: parte dois",
+            "texto": "1x11 - Battle of the Ruins / Batalha pelas ruínas",
+            "codigo": "1x11",
+            "titulo_en": "Battle of the Ruins",
+            "titulo_pt": "Batalha pelas ruínas",
             "rotulo": "próximo",
             "duracao": "22 min"
           },
