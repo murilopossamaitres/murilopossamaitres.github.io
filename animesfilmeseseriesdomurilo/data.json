@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — sábado, 12 de dezembro de 2026",
-  "atualizado_em": "2026-12-14T13:47-03:00",
+  "atualizado_em": "2026-12-14T14:23-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -1344,6 +1344,65 @@
             ],
             "linhas": []
           }
+        },
+        {
+          "titulo": "O Senhor dos Anéis: A Caçada por Gollum",
+          "titulo_original": "The Lord of the Rings: The Hunt for Gollum",
+          "ano": "2027",
+          "tipo_lancamento": {
+            "emoji": "🏷️",
+            "rotulo": "Tipo de lançamento",
+            "valor": "cinema (exclusivamente nos cinemas), depois aluguel/compra e streaming (New Line Cinema, produção Wingnut Films; distribuído pela Warner Bros. Pictures; direção de Andy Serkis)",
+            "notas": []
+          },
+          "cinema_brasil": {
+            "emoji": "🎟️",
+            "rotulo": "Cinema no Brasil",
+            "valor": "quinta-feira, 16 de dezembro de 2027 (Ingresso.com; exclusivamente nos cinemas)",
+            "notas": [
+              "Warner Bros. Pictures Brasil: \"Dezembro de 2027\" (descrição do trailer teaser oficial no YouTube, 14/12/2026); lançamento internacional a partir de quarta-feira, 15 de dezembro de 2027 (Warner Bros.)",
+              "EUA: sexta-feira, 17 de dezembro de 2027 (Warner Bros.)",
+              "Título oficial no Brasil: O Senhor dos Anéis: A Caçada por Gollum (Warner Bros. Pictures Brasil)",
+              "Trailer teaser oficial: Warner Bros. Pictures Brasil no YouTube, \"O Senhor dos Anéis: A Caçada por Gollum l Trailer Teaser Oficial\", publicado em 14/12/2026 (https://www.youtube.com/watch?v=ZBqToo-dz4I). Original: Warner Bros., \"The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer\" (https://www.youtube.com/watch?v=xzusELQ8lJU)"
+            ]
+          },
+          "aluguel_compra": {
+            "emoji": "🛒",
+            "rotulo": "Aluguel e compra",
+            "valor": "sem data no Brasil",
+            "notas": [
+              "Conferido em 14/12/2026: o filme ainda não aparece no Prime Video Brasil (a busca por \"gollum\" só traz os filmes anteriores da franquia); a Claro tv+ não lista o título. Data de aluguel e compra ainda não anunciada"
+            ],
+            "linhas": []
+          },
+          "streaming": {
+            "emoji": "📺",
+            "rotulo": "Streaming",
+            "valor": "sem data no Brasil",
+            "notas": [
+              "Plataforma e data de streaming no Brasil ainda não anunciadas"
+            ],
+            "linhas": []
+          },
+          "encomenda": {
+            "ofertas": [],
+            "fonte_url": null,
+            "fonte_nome": null,
+            "obs": "14/12/2026: sem pré-venda digital no Brasil. Prime Video BR (primevideo.com/-/pt/search, território BR): a busca por \"gollum\" só traz os filmes anteriores de O Senhor dos Anéis e O Hobbit. Claro tv+ (claro.com.br/claro-tv-mais/cupom-de-desconto): título não listado. Apple TV BR: a busca da API UTS e o iTunes Search BR não retornaram resultados nem para títulos de controle, então não deu para conferir a Apple TV. amazon.com.br: página de busca sem resultados legíveis.",
+            "verificado_em": "2026-12-14T14:25-03:00"
+          },
+          "campos_novos": [
+            "titulo",
+            "titulo_original",
+            "ano",
+            "tipo_lancamento",
+            "cinema_brasil",
+            "aluguel_compra",
+            "streaming",
+            "encomenda"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-15T00:00-03:00"
         },
         {
           "titulo": "Batman: Knightfall Part 2: Knightquest",

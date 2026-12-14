@@ -2978,6 +2978,53 @@
      "desde": "2026-12-13T18:12-03:00"
     }
    }
+  },
+  "filmes|The Lord of the Rings: The Hunt for Gollum|2027": {
+   "hash": "ce5efb399a2b0cb1",
+   "desde": "2026-12-14T14:23-03:00",
+   "campos": {
+    "titulo": {
+     "hash": "4b0fb4c4d7c940c3",
+     "desde": "2026-12-14T14:23-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "titulo_original": {
+     "hash": "113c61605700056a",
+     "desde": "2026-12-14T14:23-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "ano": {
+     "hash": "a91b2ee6e16204bd",
+     "desde": "2026-12-14T14:23-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "tipo_lancamento": {
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-12-14T14:23-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "cinema_brasil": {
+     "hash": "63bc2c0b6ab49fc8",
+     "desde": "2026-12-14T14:23-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "aluguel_compra": {
+     "hash": "11ded836a3164ed4",
+     "desde": "2026-12-14T14:23-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "streaming": {
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-12-14T14:23-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "encomenda": {
+     "hash": "90835e99c37aa875",
+     "desde": "2026-12-14T14:23-03:00",
+     "assinatura": "novidade-filme-v1"
+    }
+   },
+   "assinatura": "novidade-filme-v1"
   }
  }
 }
