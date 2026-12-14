@@ -603,53 +603,6 @@
     }
    }
   },
-  "filmes|Clayface|2026": {
-   "hash": "bdece0a991f7fa2b",
-   "desde": "2026-12-07T05:38-03:00",
-   "campos": {
-    "titulo": {
-     "hash": "9421afa00c039721",
-     "desde": "2026-10-24T05:40-03:00",
-     "assinatura": "novidade-filme-v1"
-    },
-    "titulo_original": {
-     "hash": "8a9eeaf3e75b189d",
-     "desde": "2026-10-24T05:40-03:00",
-     "assinatura": "novidade-filme-v1"
-    },
-    "ano": {
-     "hash": "08cca676f7f4bb6d",
-     "desde": "2026-10-24T05:40-03:00",
-     "assinatura": "novidade-filme-v1"
-    },
-    "tipo_lancamento": {
-     "hash": "c25a47c149d8f98d",
-     "desde": "2026-10-24T05:40-03:00",
-     "assinatura": "novidade-filme-v1"
-    },
-    "cinema_brasil": {
-     "hash": "764bf19212fa1833",
-     "desde": "2026-10-24T05:40-03:00",
-     "assinatura": "novidade-filme-v1"
-    },
-    "aluguel_compra": {
-     "hash": "6aac3408655deac6",
-     "desde": "2026-12-07T05:38-03:00",
-     "assinatura": "novidade-filme-v1"
-    },
-    "streaming": {
-     "hash": "963d966ad9fcde5d",
-     "desde": "2026-10-24T05:40-03:00",
-     "assinatura": "novidade-filme-v1"
-    },
-    "encomenda": {
-     "hash": "ae319fd31fbf8efa",
-     "desde": "2026-12-07T05:38-03:00",
-     "assinatura": "novidade-filme-v1"
-    }
-   },
-   "assinatura": "novidade-filme-v1"
-  },
   "filmes|Godzilla Minus Zero|2026": {
    "hash": "fe87dc3a8ddb7af5",
    "desde": "2026-11-06T05:47-03:00",
@@ -1929,8 +1882,8 @@
    }
   },
   "ativas_atrasadas|O Instituto": {
-   "hash": "60201295945466d8",
-   "desde": "2026-12-13T05:30-03:00",
+   "hash": "8198e3ac0d459a08",
+   "desde": "2026-12-14T05:38-03:00",
    "campos": {
     "nome": {
      "hash": "431bbe6e81675e5a",
@@ -1956,9 +1909,9 @@
      "hash": "edca7b3d0c643ce4",
      "desde": "2026-11-27T05:34-03:00"
     },
-    "notas:T2: 2/8 visto (2x02 \"The Sanctuary\" visto em 20/11/2026). Semanal aos domingos; o 2x04 (\"Verdade e Consequência\") saiu no domingo, 29 de novembro de 2026 (confirmado pela @mgmplus no X em 25/11 e em 29/11), e o final da temporada (2x08, EN: \"The Other Side\") no domingo, 27 de dezembro de 2026. Não é final de temporada nem de série. O 2x05 («O Raspador», EN: «The Scraper») entrou no catálogo do Prime Video BR / MGM+ em 06/12/2026. O 2x06 («Dobradiça», EN: «Hinge») está no Prime Video BR / MGM+ com data de sábado, 12 de dezembro de 2026 (conferido em 13/12/2026).": {
+    "notas:T2: 2/8 visto (2x02 \"The Sanctuary\" visto em 20/11/2026). Semanal aos domingos; o 2x04 (\"Verdade e Consequência\") saiu no domingo, 29 de novembro de 2026 (confirmado pela @mgmplus no X em 25/11 e em 29/11), e o final da temporada (2x08, EN: \"The Other Side\", PT: «O Outro Lado») chega junto com o 2x07 no domingo, 20 de dezembro de 2026, às 2h (Prime Video BR, conferido em 14/12/2026; antes constava 27/12). Não é final de temporada nem de série. O 2x05 («O Raspador», EN: «The Scraper») entrou no catálogo do Prime Video BR / MGM+ em 06/12/2026. O 2x06 («Dobradiça», EN: «Hinge») está no Prime Video BR / MGM+ com data de sábado, 12 de dezembro de 2026 (conferido em 13/12/2026).": {
      "hash": "1",
-     "desde": "2026-12-13T05:30-03:00"
+     "desde": "2026-12-14T05:38-03:00"
     }
    }
   },
