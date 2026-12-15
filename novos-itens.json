@@ -2093,112 +2093,6 @@
    },
    "assinatura": "novidade-filme-v1"
   },
-  "lancamentos|Only Murders in the Building|6x01": {
-   "hash": "4fa424596559e6e0",
-   "desde": "2026-12-08T05:38-03:00",
-   "campos": {
-    "nome": {
-     "hash": "155ebfa932e4c098",
-     "desde": "2026-12-08T05:38-03:00"
-    },
-    "nome_original": {
-     "hash": "2be88ca4242c76e8",
-     "desde": "2026-12-08T05:38-03:00"
-    },
-    "episodios": {
-     "hash": "baf1c77d92c91b14",
-     "desde": "2026-12-08T05:38-03:00"
-    },
-    "progresso": {
-     "hash": "2be88ca4242c76e8",
-     "desde": "2026-12-08T05:38-03:00"
-    },
-    "brasil": {
-     "hash": "27ec253f2e098185",
-     "desde": "2026-12-08T05:38-03:00"
-    },
-    "proximo": {
-     "hash": "8be411916a464651",
-     "desde": "2026-12-08T05:38-03:00"
-    },
-    "ep_titulos": {
-     "hash": "53a341d6cb1f1d98",
-     "desde": "2026-12-08T05:38-03:00"
-    }
-   }
-  },
-  "lancamentos|Only Murders in the Building|6x02": {
-   "hash": "9415b6dfea99ca6a",
-   "desde": "2026-12-08T05:38-03:00",
-   "campos": {
-    "nome": {
-     "hash": "155ebfa932e4c098",
-     "desde": "2026-12-08T05:38-03:00"
-    },
-    "nome_original": {
-     "hash": "2be88ca4242c76e8",
-     "desde": "2026-12-08T05:38-03:00"
-    },
-    "episodios": {
-     "hash": "a507bf8a8efe1fec",
-     "desde": "2026-12-08T05:38-03:00"
-    },
-    "progresso": {
-     "hash": "2be88ca4242c76e8",
-     "desde": "2026-12-08T05:38-03:00"
-    },
-    "brasil": {
-     "hash": "27ec253f2e098185",
-     "desde": "2026-12-08T05:38-03:00"
-    },
-    "proximo": {
-     "hash": "d011544544a17c15",
-     "desde": "2026-12-08T05:38-03:00"
-    },
-    "ep_titulos": {
-     "hash": "93a45369f7d02118",
-     "desde": "2026-12-08T05:38-03:00"
-    }
-   }
-  },
-  "lancamentos|Red River|1x23": {
-   "hash": "a89eae3d17fa2628",
-   "desde": "2026-12-08T05:38-03:00",
-   "campos": {
-    "nome": {
-     "hash": "5c176d96f17747d7",
-     "desde": "2026-12-08T05:38-03:00"
-    },
-    "nome_original": {
-     "hash": "2be88ca4242c76e8",
-     "desde": "2026-12-08T05:38-03:00"
-    },
-    "episodios": {
-     "hash": "acbd6b87245fc073",
-     "desde": "2026-12-08T05:38-03:00"
-    },
-    "progresso": {
-     "hash": "cc277d173679686c",
-     "desde": "2026-12-08T05:38-03:00"
-    },
-    "brasil": {
-     "hash": "95fc2cde49e5de6d",
-     "desde": "2026-12-08T05:38-03:00"
-    },
-    "proximo": {
-     "hash": "189fa33315d97681",
-     "desde": "2026-12-08T05:38-03:00"
-    },
-    "ep_titulos": {
-     "hash": "b314a023f74573e8",
-     "desde": "2026-12-08T05:38-03:00"
-    },
-    "duracao": {
-     "hash": "d1e3ca772a8f8a49",
-     "desde": "2026-12-08T05:38-03:00"
-    }
-   }
-  },
   "episodio_recente|Overgeared": {
    "hash": "811ec3b4ee52b10c",
    "desde": "2026-12-11T00:22-03:00",
@@ -3027,8 +2921,8 @@
    "assinatura": "novidade-filme-v1"
   },
   "lancamentos|Only Murders in the Building|6x03": {
-   "hash": "f48a8ab23b0bdaf9",
-   "desde": "2026-12-15T00:27-03:00",
+   "hash": "2eacb3804d41809b",
+   "desde": "2026-12-15T05:37-03:00",
    "campos": {
     "nome": {
      "hash": "155ebfa932e4c098",
@@ -3051,18 +2945,22 @@
      "desde": "2026-12-15T00:27-03:00"
     },
     "proximo": {
-     "hash": "0d26f9db292b4c03",
-     "desde": "2026-12-15T00:27-03:00"
+     "hash": "13d2b9485a6170f4",
+     "desde": "2026-12-15T05:36-03:00"
     },
     "ep_titulos": {
-     "hash": "9c5a25bc7d4cbb5f",
-     "desde": "2026-12-15T00:27-03:00"
+     "hash": "41748a1c005c1a66",
+     "desde": "2026-12-15T05:36-03:00"
+    },
+    "duracao": {
+     "hash": "8e04d3fd6a95e7d7",
+     "desde": "2026-12-15T05:37-03:00"
     }
    }
   },
   "lancamentos|Only Murders in the Building|6x04": {
-   "hash": "21db9bf7e8669c62",
-   "desde": "2026-12-15T00:27-03:00",
+   "hash": "a6f574b81292e30e",
+   "desde": "2026-12-15T05:37-03:00",
    "campos": {
     "nome": {
      "hash": "155ebfa932e4c098",
@@ -3085,18 +2983,22 @@
      "desde": "2026-12-15T00:27-03:00"
     },
     "proximo": {
-     "hash": "d979714fff6603bb",
-     "desde": "2026-12-15T00:27-03:00"
+     "hash": "edeadef1591e1aaf",
+     "desde": "2026-12-15T05:36-03:00"
     },
     "ep_titulos": {
-     "hash": "3a7fb2108ee2d530",
-     "desde": "2026-12-15T00:27-03:00"
+     "hash": "08c32651baa488ff",
+     "desde": "2026-12-15T05:36-03:00"
+    },
+    "duracao": {
+     "hash": "c9c9e4addca7528a",
+     "desde": "2026-12-15T05:37-03:00"
     }
    }
   },
   "lancamentos|Red River|1x24": {
-   "hash": "f5272e02bd18af85",
-   "desde": "2026-12-15T00:27-03:00",
+   "hash": "d5bf0fbacdd8508a",
+   "desde": "2026-12-15T05:36-03:00",
    "campos": {
     "nome": {
      "hash": "5c176d96f17747d7",
@@ -3123,8 +3025,8 @@
      "desde": "2026-12-15T00:27-03:00"
     },
     "ep_titulos": {
-     "hash": "ae0f96a1c0e8b416",
-     "desde": "2026-12-15T00:27-03:00"
+     "hash": "8abe23c8b08d2bc3",
+     "desde": "2026-12-15T05:36-03:00"
     },
     "duracao": {
      "hash": "d1e3ca772a8f8a49",
