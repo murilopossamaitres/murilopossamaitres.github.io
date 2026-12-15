@@ -1288,8 +1288,8 @@
    }
   },
   "ativas_atrasadas|De Mal a Pior": {
-   "hash": "3ba76cc1a3c7ee17",
-   "desde": "2026-12-15T13:37-03:00",
+   "hash": "c9abcc5f13e9d206",
+   "desde": "2026-12-15T20:57-03:00",
    "campos": {
     "nome": {
      "hash": "9885c30824cd9d6d",
@@ -1304,12 +1304,12 @@
      "desde": "2026-11-06T05:47-03:00"
     },
     "progresso": {
-     "hash": "0866aed7cf4fc0fe",
-     "desde": "2026-12-15T13:37-03:00"
+     "hash": "cfa4b42b4d7cde69",
+     "desde": "2026-12-15T20:57-03:00"
     },
     "proximo": {
-     "hash": "e7e60ac1eab8380b",
-     "desde": "2026-12-15T13:37-03:00"
+     "hash": "af4aa3ed32ecf53e",
+     "desde": "2026-12-15T20:57-03:00"
     },
     "brasil": {
      "hash": "944bf256a1142ed1",
