@@ -17,9 +17,6 @@
    "A Série Pokémon: Horizontes": {
     "entrou_em": "2026-10-12"
    },
-   "Avatar: Os Sete Refúgios": {
-    "entrou_em": "2026-10-09"
-   },
    "Awkwafina - A Cozinheira Improvável": {
     "entrou_em": "2026-11-25"
    },
@@ -156,12 +153,6 @@
    }
   },
   "por_data": {
-   "Avatar: Os Sete Refúgios|1x13": {
-    "entrou_em": "2026-12-02"
-   },
-   "De Mal a Pior|1x01": {
-    "entrou_em": "2026-12-02"
-   },
    "De Mal a Pior|1x02": {
     "entrou_em": "2026-12-02"
    },
@@ -347,6 +338,9 @@
    },
    "Overgeared|1x12": {
     "entrou_em": "2026-12-13"
+   },
+   "Red River|1x24": {
+    "entrou_em": "2026-12-15"
    }
   }
  }

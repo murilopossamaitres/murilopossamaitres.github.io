@@ -1,11 +1,116 @@
 {
   "titulo": "📺 Séries — sábado, 12 de dezembro de 2026",
-  "atualizado_em": "2026-12-14T21:05-03:00",
+  "atualizado_em": "2026-12-15T00:27-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
       "emoji": "🎬",
-      "itens": []
+      "itens": [
+        {
+          "nome": "Only Murders in the Building",
+          "nome_original": null,
+          "episodios": "6x03",
+          "progresso": null,
+          "brasil": "Disney+, hoje",
+          "notas": [],
+          "proximo": {
+            "codigo": "6x03",
+            "titulo_en": "The Hothouse Flower",
+            "titulo_pt": null,
+            "rotulo": "hoje"
+          },
+          "ep_titulos": {
+            "6x03": {
+              "en": "The Hothouse Flower",
+              "pt": null
+            }
+          },
+          "campos_novos": [
+            "nome",
+            "nome_original",
+            "episodios",
+            "progresso",
+            "brasil",
+            "proximo",
+            "ep_titulos"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-16T00:27-03:00"
+        },
+        {
+          "nome": "Only Murders in the Building",
+          "nome_original": null,
+          "episodios": "6x04",
+          "progresso": null,
+          "brasil": "Disney+, hoje",
+          "notas": [],
+          "proximo": {
+            "codigo": "6x04",
+            "titulo_en": "Doubles",
+            "titulo_pt": null,
+            "rotulo": "hoje"
+          },
+          "ep_titulos": {
+            "6x04": {
+              "en": "Doubles",
+              "pt": null
+            }
+          },
+          "campos_novos": [
+            "nome",
+            "nome_original",
+            "episodios",
+            "progresso",
+            "brasil",
+            "proximo",
+            "ep_titulos"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-16T00:27-03:00"
+        },
+        {
+          "nome": "Red River",
+          "nome_original": null,
+          "episodios": "1x24",
+          "progresso": {
+            "texto": "21/24",
+            "vistos": 21,
+            "total": 24
+          },
+          "brasil": "Crunchyroll, hoje",
+          "notas": [
+            "Final da temporada"
+          ],
+          "proximo": {
+            "texto": "1x22 - The Flames of War Erupt / As Chamas da Guerra Se Acendem",
+            "codigo": "1x22",
+            "titulo_en": "The Flames of War Erupt",
+            "titulo_pt": "As Chamas da Guerra Se Acendem",
+            "rotulo": "próximo",
+            "duracao": "30 min"
+          },
+          "ep_titulos": {
+            "1x24": {
+              "en": null,
+              "pt": null
+            }
+          },
+          "duracao": "30 min",
+          "campos_novos": [
+            "nome",
+            "nome_original",
+            "episodios",
+            "progresso",
+            "brasil",
+            "proximo",
+            "ep_titulos",
+            "duracao",
+            "notas:Final da temporada"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-16T00:27-03:00"
+        }
+      ]
     },
     "novidades": {
       "titulo": "Novidades de streaming no Brasil",
@@ -265,28 +370,6 @@
           "brasil": "T1 no Disney+ (T2 no ar nos EUA desde quinta-feira, 15 de outubro de 2026)"
         },
         {
-          "nome": "Avatar: Os Sete Refúgios",
-          "nome_original": "Avatar: Seven Havens",
-          "status": "🔴",
-          "progresso": {
-            "texto": "12/13",
-            "vistos": 12,
-            "total": 13
-          },
-          "proximo": {
-            "texto": "1x13 - The Root Chakra / O Chacra Raíz",
-            "codigo": "1x13",
-            "titulo_en": "The Root Chakra",
-            "titulo_pt": "O Chacra Raíz",
-            "rotulo": "próximo",
-            "duracao": "22 min"
-          },
-          "brasil": "Paramount+ (Livro 1 completo: 1 a 3 no ar desde sexta-feira, 9 de outubro de 2026; 4 a 6 desde sexta-feira, 16 de outubro de 2026; 7 a 9 desde sexta-feira, 23 de outubro de 2026; 10 a 13 desde sexta-feira, 30 de outubro de 2026)",
-          "notas": [
-            "Nomes em português dos episódios 1x01 a 1x13 conferidos no Apple TV BR (canal Paramount+) em 08/12/2026"
-          ]
-        },
-        {
           "nome": "Doc",
           "nome_original": null,
           "status": "🟢",
@@ -354,15 +437,15 @@
           "nome_original": "It Gets Worse",
           "status": "🔴",
           "progresso": {
-            "texto": "0/6",
-            "vistos": 0,
+            "texto": "1/6",
+            "vistos": 1,
             "total": 6
           },
           "proximo": {
-            "texto": "1x01 - Ethan",
-            "codigo": "1x01",
-            "titulo_en": "Ethan",
-            "titulo_pt": "Ethan",
+            "texto": "1x02 - Abi",
+            "codigo": "1x02",
+            "titulo_en": "Abi",
+            "titulo_pt": "Abi",
             "rotulo": "próximo",
             "duracao": "24 min"
           },
@@ -1390,19 +1473,7 @@
             "fonte_nome": null,
             "obs": "14/12/2026: sem pré-venda digital no Brasil. Prime Video BR (primevideo.com/-/pt/search, território BR): a busca por \"gollum\" só traz os filmes anteriores de O Senhor dos Anéis e O Hobbit. Claro tv+ (claro.com.br/claro-tv-mais/cupom-de-desconto): título não listado. Apple TV BR: a busca da API UTS e o iTunes Search BR não retornaram resultados nem para títulos de controle, então não deu para conferir a Apple TV. amazon.com.br: página de busca sem resultados legíveis.",
             "verificado_em": "2026-12-14T14:25-03:00"
-          },
-          "campos_novos": [
-            "titulo",
-            "titulo_original",
-            "ano",
-            "tipo_lancamento",
-            "cinema_brasil",
-            "aluguel_compra",
-            "streaming",
-            "encomenda"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-15T00:00-03:00"
+          }
         },
         {
           "titulo": "Batman: Knightfall Part 2: Knightquest",
