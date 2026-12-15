@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — sábado, 12 de dezembro de 2026",
-  "atualizado_em": "2026-12-14T14:23-03:00",
+  "atualizado_em": "2026-12-14T21:05-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -269,15 +269,15 @@
           "nome_original": "Avatar: Seven Havens",
           "status": "🔴",
           "progresso": {
-            "texto": "10/13",
-            "vistos": 10,
+            "texto": "12/13",
+            "vistos": 12,
             "total": 13
           },
           "proximo": {
-            "texto": "1x11 - Battle of the Ruins / Batalha pelas Ruínas",
-            "codigo": "1x11",
-            "titulo_en": "Battle of the Ruins",
-            "titulo_pt": "Batalha pelas Ruínas",
+            "texto": "1x13 - The Root Chakra / O Chacra Raíz",
+            "codigo": "1x13",
+            "titulo_en": "The Root Chakra",
+            "titulo_pt": "O Chacra Raíz",
             "rotulo": "próximo",
             "duracao": "22 min"
           },
