@@ -3037,6 +3037,24 @@
      "desde": "2026-12-15T00:27-03:00"
     }
    }
+  },
+  "novidades_sem_data|Digimon Crest Azul": {
+   "hash": "ec8b3c8c78ba6557",
+   "desde": "2026-12-15T12:15-03:00",
+   "campos": {
+    "nome": {
+     "hash": "e60c9d5fba5f3a0c",
+     "desde": "2026-12-15T12:15-03:00"
+    },
+    "info": {
+     "hash": "a5a9875ae0c32d34",
+     "desde": "2026-12-15T12:15-03:00"
+    },
+    "texto": {
+     "hash": "dae09a2dca34b71c",
+     "desde": "2026-12-15T12:15-03:00"
+    }
+   }
   }
  }
 }
