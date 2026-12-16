@@ -2177,48 +2177,6 @@
    },
    "assinatura": "novidade-filme-v1"
   },
-  "lancamentos|Scrubs|2x10": {
-   "hash": "73fa3d3f84145bc6",
-   "desde": "2026-12-09T05:39-03:00",
-   "campos": {
-    "nome": {
-     "hash": "feb39182c22c93b3",
-     "desde": "2026-12-09T05:39-03:00"
-    },
-    "nome_original": {
-     "hash": "2be88ca4242c76e8",
-     "desde": "2026-12-09T05:39-03:00"
-    },
-    "episodios": {
-     "hash": "39f44ec499bb4a3a",
-     "desde": "2026-12-09T05:39-03:00"
-    },
-    "progresso": {
-     "hash": "ea3f987a1353e8c2",
-     "desde": "2026-12-09T05:39-03:00"
-    },
-    "brasil": {
-     "hash": "648a1c1e225a1a91",
-     "desde": "2026-12-09T05:39-03:00"
-    },
-    "proximo": {
-     "hash": "af3dcabd6a55a6e0",
-     "desde": "2026-12-09T05:39-03:00"
-    },
-    "ep_titulos": {
-     "hash": "a259ea0a071d56e8",
-     "desde": "2026-12-09T05:39-03:00"
-    },
-    "duracao": {
-     "hash": "19695179b049108f",
-     "desde": "2026-12-09T05:39-03:00"
-    },
-    "notas:Final da temporada": {
-     "hash": "1",
-     "desde": "2026-12-09T05:39-03:00"
-    }
-   }
-  },
   "lancamentos|The Exiled Heavy Knight Knows How to Game the System|1x24": {
    "hash": "a6a896213ce8d2f2",
    "desde": "2026-12-10T15:01-03:00",
