@@ -1,136 +1,16 @@
 {
   "titulo": "📺 Séries — sábado, 12 de dezembro de 2026",
-  "atualizado_em": "2026-12-15T20:57-03:00",
+  "atualizado_em": "2026-12-16T03:08-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
       "emoji": "🎬",
-      "itens": [
-        {
-          "nome": "Only Murders in the Building",
-          "nome_original": null,
-          "episodios": "6x03",
-          "progresso": null,
-          "brasil": "Disney+, hoje",
-          "notas": [],
-          "proximo": {
-            "codigo": "6x03",
-            "titulo_en": "The Hothouse Flower",
-            "titulo_pt": "A Flor da Estufa",
-            "rotulo": "hoje",
-            "texto": "6x03 - The Hothouse Flower / A Flor da Estufa"
-          },
-          "ep_titulos": {
-            "6x03": {
-              "en": "The Hothouse Flower",
-              "pt": "A Flor da Estufa"
-            }
-          },
-          "duracao": "37 min",
-          "campos_novos": [
-            "nome",
-            "nome_original",
-            "episodios",
-            "progresso",
-            "brasil",
-            "proximo",
-            "ep_titulos",
-            "duracao"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-16T05:37-03:00"
-        },
-        {
-          "nome": "Only Murders in the Building",
-          "nome_original": null,
-          "episodios": "6x04",
-          "progresso": null,
-          "brasil": "Disney+, hoje",
-          "notas": [],
-          "proximo": {
-            "codigo": "6x04",
-            "titulo_en": "Doubles",
-            "titulo_pt": "Duplas",
-            "rotulo": "hoje",
-            "texto": "6x04 - Doubles / Duplas"
-          },
-          "ep_titulos": {
-            "6x04": {
-              "en": "Doubles",
-              "pt": "Duplas"
-            }
-          },
-          "duracao": "33 min",
-          "campos_novos": [
-            "nome",
-            "nome_original",
-            "episodios",
-            "progresso",
-            "brasil",
-            "proximo",
-            "ep_titulos",
-            "duracao"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-16T05:37-03:00"
-        },
-        {
-          "nome": "Red River",
-          "nome_original": null,
-          "episodios": "1x24",
-          "progresso": {
-            "texto": "21/24",
-            "vistos": 21,
-            "total": 24
-          },
-          "brasil": "Crunchyroll, hoje",
-          "notas": [
-            "Final da temporada"
-          ],
-          "proximo": {
-            "texto": "1x22 - The Flames of War Erupt / As Chamas da Guerra Se Acendem",
-            "codigo": "1x22",
-            "titulo_en": "The Flames of War Erupt",
-            "titulo_pt": "As Chamas da Guerra Se Acendem",
-            "rotulo": "próximo",
-            "duracao": "30 min"
-          },
-          "ep_titulos": {
-            "1x24": {
-              "en": "The Destined Skies",
-              "pt": null
-            }
-          },
-          "duracao": "30 min",
-          "campos_novos": [
-            "nome",
-            "nome_original",
-            "episodios",
-            "progresso",
-            "brasil",
-            "proximo",
-            "ep_titulos",
-            "duracao",
-            "notas:Final da temporada"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-16T05:36-03:00"
-        }
-      ]
+      "itens": []
     },
     "novidades": {
       "titulo": "Novidades de streaming no Brasil",
       "emoji": "🆕",
       "itens": [
-        {
-          "selo": "🆕",
-          "data": "15/12",
-          "dia_semana": "ter",
-          "nome": "One Piece",
-          "temporada": "dublagem do arco País de Wano",
-          "info": "Netflix, episódios dublados a partir do 892 (anunciado pela Netflix Anime e pelo Portal Netflix no X em 19/11; número de episódios não divulgado)",
-          "texto": "🆕 15/12 (ter) - One Piece - dublagem do arco País de Wano - Netflix, episódios dublados a partir do 892 (anunciado pela Netflix Anime e pelo Portal Netflix no X em 19/11; número de episódios não divulgado)"
-        },
         {
           "selo": "🆕",
           "data": "18/12",
@@ -290,14 +170,7 @@
           {
             "nome": "Digimon Crest Azul",
             "info": "T1 🔜 Japão: domingo, 4 de abril de 2027, às 9h (horário do Japão; sábado, 3 de abril de 2027, às 21h no horário de Brasília), Fuji TV e outros canais, semanal aos domingos (site oficial da Toei Animation); estúdio Toei Animation; número de episódios não divulgado; streaming e data no Brasil ainda não anunciados",
-            "texto": "Digimon Crest Azul - T1 🔜 Japão: domingo, 4 de abril de 2027, às 9h (horário do Japão; sábado, 3 de abril de 2027, às 21h no horário de Brasília), Fuji TV e outros canais, semanal aos domingos (site oficial da Toei Animation); estúdio Toei Animation; número de episódios não divulgado; streaming e data no Brasil ainda não anunciados",
-            "campos_novos": [
-              "nome",
-              "info",
-              "texto"
-            ],
-            "novo": true,
-            "novo_ate": "2026-12-16T00:00-03:00"
+            "texto": "Digimon Crest Azul - T1 🔜 Japão: domingo, 4 de abril de 2027, às 9h (horário do Japão; sábado, 3 de abril de 2027, às 21h no horário de Brasília), Fuji TV e outros canais, semanal aos domingos (site oficial da Toei Animation); estúdio Toei Animation; número de episódios não divulgado; streaming e data no Brasil ainda não anunciados"
           },
           {
             "nome": "Doc",
@@ -448,28 +321,6 @@
           "brasil": "T1 a T22 no Disney+ (T23 no ar nos EUA desde quinta-feira, 15 de outubro de 2026)",
           "notas": [
             "22x17 \"Através do Fogo\" (EN: \"Through the Fire\"; títulos oficiais no Disney+ BR) visto em 04/12/2026 21h30 (horário de Brasília) no Banco de Séries (nota 8,5, média 8,33 com 774 notas) e no Bingebase (nota 10, média 9,5 com 9 notas; «Vou ver depois» para anteriores). Bingers marcado via API /scrobble com nota 4,5. T22 17/18. Próximo: 22x18 \"Ponte Sobre Água Turbulentas\" (EN: \"Bridge Over Troubled Water\"; Disney+ BR), no ar no Disney+ Brasil desde 07/10/2026 (T22 inteira, Guia Disney+ Brasil). O 22x18 é o final da temporada; não é final de série. 22x16 \"Ainda Sinto\" (EN: \"Feel It Still\") visto em 03/12/2026 20h39; 22x15 \"Leve-Me para o Rio\" (EN: \"Take Me to the River\") visto em 03/12/2026 ~13h06."
-          ]
-        },
-        {
-          "nome": "De Mal a Pior",
-          "nome_original": "It Gets Worse",
-          "status": "🔴",
-          "progresso": {
-            "texto": "5/6",
-            "vistos": 5,
-            "total": 6
-          },
-          "proximo": {
-            "texto": "1x06 - People Team / Time de Gente",
-            "codigo": "1x06",
-            "titulo_en": "People Team",
-            "titulo_pt": "Time de Gente",
-            "rotulo": "próximo",
-            "duracao": "24 min"
-          },
-          "brasil": "Paramount+ (T1 completa, 6 episódios, no ar desde sexta-feira, 6 de novembro de 2026)",
-          "notas": [
-            "Título oficial no Brasil: \"De Mal a Pior\""
           ]
         },
         {

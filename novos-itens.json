@@ -1537,40 +1537,6 @@
     }
    }
   },
-  "novidades|One Piece|dublagem do arco País de Wano": {
-   "hash": "64fd9e236fbc2669",
-   "desde": "2026-11-20T05:45-03:00",
-   "campos": {
-    "selo": {
-     "hash": "fad3858ef6319302",
-     "desde": "2026-11-20T05:45-03:00"
-    },
-    "data": {
-     "hash": "99e566c3aec1d4ff",
-     "desde": "2026-11-20T05:45-03:00"
-    },
-    "dia_semana": {
-     "hash": "8d435b16c2537cad",
-     "desde": "2026-11-20T05:45-03:00"
-    },
-    "nome": {
-     "hash": "3da21195e76536dd",
-     "desde": "2026-11-20T05:45-03:00"
-    },
-    "temporada": {
-     "hash": "f5d3974c90f119bc",
-     "desde": "2026-11-20T05:45-03:00"
-    },
-    "info": {
-     "hash": "1db06593b7891782",
-     "desde": "2026-11-20T05:45-03:00"
-    },
-    "texto": {
-     "hash": "5dcfa124d208a411",
-     "desde": "2026-11-20T05:45-03:00"
-    }
-   }
-  },
   "novidades|Invencível|T5": {
    "hash": "9808ff8771819ad5",
    "desde": "2026-11-20T05:45-03:00",
