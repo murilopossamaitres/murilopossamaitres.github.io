@@ -2979,6 +2979,48 @@
      "desde": "2026-12-15T12:15-03:00"
     }
    }
+  },
+  "filmes|The Housemaid's Secret|2027": {
+   "hash": "fcd7602d214cb336",
+   "desde": "2026-12-16T18:50-03:00",
+   "campos": {
+    "titulo": {
+     "hash": "56b1e86919bbc2bb",
+     "desde": "2026-12-16T18:50-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "titulo_original": {
+     "hash": "be3d7e2ad5f3333b",
+     "desde": "2026-12-16T18:50-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "ano": {
+     "hash": "a91b2ee6e16204bd",
+     "desde": "2026-12-16T18:50-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "tipo_lancamento": {
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-12-16T18:50-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "cinema_brasil": {
+     "hash": "afed2913dddf49c7",
+     "desde": "2026-12-16T18:50-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "aluguel_compra": {
+     "hash": "11ded836a3164ed4",
+     "desde": "2026-12-16T18:50-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "streaming": {
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-12-16T18:50-03:00",
+     "assinatura": "novidade-filme-v1"
+    }
+   },
+   "assinatura": "novidade-filme-v1"
   }
  }
 }

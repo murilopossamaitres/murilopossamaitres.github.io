@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — quarta-feira, 16 de dezembro de 2026",
-  "atualizado_em": "2026-12-16T07:51-03:00",
+  "atualizado_em": "2026-12-16T18:50-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -1343,6 +1343,57 @@
             "obs": "14/12/2026: sem pré-venda digital no Brasil. Prime Video BR (primevideo.com/-/pt/search, território BR): a busca por \"gollum\" só traz os filmes anteriores de O Senhor dos Anéis e O Hobbit. Claro tv+ (claro.com.br/claro-tv-mais/cupom-de-desconto): título não listado. Apple TV BR: a busca da API UTS e o iTunes Search BR não retornaram resultados nem para títulos de controle, então não deu para conferir a Apple TV. amazon.com.br: página de busca sem resultados legíveis.",
             "verificado_em": "2026-12-15T05:50-03:00"
           }
+        },
+        {
+          "titulo": "O Segredo da Empregada",
+          "titulo_original": "The Housemaid's Secret",
+          "ano": "2027",
+          "tipo_lancamento": {
+            "emoji": "🏷️",
+            "rotulo": "Tipo de lançamento",
+            "valor": "cinema (exclusivamente nos cinemas), depois aluguel/compra e streaming (Lionsgate; no Brasil, Paris Filmes; direção de Paul Feig; sequência de A Empregada, conhecida como A Empregada 2)",
+            "notas": []
+          },
+          "cinema_brasil": {
+            "emoji": "🎟️",
+            "rotulo": "Cinema no Brasil",
+            "valor": "quinta-feira, 6 de janeiro de 2028 (Ingresso.com; Paris Filmes; exclusivamente nos cinemas)",
+            "notas": [
+              "Paris Filmes: 'Estreia 06 de janeiro de 2028 nos cinemas' (conta oficial da Paris Filmes no X, 04/08/2026 e 01/09/2026); a Paris Filmes também confirmou a estreia nos cinemas brasileiros em janeiro de 2028 (site da Paris Filmes, 11/06/2026)",
+              "EUA: sexta-feira, 17 de dezembro de 2027 (Lionsgate, segundo Variety e Deadline; Letterboxd também lista essa data nos EUA)",
+              "Horário de estreia ainda não anunciado",
+              "Título oficial no Brasil: O Segredo da Empregada (Paris Filmes, Ingresso.com e Filmow). O nome em inglês agora é The Housemaid's Secret (antes, The Housemaid 2)"
+            ]
+          },
+          "aluguel_compra": {
+            "emoji": "🛒",
+            "rotulo": "Aluguel e compra",
+            "valor": "sem data no Brasil",
+            "notas": [
+              "Data de aluguel e compra ainda não anunciada"
+            ],
+            "linhas": []
+          },
+          "streaming": {
+            "emoji": "📺",
+            "rotulo": "Streaming",
+            "valor": "sem data no Brasil",
+            "notas": [
+              "Plataforma e data de streaming no Brasil ainda não anunciadas"
+            ],
+            "linhas": []
+          },
+          "campos_novos": [
+            "titulo",
+            "titulo_original",
+            "ano",
+            "tipo_lancamento",
+            "cinema_brasil",
+            "aluguel_compra",
+            "streaming"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-17T00:00-03:00"
         },
         {
           "titulo": "Batman: Knightfall Part 2: Knightquest",
