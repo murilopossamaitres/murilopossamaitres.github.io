@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — quarta-feira, 16 de dezembro de 2026",
-  "atualizado_em": "2026-12-17T13:17-03:00",
+  "atualizado_em": "2026-12-17T14:23-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -1340,6 +1340,58 @@
             ],
             "linhas": []
           }
+        },
+        {
+          "titulo": "Shrek 5",
+          "titulo_original": "Shrek 5",
+          "ano": "2027",
+          "tipo_lancamento": {
+            "emoji": "🏷️",
+            "rotulo": "Tipo de lançamento",
+            "valor": "cinema (exclusivamente nos cinemas), depois aluguel/compra e streaming (DreamWorks Animation; distribuído pela Universal Pictures; no Brasil, Universal Pictures Brasil; direção de Walt Dohrn e Conrad Vernon)",
+            "notas": []
+          },
+          "cinema_brasil": {
+            "emoji": "🎟️",
+            "rotulo": "Cinema no Brasil",
+            "valor": "quinta-feira, 1º de julho de 2027 (AdoroCinema; exclusivamente nos cinemas)",
+            "notas": [
+              "AdoroCinema: '1 de julho de 2027 | No cinema', distribuidor Universal Pictures; Jovem Pan (16/06/2026) e iG (16/06/2026) também dão a estreia nos cinemas brasileiros em 1º de julho de 2027; a Universal Pictures Brasil anunciou só 'junho de 2027' (teaser oficial, 16/06/2026)",
+              "Divergências: a Ingresso.com lista 24/06/2027 (quinta-feira) no cadastro do filme, e Filme B/Exibidor, Filmeart e Letterboxd dão 30/06/2027 para o Brasil; há ainda menções a 29/06/2027 (O Vício e ANMTV, 14/12/2026, sem dizer o país)",
+              "EUA: quarta-feira, 30 de junho de 2027 (NBCUniversal, 16/06/2026: 'only in theaters June 30, 2027')",
+              "Horário de estreia ainda não anunciado",
+              "Título oficial no Brasil: Shrek 5 (Universal Pictures Brasil, Ingresso.com e AdoroCinema)"
+            ]
+          },
+          "aluguel_compra": {
+            "emoji": "🛒",
+            "rotulo": "Aluguel e compra",
+            "valor": "sem data no Brasil",
+            "notas": [
+              "Data de aluguel e compra ainda não anunciada"
+            ],
+            "linhas": []
+          },
+          "streaming": {
+            "emoji": "📺",
+            "rotulo": "Streaming",
+            "valor": "sem data no Brasil",
+            "notas": [
+              "Plataforma e data de streaming no Brasil ainda não anunciadas"
+            ],
+            "linhas": []
+          },
+          "campos_novos": [
+            "titulo",
+            "titulo_original",
+            "ano",
+            "tipo_lancamento",
+            "cinema_brasil",
+            "aluguel_compra",
+            "streaming"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-18T00:00-03:00"
         },
         {
           "titulo": "O Senhor dos Anéis: A Caçada por Gollum",

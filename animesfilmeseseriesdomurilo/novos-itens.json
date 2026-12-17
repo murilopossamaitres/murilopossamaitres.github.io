@@ -3075,6 +3075,48 @@
      "desde": "2026-12-17T12:09-03:00"
     }
    }
+  },
+  "filmes|Shrek 5|2027": {
+   "hash": "b08f8310d6b16b9e",
+   "desde": "2026-12-17T14:23-03:00",
+   "campos": {
+    "titulo": {
+     "hash": "7d284328f52bf5f5",
+     "desde": "2026-12-17T14:23-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "titulo_original": {
+     "hash": "7d284328f52bf5f5",
+     "desde": "2026-12-17T14:23-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "ano": {
+     "hash": "a91b2ee6e16204bd",
+     "desde": "2026-12-17T14:23-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "tipo_lancamento": {
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-12-17T14:23-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "cinema_brasil": {
+     "hash": "6f7cb58e292ec9a3",
+     "desde": "2026-12-17T14:23-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "aluguel_compra": {
+     "hash": "11ded836a3164ed4",
+     "desde": "2026-12-17T14:23-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "streaming": {
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-12-17T14:23-03:00",
+     "assinatura": "novidade-filme-v1"
+    }
+   },
+   "assinatura": "novidade-filme-v1"
   }
  }
 }
