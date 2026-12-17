@@ -1504,8 +1504,8 @@
    }
   },
   "episodio_recente|Tudo É Justo": {
-   "hash": "0a8da5de218b1ee6",
-   "desde": "2026-12-11T05:58-03:00",
+   "hash": "70e6593f60918627",
+   "desde": "2026-12-17T05:42-03:00",
    "campos": {
     "nome": {
      "hash": "0670b39301f63d8f",
@@ -1528,8 +1528,8 @@
      "desde": "2026-12-11T05:58-03:00"
     },
     "brasil": {
-     "hash": "df3e542293131659",
-     "desde": "2026-11-27T05:34-03:00"
+     "hash": "42a129eb1a5d1f1c",
+     "desde": "2026-12-17T05:42-03:00"
     },
     "notas:O 2x05 \"Liberty Sem Amarras\" foi visto em 25/11/2026. O 2x07 (EN: \"Frenemies\") sai na quarta-feira, 2 de dezembro de 2026, segundo o Guia Disney+ Brasil e a Exame; a Oficina da Net (lista da semana, 23/11) listou o 2x06 e o 2x07 em 25/11, sem confirmação de que o 2x07 tenha entrado; em 27/11 o Banco de Séries passou a contar 16 episódios (inclui o 2x07), e o Bingers segue com o próximo 2x06. O final da temporada (2x08, EN: \"Carr Crash\") é na quarta-feira, 2 de dezembro de 2026 (Bingebase: 09/12; o Olhar Digital, em 30/11, lista o episódio 8 como final de temporada no Disney+ na quarta-feira, 2 de dezembro de 2026). Não é final de temporada nem de série. Em 02/12/2026: Disney+ (artigo oficial \"Explore o Disney+\"), Exame e Largão do Controle dão o 2x07 e o 2x08 (final) juntos hoje; o Maratonr lista o 2x07 (\"Aminimigo\") já em 25/11 e o Estadão fala em 7 episódios disponíveis; o Bingers ainda aponta o próximo 2x06": {
      "hash": "1",
@@ -3021,6 +3021,44 @@
     }
    },
    "assinatura": "novidade-filme-v1"
+  },
+  "lancamentos|The Exiled Heavy Knight Knows How to Game the System|1x25": {
+   "hash": "c62491ac20a3d52b",
+   "desde": "2026-12-17T05:42-03:00",
+   "campos": {
+    "nome": {
+     "hash": "1fc0a708f3a19c4c",
+     "desde": "2026-12-17T05:42-03:00"
+    },
+    "nome_original": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-17T05:42-03:00"
+    },
+    "episodios": {
+     "hash": "be00989969eb3f79",
+     "desde": "2026-12-17T05:42-03:00"
+    },
+    "progresso": {
+     "hash": "0a2bf0801e76adeb",
+     "desde": "2026-12-17T05:42-03:00"
+    },
+    "brasil": {
+     "hash": "95fc2cde49e5de6d",
+     "desde": "2026-12-17T05:42-03:00"
+    },
+    "proximo": {
+     "hash": "28f99d022c03fba1",
+     "desde": "2026-12-17T05:42-03:00"
+    },
+    "ep_titulos": {
+     "hash": "c8469d4d92bf87f6",
+     "desde": "2026-12-17T05:42-03:00"
+    },
+    "duracao": {
+     "hash": "d1e3ca772a8f8a49",
+     "desde": "2026-12-17T05:42-03:00"
+    }
+   }
   }
  }
 }
