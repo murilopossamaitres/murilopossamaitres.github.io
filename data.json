@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — quarta-feira, 16 de dezembro de 2026",
-  "atualizado_em": "2026-12-17T14:23-03:00",
+  "atualizado_em": "2026-12-17T14:44-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -129,8 +129,19 @@
           "dia_semana": "sex",
           "nome": "The Assassin",
           "temporada": "T2",
-          "info": "Universal+ (canal no Prime Video), 6 episódios de uma vez, horário não divulgado (o Universal+ revelou com exclusividade ao Omelete em 17/12/2026; Reino Unido e Irlanda: no ar desde sexta-feira, 6 de novembro de 2026, Prime Video)",
-          "texto": "29/01/2027 (sex) - The Assassin - T2 - Universal+ (canal no Prime Video), 6 episódios de uma vez, horário não divulgado (o Universal+ revelou com exclusividade ao Omelete em 17/12/2026; Reino Unido e Irlanda: no ar desde sexta-feira, 6 de novembro de 2026, Prime Video)"
+          "info": "Universal+ (app oficial ou canal no Prime Video), 6 episódios de uma vez, horário não divulgado (o Universal+ revelou com exclusividade ao Omelete em 17/12/2026; Reino Unido e Irlanda: no ar desde sexta-feira, 6 de novembro de 2026, Prime Video)",
+          "texto": "29/01/2027 (sex) - The Assassin - T2 - Universal+ (app oficial ou canal no Prime Video), 6 episódios de uma vez, horário não divulgado (o Universal+ revelou com exclusividade ao Omelete em 17/12/2026; Reino Unido e Irlanda: no ar desde sexta-feira, 6 de novembro de 2026, Prime Video)",
+          "campos_novos": [
+            "selo",
+            "data",
+            "dia_semana",
+            "nome",
+            "temporada",
+            "info",
+            "texto"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-18T00:00-03:00"
         },
         {
           "selo": "🆕",
@@ -469,7 +480,7 @@
             "rotulo": "próximo",
             "duracao": "50 min"
           },
-          "brasil": "Universal+ (canal no Prime Video): T2 estreia na sexta-feira, 29 de janeiro de 2027, com os 6 episódios de uma vez (horário não divulgado)",
+          "brasil": "Universal+ (app oficial ou canal no Prime Video): T2 estreia na sexta-feira, 29 de janeiro de 2027, com os 6 episódios de uma vez (horário não divulgado)",
           "notas": [
             "T2 completa (6 episódios) no Prime Video no Reino Unido e na Irlanda, desde sexta-feira, 6 de novembro de 2026. No Brasil, o Universal+ revelou com exclusividade ao Omelete (17/12/2026) que a T2 chega em 29 de janeiro de 2027, com todos os seis episódios juntos. Nome oficial no Brasil: The Assassin (Universal+ Brasil e Prime Video Brasil, sem nome em português)"
           ]
