@@ -921,24 +921,6 @@
     }
    }
   },
-  "novidades_sem_data|A Assassina (The Assassin)": {
-   "hash": "ecd1bc27b36d5eb5",
-   "desde": "2026-11-07T05:44-03:00",
-   "campos": {
-    "nome": {
-     "hash": "1190cf826707ae92",
-     "desde": "2026-10-28T00:00-03:00"
-    },
-    "info": {
-     "hash": "4a1faf00d31c52c2",
-     "desde": "2026-11-07T05:44-03:00"
-    },
-    "texto": {
-     "hash": "dc61d5549ca69446",
-     "desde": "2026-11-07T05:44-03:00"
-    }
-   }
-  },
   "novidades_sem_data|A Especialista (The Savant)": {
    "hash": "59b0b1e3d5d2f6f3",
    "desde": "2026-10-28T00:00-03:00",
@@ -1814,8 +1796,8 @@
    }
   },
   "ativas_atrasadas|A Assassina": {
-   "hash": "aa282b4f815bcc5d",
-   "desde": "2026-11-27T05:34-03:00",
+   "hash": "686ec1cbc52a255f",
+   "desde": "2026-12-17T12:09-03:00",
    "campos": {
     "nome": {
      "hash": "a892c85092dbed5f",
@@ -1834,16 +1816,16 @@
      "desde": "2026-11-27T05:34-03:00"
     },
     "proximo": {
-     "hash": "a864922666634e2c",
-     "desde": "2026-11-27T05:34-03:00"
+     "hash": "39c8a1428d8f45ac",
+     "desde": "2026-12-17T12:09-03:00"
     },
     "brasil": {
-     "hash": "d4273780bb3d6bf8",
-     "desde": "2026-11-27T05:34-03:00"
+     "hash": "9230c5fb6986ef31",
+     "desde": "2026-12-17T12:09-03:00"
     },
-    "notas:🔜 T2 completa (6 episódios) no Prime Video só no Reino Unido e na Irlanda, desde sexta-feira, 6 de novembro de 2026. Nome em português ainda não divulgado": {
+    "notas:T2 completa (6 episódios) no Prime Video no Reino Unido e na Irlanda, desde sexta-feira, 6 de novembro de 2026. No Brasil, o Universal+ revelou com exclusividade ao Omelete (17/12/2026) que a T2 chega em 29 de janeiro de 2027, com todos os seis episódios juntos. Nome oficial no Brasil: The Assassin (Universal+ Brasil e Prime Video Brasil, sem nome em português)": {
      "hash": "1",
-     "desde": "2026-11-27T05:34-03:00"
+     "desde": "2026-12-17T12:09-03:00"
     }
    }
   },
@@ -3057,6 +3039,40 @@
     "duracao": {
      "hash": "d1e3ca772a8f8a49",
      "desde": "2026-12-17T05:42-03:00"
+    }
+   }
+  },
+  "novidades|The Assassin|T2": {
+   "hash": "ba816a105499e2ba",
+   "desde": "2026-12-17T12:09-03:00",
+   "campos": {
+    "selo": {
+     "hash": "dd29ecf524b030a6",
+     "desde": "2026-12-17T12:09-03:00"
+    },
+    "data": {
+     "hash": "fec1f1a75b3c1a54",
+     "desde": "2026-12-17T12:09-03:00"
+    },
+    "dia_semana": {
+     "hash": "4cdd7b8198d32df0",
+     "desde": "2026-12-17T12:09-03:00"
+    },
+    "nome": {
+     "hash": "c19e7a81e1e851f3",
+     "desde": "2026-12-17T12:09-03:00"
+    },
+    "temporada": {
+     "hash": "7b59824823c3bbda",
+     "desde": "2026-12-17T12:09-03:00"
+    },
+    "info": {
+     "hash": "a155ae8373faba3c",
+     "desde": "2026-12-17T12:09-03:00"
+    },
+    "texto": {
+     "hash": "4d6ecdcf59357424",
+     "desde": "2026-12-17T12:09-03:00"
     }
    }
   }
