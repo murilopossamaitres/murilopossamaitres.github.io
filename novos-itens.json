@@ -1830,8 +1830,8 @@
    }
   },
   "ativas_atrasadas|O Senhor dos Anéis: Os Anéis de Poder": {
-   "hash": "8db1e0c37ae9f350",
-   "desde": "2026-12-17T13:17-03:00",
+   "hash": "72da02d2ff45c273",
+   "desde": "2026-12-17T21:07-03:00",
    "campos": {
     "nome": {
      "hash": "a4d439e07d1ecfaa",
@@ -1846,12 +1846,12 @@
      "desde": "2026-11-27T05:34-03:00"
     },
     "progresso": {
-     "hash": "6cfc76ebffd29500",
-     "desde": "2026-12-17T13:17-03:00"
+     "hash": "e9b41398f6f700a4",
+     "desde": "2026-12-17T21:07-03:00"
     },
     "proximo": {
-     "hash": "5d6017a830cf6b0b",
-     "desde": "2026-12-17T13:17-03:00"
+     "hash": "7d023f5cc275cfc6",
+     "desde": "2026-12-17T21:07-03:00"
     },
     "brasil": {
      "hash": "fc7a8a18e64c6dd9",
