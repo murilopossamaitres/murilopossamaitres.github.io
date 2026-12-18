@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — sexta-feira, 18 de dezembro de 2026",
-  "atualizado_em": "2026-12-18T14:24-03:00",
+  "atualizado_em": "2026-12-18T14:39-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -833,9 +833,9 @@
           "nome_original": "The Assassin",
           "status": "🟢",
           "progresso": {
-            "texto": "6/12",
+            "texto": "6/6",
             "vistos": 6,
-            "total": 12
+            "total": 6
           },
           "proximo": {
             "texto": "2x01 - Episode 1 / Episódio 1",
