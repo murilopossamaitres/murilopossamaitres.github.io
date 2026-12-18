@@ -1048,8 +1048,8 @@
    }
   },
   "episodio_recente|Noturno": {
-   "hash": "6f15a45a9fb2b0ff",
-   "desde": "2026-11-27T05:34-03:00",
+   "hash": "ae57fb80d02baa73",
+   "desde": "2026-12-18T05:38-03:00",
    "campos": {
     "nome": {
      "hash": "24e5b099a12a6551",
@@ -1075,9 +1075,9 @@
      "hash": "b6faa6145c353f3e",
      "desde": "2026-11-27T05:34-03:00"
     },
-    "notas:\"Conexões\" é o título oficial na Apple TV Brasil. O 1x05 \"Solidão\" foi visto em 25/11/2026. O 1x07 (\"Céus Cinzentos\") sai na sexta-feira, 4 de dezembro de 2026, e o final da temporada (1x10) na sexta-feira, 25 de dezembro de 2026. Não é final de temporada nem de série": {
+    "notas:\"Conexões\" é o título oficial na Apple TV Brasil. O 1x05 \"Solidão\" foi visto em 25/11/2026. O 1x07 (\"Céus Cinzentos\") sai na sexta-feira, 4 de dezembro de 2026, e o final da temporada (1x10, \"Sem Boa Intenção\") na quarta-feira, 23 de dezembro de 2026 (Apple TV BR). Não é final de temporada nem de série": {
      "hash": "1",
-     "desde": "2026-11-27T05:34-03:00"
+     "desde": "2026-12-18T05:38-03:00"
     }
    }
   },
@@ -1690,8 +1690,8 @@
    }
   },
   "ativas_atrasadas|12 12 12": {
-   "hash": "defc232a77f3cb6f",
-   "desde": "2026-12-14T13:46-03:00",
+   "hash": "e5b0befaa287571c",
+   "desde": "2026-12-18T05:38-03:00",
    "campos": {
     "nome": {
      "hash": "6222d69713141e91",
@@ -1721,9 +1721,9 @@
      "hash": "1",
      "desde": "2026-12-12T05:32-03:00"
     },
-    "notas:Título oficial na Apple TV Brasil. 8 episódios no total; o 1x05 (\"Um pelo Dinheiro, Dois pelo Espetáculo\") sai na sexta-feira, 4 de dezembro de 2026 (TVmaze), e o final da temporada (1x08, \"Os Bancos Têm Que Pagar\") na sexta-feira, 25 de dezembro de 2026. Não é final de temporada nem de série": {
+    "notas:Título oficial na Apple TV Brasil. 8 episódios no total; o 1x05 (\"Um pelo Dinheiro, Dois pelo Espetáculo\") sai na sexta-feira, 4 de dezembro de 2026 (TVmaze), e o final da temporada (1x08, \"Os Bancos Devem Pagar\") na quarta-feira, 23 de dezembro de 2026 (Apple TV BR). Não é final de temporada nem de série": {
      "hash": "1",
-     "desde": "2026-12-14T13:46-03:00"
+     "desde": "2026-12-18T05:38-03:00"
     }
    }
   },
@@ -2007,40 +2007,6 @@
    },
    "assinatura": "novidade-filme-v1"
   },
-  "episodio_recente|Overgeared": {
-   "hash": "811ec3b4ee52b10c",
-   "desde": "2026-12-11T00:22-03:00",
-   "campos": {
-    "nome": {
-     "hash": "074a984872e1e4d8",
-     "desde": "2026-12-08T05:38-03:00"
-    },
-    "nome_original": {
-     "hash": "2be88ca4242c76e8",
-     "desde": "2026-12-08T05:38-03:00"
-    },
-    "status": {
-     "hash": "6045bfc7dbf0dcb4",
-     "desde": "2026-12-08T05:38-03:00"
-    },
-    "progresso": {
-     "hash": "3694fc270e64030f",
-     "desde": "2026-12-11T00:22-03:00"
-    },
-    "proximo": {
-     "hash": "ccdb66f95eec4595",
-     "desde": "2026-12-11T00:22-03:00"
-    },
-    "brasil": {
-     "hash": "0f2592daba961dee",
-     "desde": "2026-12-11T00:22-03:00"
-    },
-    "notas:O 1x11 \"Episódio 11\" foi visto em 11/12/2026 (Banco de Séries nota 8,5, média 8,45; Bingebase nota 9; Bingers nota 4,5). No catálogo pt-BR da Crunchyroll o 1x11 chama-se só «Episódio 11» (nome genérico oficial). O final da temporada (1x12) sai no domingo, 13 de dezembro de 2026, às 11h30, na Crunchyroll Brasil; o 1x12 ainda não está no catálogo (Prime Video, canal Crunchyroll, lista 11 episódios em 11/12/2026), sem título divulgado.": {
-     "hash": "1",
-     "desde": "2026-12-11T00:22-03:00"
-    }
-   }
-  },
   "filmes|Godzilla x Kong: Supernova|2027": {
    "hash": "d6945818424cf38f",
    "desde": "2026-12-08T19:06-03:00",
@@ -2156,162 +2122,6 @@
     "texto": {
      "hash": "37cb48e43e35f667",
      "desde": "2026-12-12T05:32-03:00"
-    }
-   }
-  },
-  "lancamentos|12 12 12|1x06": {
-   "hash": "14350948e8181d85",
-   "desde": "2026-12-11T00:22-03:00",
-   "campos": {
-    "nome": {
-     "hash": "6222d69713141e91",
-     "desde": "2026-12-11T00:22-03:00"
-    },
-    "nome_original": {
-     "hash": "2be88ca4242c76e8",
-     "desde": "2026-12-11T00:22-03:00"
-    },
-    "episodios": {
-     "hash": "73c15ba3b0d6cd0d",
-     "desde": "2026-12-11T00:22-03:00"
-    },
-    "progresso": {
-     "hash": "b7d477ada76c6bfd",
-     "desde": "2026-12-11T00:22-03:00"
-    },
-    "brasil": {
-     "hash": "ed1bb61b224c10db",
-     "desde": "2026-12-11T00:22-03:00"
-    },
-    "proximo": {
-     "hash": "63b0260ff83f17c8",
-     "desde": "2026-12-11T00:22-03:00"
-    },
-    "ep_titulos": {
-     "hash": "e8dd75d3c06080a2",
-     "desde": "2026-12-11T00:22-03:00"
-    },
-    "duracao": {
-     "hash": "234570782742c096",
-     "desde": "2026-12-11T00:22-03:00"
-    }
-   }
-  },
-  "lancamentos|Awkwafina - A Cozinheira Improvável|1x07": {
-   "hash": "bd87dbb293af2370",
-   "desde": "2026-12-11T00:22-03:00",
-   "campos": {
-    "nome": {
-     "hash": "c91926cfb4199386",
-     "desde": "2026-12-11T00:22-03:00"
-    },
-    "nome_original": {
-     "hash": "81259bf2a451298b",
-     "desde": "2026-12-11T00:22-03:00"
-    },
-    "episodios": {
-     "hash": "0ffce4218a9dfa41",
-     "desde": "2026-12-11T00:22-03:00"
-    },
-    "progresso": {
-     "hash": "36ecdbf6609b67b4",
-     "desde": "2026-12-11T00:22-03:00"
-    },
-    "brasil": {
-     "hash": "ed1bb61b224c10db",
-     "desde": "2026-12-11T00:22-03:00"
-    },
-    "proximo": {
-     "hash": "cde5bbe03d10603b",
-     "desde": "2026-12-11T00:22-03:00"
-    },
-    "ep_titulos": {
-     "hash": "efa53feb58eb1905",
-     "desde": "2026-12-11T00:22-03:00"
-    },
-    "duracao": {
-     "hash": "c9c9e4addca7528a",
-     "desde": "2026-12-11T00:22-03:00"
-    }
-   }
-  },
-  "lancamentos|Delegado|1x07": {
-   "hash": "95694777cb44e654",
-   "desde": "2026-12-11T00:22-03:00",
-   "campos": {
-    "nome": {
-     "hash": "3bca49533e333c72",
-     "desde": "2026-12-11T00:22-03:00"
-    },
-    "nome_original": {
-     "hash": "2be88ca4242c76e8",
-     "desde": "2026-12-11T00:22-03:00"
-    },
-    "episodios": {
-     "hash": "0ffce4218a9dfa41",
-     "desde": "2026-12-11T00:22-03:00"
-    },
-    "progresso": {
-     "hash": "36ecdbf6609b67b4",
-     "desde": "2026-12-11T00:22-03:00"
-    },
-    "brasil": {
-     "hash": "86a31311a5297c5d",
-     "desde": "2026-12-11T00:22-03:00"
-    },
-    "proximo": {
-     "hash": "4285069f156d3ca4",
-     "desde": "2026-12-11T00:22-03:00"
-    },
-    "ep_titulos": {
-     "hash": "3e177e3f466a8adc",
-     "desde": "2026-12-11T00:22-03:00"
-    },
-    "duracao": {
-     "hash": "8a1f870ffe6dc138",
-     "desde": "2026-12-11T00:22-03:00"
-    },
-    "notas:Final da temporada": {
-     "hash": "1",
-     "desde": "2026-12-11T00:22-03:00"
-    }
-   }
-  },
-  "lancamentos|Noturno|1x08": {
-   "hash": "68044646fccb6115",
-   "desde": "2026-12-11T00:22-03:00",
-   "campos": {
-    "nome": {
-     "hash": "24e5b099a12a6551",
-     "desde": "2026-12-11T00:22-03:00"
-    },
-    "nome_original": {
-     "hash": "063098a1d714361f",
-     "desde": "2026-12-11T00:22-03:00"
-    },
-    "episodios": {
-     "hash": "307e7479b9553dc7",
-     "desde": "2026-12-11T00:22-03:00"
-    },
-    "progresso": {
-     "hash": "cfa4b42b4d7cde69",
-     "desde": "2026-12-11T00:22-03:00"
-    },
-    "brasil": {
-     "hash": "ed1bb61b224c10db",
-     "desde": "2026-12-11T00:22-03:00"
-    },
-    "proximo": {
-     "hash": "afe13a42a19f29c9",
-     "desde": "2026-12-11T00:22-03:00"
-    },
-    "ep_titulos": {
-     "hash": "3b02f8a1cc63e7e8",
-     "desde": "2026-12-11T00:22-03:00"
-    },
-    "duracao": {
-     "hash": "83be89c376b9d3a9",
-     "desde": "2026-12-11T00:22-03:00"
     }
    }
   },
@@ -3045,6 +2855,428 @@
     }
    },
    "assinatura": "novidade-filme-v1"
+  },
+  "lancamentos|12 12 12|1x07": {
+   "hash": "f430646ff651fc19",
+   "desde": "2026-12-18T05:39-03:00",
+   "campos": {
+    "nome": {
+     "hash": "6222d69713141e91",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "nome_original": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "episodios": {
+     "hash": "0ffce4218a9dfa41",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "progresso": {
+     "hash": "b7d477ada76c6bfd",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "brasil": {
+     "hash": "ed1bb61b224c10db",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "proximo": {
+     "hash": "63b0260ff83f17c8",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "ep_titulos": {
+     "hash": "196941042638287a",
+     "desde": "2026-12-18T05:39-03:00"
+    },
+    "duracao": {
+     "hash": "234570782742c096",
+     "desde": "2026-12-18T05:38-03:00"
+    }
+   }
+  },
+  "lancamentos|Awkwafina - A Cozinheira Improvável|1x08": {
+   "hash": "a1926044431e32e6",
+   "desde": "2026-12-18T05:38-03:00",
+   "campos": {
+    "nome": {
+     "hash": "c91926cfb4199386",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "nome_original": {
+     "hash": "81259bf2a451298b",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "episodios": {
+     "hash": "307e7479b9553dc7",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "progresso": {
+     "hash": "36ecdbf6609b67b4",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "brasil": {
+     "hash": "ed1bb61b224c10db",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "proximo": {
+     "hash": "cde5bbe03d10603b",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "ep_titulos": {
+     "hash": "391373bf3fbf35af",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "duracao": {
+     "hash": "c9c9e4addca7528a",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "notas:Final da temporada": {
+     "hash": "1",
+     "desde": "2026-12-18T05:38-03:00"
+    }
+   }
+  },
+  "lancamentos|Noturno|1x09": {
+   "hash": "5404b5f7e7509266",
+   "desde": "2026-12-18T05:38-03:00",
+   "campos": {
+    "nome": {
+     "hash": "24e5b099a12a6551",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "nome_original": {
+     "hash": "063098a1d714361f",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "episodios": {
+     "hash": "79622485f01535c7",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "progresso": {
+     "hash": "cfa4b42b4d7cde69",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "brasil": {
+     "hash": "ed1bb61b224c10db",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "proximo": {
+     "hash": "afe13a42a19f29c9",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "ep_titulos": {
+     "hash": "cc00540ea1f8e63f",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "duracao": {
+     "hash": "83be89c376b9d3a9",
+     "desde": "2026-12-18T05:38-03:00"
+    }
+   }
+  },
+  "lancamentos|Ted: A Série Animada|1x01": {
+   "hash": "4998503362a51439",
+   "desde": "2026-12-18T05:39-03:00",
+   "campos": {
+    "nome": {
+     "hash": "ec9ea8c12b4ac5a8",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "nome_original": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "episodios": {
+     "hash": "c3e7f58c44e4c6d8",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "progresso": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "brasil": {
+     "hash": "1b87035f0491372c",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "proximo": {
+     "hash": "813e165f8cd49a52",
+     "desde": "2026-12-18T05:39-03:00"
+    },
+    "ep_titulos": {
+     "hash": "1da1bcfcb51421d7",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "duracao": {
+     "hash": "cf6c0a0baab2bf6e",
+     "desde": "2026-12-18T05:38-03:00"
+    }
+   }
+  },
+  "lancamentos|Ted: A Série Animada|1x02": {
+   "hash": "7d7b65f834e401fd",
+   "desde": "2026-12-18T05:39-03:00",
+   "campos": {
+    "nome": {
+     "hash": "ec9ea8c12b4ac5a8",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "nome_original": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "episodios": {
+     "hash": "f3684bfc5b79fe99",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "progresso": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "brasil": {
+     "hash": "1b87035f0491372c",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "proximo": {
+     "hash": "453addea9a95b726",
+     "desde": "2026-12-18T05:39-03:00"
+    },
+    "ep_titulos": {
+     "hash": "4a7a76e9eda01926",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "duracao": {
+     "hash": "f99963e430ebcf85",
+     "desde": "2026-12-18T05:38-03:00"
+    }
+   }
+  },
+  "lancamentos|Ted: A Série Animada|1x03": {
+   "hash": "4938fb75b9589ad9",
+   "desde": "2026-12-18T05:39-03:00",
+   "campos": {
+    "nome": {
+     "hash": "ec9ea8c12b4ac5a8",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "nome_original": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "episodios": {
+     "hash": "f465879e2e3e4d41",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "progresso": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "brasil": {
+     "hash": "1b87035f0491372c",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "proximo": {
+     "hash": "3b5b5c0656461a33",
+     "desde": "2026-12-18T05:39-03:00"
+    },
+    "ep_titulos": {
+     "hash": "219176f5b4d8f09d",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "duracao": {
+     "hash": "7650b40f4f585ada",
+     "desde": "2026-12-18T05:38-03:00"
+    }
+   }
+  },
+  "lancamentos|Ted: A Série Animada|1x04": {
+   "hash": "bebbce124a11c65f",
+   "desde": "2026-12-18T05:39-03:00",
+   "campos": {
+    "nome": {
+     "hash": "ec9ea8c12b4ac5a8",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "nome_original": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "episodios": {
+     "hash": "afa3ff4af02364b2",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "progresso": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "brasil": {
+     "hash": "1b87035f0491372c",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "proximo": {
+     "hash": "d60dc700a71b17a7",
+     "desde": "2026-12-18T05:39-03:00"
+    },
+    "ep_titulos": {
+     "hash": "1b2905791041ef6d",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "duracao": {
+     "hash": "7650b40f4f585ada",
+     "desde": "2026-12-18T05:38-03:00"
+    }
+   }
+  },
+  "lancamentos|Ted: A Série Animada|1x05": {
+   "hash": "6e3c9ceeca594ddb",
+   "desde": "2026-12-18T05:39-03:00",
+   "campos": {
+    "nome": {
+     "hash": "ec9ea8c12b4ac5a8",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "nome_original": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "episodios": {
+     "hash": "7f849f69c560f277",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "progresso": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "brasil": {
+     "hash": "1b87035f0491372c",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "proximo": {
+     "hash": "d8c1e698d60b4c23",
+     "desde": "2026-12-18T05:39-03:00"
+    },
+    "ep_titulos": {
+     "hash": "af093a96c68a5a36",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "duracao": {
+     "hash": "cf6c0a0baab2bf6e",
+     "desde": "2026-12-18T05:38-03:00"
+    }
+   }
+  },
+  "lancamentos|Ted: A Série Animada|1x06": {
+   "hash": "f79c91532154ecec",
+   "desde": "2026-12-18T05:39-03:00",
+   "campos": {
+    "nome": {
+     "hash": "ec9ea8c12b4ac5a8",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "nome_original": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "episodios": {
+     "hash": "73c15ba3b0d6cd0d",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "progresso": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "brasil": {
+     "hash": "1b87035f0491372c",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "proximo": {
+     "hash": "523a27d57e445040",
+     "desde": "2026-12-18T05:39-03:00"
+    },
+    "ep_titulos": {
+     "hash": "112a7996ebec3c47",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "duracao": {
+     "hash": "57e3636e1f22ab3b",
+     "desde": "2026-12-18T05:38-03:00"
+    }
+   }
+  },
+  "lancamentos|Ted: A Série Animada|1x07": {
+   "hash": "f4de47be44dabd14",
+   "desde": "2026-12-18T05:39-03:00",
+   "campos": {
+    "nome": {
+     "hash": "ec9ea8c12b4ac5a8",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "nome_original": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "episodios": {
+     "hash": "0ffce4218a9dfa41",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "progresso": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "brasil": {
+     "hash": "1b87035f0491372c",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "proximo": {
+     "hash": "ca6b2912fd81a7b1",
+     "desde": "2026-12-18T05:39-03:00"
+    },
+    "ep_titulos": {
+     "hash": "6a03cb9eb6f18101",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "duracao": {
+     "hash": "7650b40f4f585ada",
+     "desde": "2026-12-18T05:38-03:00"
+    }
+   }
+  },
+  "lancamentos|Ted: A Série Animada|1x08": {
+   "hash": "b1b967bda3e5e079",
+   "desde": "2026-12-18T05:39-03:00",
+   "campos": {
+    "nome": {
+     "hash": "ec9ea8c12b4ac5a8",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "nome_original": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "episodios": {
+     "hash": "307e7479b9553dc7",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "progresso": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "brasil": {
+     "hash": "1b87035f0491372c",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "proximo": {
+     "hash": "2011948e79faff3f",
+     "desde": "2026-12-18T05:39-03:00"
+    },
+    "ep_titulos": {
+     "hash": "8f527f2111ebb90b",
+     "desde": "2026-12-18T05:38-03:00"
+    },
+    "duracao": {
+     "hash": "b7b5d4ea7ac1a1f4",
+     "desde": "2026-12-18T05:38-03:00"
+    }
+   }
   }
  }
 }
