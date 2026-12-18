@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — sexta-feira, 18 de dezembro de 2026",
-  "atualizado_em": "2026-12-18T07:28-03:00",
+  "atualizado_em": "2026-12-18T14:24-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -11,9 +11,9 @@
           "nome_original": null,
           "episodios": "1x07",
           "progresso": {
-            "texto": "3/4",
+            "texto": "3/7",
             "vistos": 3,
-            "total": 4
+            "total": 7
           },
           "brasil": "Apple TV, hoje",
           "notas": [],
@@ -36,7 +36,6 @@
             "nome",
             "nome_original",
             "episodios",
-            "progresso",
             "brasil",
             "proximo",
             "ep_titulos",
@@ -50,9 +49,9 @@
           "nome_original": "Awkwafina: The Unlikely Cook",
           "episodios": "1x08",
           "progresso": {
-            "texto": "4/5",
+            "texto": "4/8",
             "vistos": 4,
-            "total": 5
+            "total": 8
           },
           "brasil": "Apple TV, hoje",
           "notas": [
@@ -77,7 +76,6 @@
             "nome",
             "nome_original",
             "episodios",
-            "progresso",
             "brasil",
             "proximo",
             "ep_titulos",
@@ -92,9 +90,9 @@
           "nome_original": "Nocturne",
           "episodios": "1x09",
           "progresso": {
-            "texto": "5/6",
+            "texto": "5/9",
             "vistos": 5,
-            "total": 6
+            "total": 9
           },
           "brasil": "Apple TV, hoje",
           "notas": [],
@@ -117,7 +115,6 @@
             "nome",
             "nome_original",
             "episodios",
-            "progresso",
             "brasil",
             "proximo",
             "ep_titulos",
@@ -130,7 +127,11 @@
           "nome": "Ted: A Série Animada",
           "nome_original": null,
           "episodios": "1x01",
-          "progresso": null,
+          "progresso": {
+            "texto": "0/8",
+            "vistos": 0,
+            "total": 8
+          },
           "brasil": "Universal+, hoje",
           "notas": [],
           "proximo": {
@@ -151,7 +152,6 @@
             "nome",
             "nome_original",
             "episodios",
-            "progresso",
             "brasil",
             "proximo",
             "ep_titulos",
@@ -164,7 +164,11 @@
           "nome": "Ted: A Série Animada",
           "nome_original": null,
           "episodios": "1x02",
-          "progresso": null,
+          "progresso": {
+            "texto": "0/8",
+            "vistos": 0,
+            "total": 8
+          },
           "brasil": "Universal+, hoje",
           "notas": [],
           "proximo": {
@@ -185,7 +189,6 @@
             "nome",
             "nome_original",
             "episodios",
-            "progresso",
             "brasil",
             "proximo",
             "ep_titulos",
@@ -198,7 +201,11 @@
           "nome": "Ted: A Série Animada",
           "nome_original": null,
           "episodios": "1x03",
-          "progresso": null,
+          "progresso": {
+            "texto": "0/8",
+            "vistos": 0,
+            "total": 8
+          },
           "brasil": "Universal+, hoje",
           "notas": [],
           "proximo": {
@@ -219,7 +226,6 @@
             "nome",
             "nome_original",
             "episodios",
-            "progresso",
             "brasil",
             "proximo",
             "ep_titulos",
@@ -232,7 +238,11 @@
           "nome": "Ted: A Série Animada",
           "nome_original": null,
           "episodios": "1x04",
-          "progresso": null,
+          "progresso": {
+            "texto": "0/8",
+            "vistos": 0,
+            "total": 8
+          },
           "brasil": "Universal+, hoje",
           "notas": [],
           "proximo": {
@@ -253,7 +263,6 @@
             "nome",
             "nome_original",
             "episodios",
-            "progresso",
             "brasil",
             "proximo",
             "ep_titulos",
@@ -266,7 +275,11 @@
           "nome": "Ted: A Série Animada",
           "nome_original": null,
           "episodios": "1x05",
-          "progresso": null,
+          "progresso": {
+            "texto": "0/8",
+            "vistos": 0,
+            "total": 8
+          },
           "brasil": "Universal+, hoje",
           "notas": [],
           "proximo": {
@@ -287,7 +300,6 @@
             "nome",
             "nome_original",
             "episodios",
-            "progresso",
             "brasil",
             "proximo",
             "ep_titulos",
@@ -300,7 +312,11 @@
           "nome": "Ted: A Série Animada",
           "nome_original": null,
           "episodios": "1x06",
-          "progresso": null,
+          "progresso": {
+            "texto": "0/8",
+            "vistos": 0,
+            "total": 8
+          },
           "brasil": "Universal+, hoje",
           "notas": [],
           "proximo": {
@@ -321,7 +337,6 @@
             "nome",
             "nome_original",
             "episodios",
-            "progresso",
             "brasil",
             "proximo",
             "ep_titulos",
@@ -334,7 +349,11 @@
           "nome": "Ted: A Série Animada",
           "nome_original": null,
           "episodios": "1x07",
-          "progresso": null,
+          "progresso": {
+            "texto": "0/8",
+            "vistos": 0,
+            "total": 8
+          },
           "brasil": "Universal+, hoje",
           "notas": [],
           "proximo": {
@@ -355,7 +374,6 @@
             "nome",
             "nome_original",
             "episodios",
-            "progresso",
             "brasil",
             "proximo",
             "ep_titulos",
@@ -368,7 +386,11 @@
           "nome": "Ted: A Série Animada",
           "nome_original": null,
           "episodios": "1x08",
-          "progresso": null,
+          "progresso": {
+            "texto": "0/8",
+            "vistos": 0,
+            "total": 8
+          },
           "brasil": "Universal+, hoje",
           "notas": [],
           "proximo": {
@@ -389,7 +411,6 @@
             "nome",
             "nome_original",
             "episodios",
-            "progresso",
             "brasil",
             "proximo",
             "ep_titulos",
@@ -603,9 +624,9 @@
           "nome_original": null,
           "status": "🟢",
           "progresso": {
-            "texto": "3/4",
+            "texto": "3/7",
             "vistos": 3,
-            "total": 4
+            "total": 7
           },
           "proximo": {
             "texto": "1x04 - That's How You Make a Boy Baby / É Assim Que Se Faz um Menino.",
@@ -683,9 +704,9 @@
           "nome_original": null,
           "status": "🟢",
           "progresso": {
-            "texto": "6/8",
+            "texto": "6/10",
             "vistos": 6,
-            "total": 8
+            "total": 10
           },
           "proximo": {
             "texto": "1x07 - Resurrection 'F' / Ressurreição \"F\"",
@@ -705,9 +726,9 @@
           "nome_original": null,
           "status": "🟢",
           "progresso": {
-            "texto": "466/472",
+            "texto": "466/466",
             "vistos": 466,
-            "total": 472
+            "total": 466
           },
           "proximo": {
             "texto": "23x01 - Collide",
@@ -727,9 +748,9 @@
           "nome_original": null,
           "status": "🟢",
           "progresso": {
-            "texto": "3/9",
+            "texto": "3/7",
             "vistos": 3,
-            "total": 9
+            "total": 7
           },
           "proximo": {
             "texto": "1x04 - Paper Trail",
@@ -768,9 +789,9 @@
           "nome_original": "Secret Service",
           "status": "🔴",
           "progresso": {
-            "texto": "0/5",
+            "texto": "0/4",
             "vistos": 0,
-            "total": 5
+            "total": 4
           },
           "proximo": {
             "texto": "1x01 - Episode 01",
@@ -834,9 +855,9 @@
           "nome_original": "The Institute",
           "status": "🟢",
           "progresso": {
-            "texto": "10/12",
+            "texto": "10/14",
             "vistos": 10,
-            "total": 12
+            "total": 14
           },
           "proximo": {
             "texto": "2x03 - Double Cross / Traição",
@@ -950,9 +971,9 @@
           "nome_original": null,
           "status": "🟢",
           "progresso": {
-            "texto": "22/26",
+            "texto": "22/25",
             "vistos": 22,
-            "total": 26
+            "total": 25
           },
           "proximo": {
             "texto": "1x23 - Three-armed God of Death / Deus da Morte de Três Braços",
@@ -972,9 +993,9 @@
           "nome_original": "All's Fair",
           "status": "🟢",
           "progresso": {
-            "texto": "14/16",
+            "texto": "14/17",
             "vistos": 14,
-            "total": 16
+            "total": 17
           },
           "proximo": {
             "texto": "2x06 - Queens / Rainhas",
@@ -994,9 +1015,9 @@
           "nome_original": "Awkwafina: The Unlikely Cook",
           "status": "🟢",
           "progresso": {
-            "texto": "4/5",
+            "texto": "4/8",
             "vistos": 4,
-            "total": 5
+            "total": 8
           },
           "proximo": {
             "texto": "1x05 - Nora Learns to Serve / Nora Aprende a Servir",
@@ -1016,9 +1037,9 @@
           "nome_original": null,
           "status": "🟢",
           "progresso": {
-            "texto": "4/5",
+            "texto": "4/7",
             "vistos": 4,
-            "total": 5
+            "total": 7
           },
           "proximo": {
             "texto": "1x05 - Sangue de Marmota",
@@ -1038,9 +1059,9 @@
           "nome_original": "Nocturne",
           "status": "🟢",
           "progresso": {
-            "texto": "5/6",
+            "texto": "5/9",
             "vistos": 5,
-            "total": 6
+            "total": 9
           },
           "proximo": {
             "texto": "1x06 - Only Connect / Conexões",
@@ -1060,9 +1081,9 @@
           "nome_original": "Percy Jackson and the Olympians",
           "status": "🟢",
           "progresso": {
-            "texto": "18/20",
+            "texto": "18/24",
             "vistos": 18,
-            "total": 20
+            "total": 24
           },
           "proximo": {
             "texto": "3x03 - I Learn How to Grow Zombies / Aprendo a Cultivar Zumbis",
@@ -1082,9 +1103,9 @@
           "nome_original": "Locker Diaries: Coven Academy",
           "status": "",
           "progresso": {
-            "texto": "4/6",
+            "texto": "4/4",
             "vistos": 4,
-            "total": 6
+            "total": 4
           },
           "proximo": {
             "texto": "1x05",

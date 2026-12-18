@@ -172,7 +172,7 @@
    }
   },
   "ativas_atrasadas|9-1-1": {
-   "hash": "b02d39775d5ce584",
+   "hash": "ff981eb4d085042d",
    "desde": "2026-11-20T05:45-03:00",
    "campos": {
     "nome": {
@@ -187,10 +187,6 @@
      "hash": "6045bfc7dbf0dcb4",
      "desde": "2026-10-22T08:00-03:00"
     },
-    "progresso": {
-     "hash": "ac33e3e1efb31047",
-     "desde": "2026-11-20T05:45-03:00"
-    },
     "proximo": {
      "hash": "d2951981cea9edbc",
      "desde": "2026-11-07T05:44-03:00"
@@ -202,7 +198,7 @@
    }
   },
   "ativas_atrasadas|9-1-1: Nashville": {
-   "hash": "648523658779cbe9",
+   "hash": "58dd05fd366aaaf3",
    "desde": "2026-11-20T05:45-03:00",
    "campos": {
     "nome": {
@@ -216,10 +212,6 @@
     "status": {
      "hash": "052c04d5c6954d95",
      "desde": "2026-10-22T08:00-03:00"
-    },
-    "progresso": {
-     "hash": "c9555043eb552784",
-     "desde": "2026-11-20T05:45-03:00"
     },
     "proximo": {
      "hash": "8c6545998c60d2f9",
@@ -266,7 +258,7 @@
    }
   },
   "ativas_atrasadas|Doc": {
-   "hash": "491e380875ddb290",
+   "hash": "fe0eb1480c2508c5",
    "desde": "2026-11-17T05:41-03:00",
    "campos": {
     "nome": {
@@ -281,10 +273,6 @@
      "hash": "6045bfc7dbf0dcb4",
      "desde": "2026-10-22T08:00-03:00"
     },
-    "progresso": {
-     "hash": "9fc90d9b304d48d8",
-     "desde": "2026-11-17T05:41-03:00"
-    },
     "proximo": {
      "hash": "31b482bea9496b47",
      "desde": "2026-11-07T05:44-03:00"
@@ -296,7 +284,7 @@
    }
   },
   "ativas_atrasadas|Grey's Anatomy": {
-   "hash": "f0710a54ec7a10f7",
+   "hash": "fd7aed03fa13f772",
    "desde": "2026-12-05T05:29-03:00",
    "campos": {
     "nome": {
@@ -310,10 +298,6 @@
     "status": {
      "hash": "6045bfc7dbf0dcb4",
      "desde": "2026-10-30T05:35-03:00"
-    },
-    "progresso": {
-     "hash": "501e20572b4c1c0d",
-     "desde": "2026-12-05T05:29-03:00"
     },
     "proximo": {
      "hash": "1c152f413d6cd3b3",
@@ -330,7 +314,7 @@
    }
   },
   "ativas_atrasadas|A Série Pokémon: Horizontes": {
-   "hash": "97cfa571e90b9bec",
+   "hash": "99b87005431b44a4",
    "desde": "2026-11-27T05:34-03:00",
    "campos": {
     "nome": {
@@ -345,10 +329,6 @@
      "hash": "052c04d5c6954d95",
      "desde": "2026-10-22T08:00-03:00"
     },
-    "progresso": {
-     "hash": "d731c8365e679178",
-     "desde": "2026-11-27T05:34-03:00"
-    },
     "proximo": {
      "hash": "85e8eb39f4aeda74",
      "desde": "2026-11-07T05:44-03:00"
@@ -360,7 +340,7 @@
    }
   },
   "finalizadas_atrasadas|9-1-1: Lone Star": {
-   "hash": "937755cbf92338c3",
+   "hash": "15c1cb5932b62d7c",
    "desde": "2026-11-07T05:44-03:00",
    "campos": {
     "nome": {
@@ -375,10 +355,6 @@
      "hash": "6045bfc7dbf0dcb4",
      "desde": "2026-10-22T08:00-03:00"
     },
-    "progresso": {
-     "hash": "6140d83ac4aed32c",
-     "desde": "2026-10-22T08:00-03:00"
-    },
     "proximo": {
      "hash": "fb9e6bdf2fdd4f13",
      "desde": "2026-11-07T05:44-03:00"
@@ -390,7 +366,7 @@
    }
   },
   "finalizadas_atrasadas|A Lenda de Korra": {
-   "hash": "b250d3c90cb454ee",
+   "hash": "ce98a39fdb4f7fb4",
    "desde": "2026-11-07T05:44-03:00",
    "campos": {
     "nome": {
@@ -405,10 +381,6 @@
      "hash": "052c04d5c6954d95",
      "desde": "2026-10-22T08:00-03:00"
     },
-    "progresso": {
-     "hash": "922fac97633378c8",
-     "desde": "2026-10-22T08:00-03:00"
-    },
     "proximo": {
      "hash": "5ca756944081aa59",
      "desde": "2026-11-07T05:44-03:00"
@@ -420,7 +392,7 @@
    }
   },
   "finalizadas_atrasadas|Coldwater": {
-   "hash": "34b7f0e7db2474a9",
+   "hash": "a96e777ad263b24c",
    "desde": "2026-11-07T05:44-03:00",
    "campos": {
     "nome": {
@@ -435,10 +407,6 @@
      "hash": "052c04d5c6954d95",
      "desde": "2026-10-22T08:00-03:00"
     },
-    "progresso": {
-     "hash": "2164f863d890e0d1",
-     "desde": "2026-10-22T08:00-03:00"
-    },
     "proximo": {
      "hash": "b2afc6beaa011397",
      "desde": "2026-11-07T05:44-03:00"
@@ -450,7 +418,7 @@
    }
   },
   "finalizadas_atrasadas|Mila no Multiverso": {
-   "hash": "6209d1bc87c501ad",
+   "hash": "82716d6198134fde",
    "desde": "2026-11-07T05:44-03:00",
    "campos": {
     "nome": {
@@ -465,10 +433,6 @@
      "hash": "6045bfc7dbf0dcb4",
      "desde": "2026-10-22T08:00-03:00"
     },
-    "progresso": {
-     "hash": "9de74d5e6a363e46",
-     "desde": "2026-10-22T08:00-03:00"
-    },
     "proximo": {
      "hash": "359fb516423def79",
      "desde": "2026-11-07T05:44-03:00"
@@ -480,7 +444,7 @@
    }
   },
   "finalizadas_atrasadas|Pokémon": {
-   "hash": "0ba7cdf0924360b9",
+   "hash": "d9dec1c3d1aa4f2f",
    "desde": "2026-11-07T05:44-03:00",
    "campos": {
     "nome": {
@@ -495,10 +459,6 @@
      "hash": "6045bfc7dbf0dcb4",
      "desde": "2026-10-22T08:00-03:00"
     },
-    "progresso": {
-     "hash": "799e3c013fe859ad",
-     "desde": "2026-10-22T08:00-03:00"
-    },
     "proximo": {
      "hash": "37cf1ae414f91d93",
      "desde": "2026-11-07T05:44-03:00"
@@ -510,7 +470,7 @@
    }
   },
   "finalizadas_atrasadas|Pôneis": {
-   "hash": "07369da048778da3",
+   "hash": "1b5de07b3e0dee76",
    "desde": "2026-11-07T05:44-03:00",
    "campos": {
     "nome": {
@@ -525,10 +485,6 @@
      "hash": "052c04d5c6954d95",
      "desde": "2026-10-22T08:00-03:00"
     },
-    "progresso": {
-     "hash": "4672e7f04f64636d",
-     "desde": "2026-10-22T08:00-03:00"
-    },
     "proximo": {
      "hash": "d9ac2a351d9b4ebf",
      "desde": "2026-11-07T05:44-03:00"
@@ -540,7 +496,7 @@
    }
   },
   "finalizadas_atrasadas|O Teste de Copenhague": {
-   "hash": "d4eba85693c56675",
+   "hash": "b3a20882221fcc40",
    "desde": "2026-11-07T05:44-03:00",
    "campos": {
     "nome": {
@@ -553,10 +509,6 @@
     },
     "status": {
      "hash": "052c04d5c6954d95",
-     "desde": "2026-10-22T08:00-03:00"
-    },
-    "progresso": {
-     "hash": "4672e7f04f64636d",
      "desde": "2026-10-22T08:00-03:00"
     },
     "proximo": {
@@ -1048,7 +1000,7 @@
    }
   },
   "episodio_recente|Noturno": {
-   "hash": "ae57fb80d02baa73",
+   "hash": "a4dcde8e05437636",
    "desde": "2026-12-18T05:38-03:00",
    "campos": {
     "nome": {
@@ -1062,10 +1014,6 @@
     "status": {
      "hash": "6045bfc7dbf0dcb4",
      "desde": "2026-10-31T05:49-03:00"
-    },
-    "progresso": {
-     "hash": "cfa4b42b4d7cde69",
-     "desde": "2026-11-27T05:34-03:00"
     },
     "proximo": {
      "hash": "afe13a42a19f29c9",
@@ -1082,7 +1030,7 @@
    }
   },
   "episodio_recente|Delegado": {
-   "hash": "28d5987ec2930f5b",
+   "hash": "2fd9e47a16d9512a",
    "desde": "2026-11-30T05:36-03:00",
    "campos": {
     "nome": {
@@ -1096,10 +1044,6 @@
     "status": {
      "hash": "6045bfc7dbf0dcb4",
      "desde": "2026-11-07T05:44-03:00"
-    },
-    "progresso": {
-     "hash": "36ecdbf6609b67b4",
-     "desde": "2026-11-28T05:43-03:00"
     },
     "proximo": {
      "hash": "4285069f156d3ca4",
@@ -1134,7 +1078,7 @@
    }
   },
   "ativas_atrasadas|Line of Fire": {
-   "hash": "0c38355b1facb762",
+   "hash": "d507ebbb9bfc8d22",
    "desde": "2026-12-02T05:29-03:00",
    "campos": {
     "nome": {
@@ -1148,10 +1092,6 @@
     "status": {
      "hash": "6045bfc7dbf0dcb4",
      "desde": "2026-11-09T05:43-03:00"
-    },
-    "progresso": {
-     "hash": "00ab968c70951557",
-     "desde": "2026-11-23T05:34-03:00"
     },
     "proximo": {
      "hash": "00c131a0609c0252",
@@ -1168,7 +1108,7 @@
    }
   },
   "ativas_atrasadas|St. Denis Medical": {
-   "hash": "f85d26b93b2d86b0",
+   "hash": "e2dd960938d05063",
    "desde": "2026-11-26T21:40-03:00",
    "campos": {
     "nome": {
@@ -1182,10 +1122,6 @@
     "status": {
      "hash": "6045bfc7dbf0dcb4",
      "desde": "2026-11-03T05:47-03:00"
-    },
-    "progresso": {
-     "hash": "4668b5a3f662ecb1",
-     "desde": "2026-11-23T05:34-03:00"
     },
     "proximo": {
      "hash": "4e8ab0579ea2ea55",
@@ -1270,7 +1206,7 @@
    }
   },
   "finalizadas_atrasadas|Dance in the Vampire Bund": {
-   "hash": "6a2a79fc7429e39c",
+   "hash": "482e7813412180fe",
    "desde": "2026-11-16T05:40-03:00",
    "campos": {
     "nome": {
@@ -1284,10 +1220,6 @@
     "status": {
      "hash": "6045bfc7dbf0dcb4",
      "desde": "2026-11-07T17:24-03:00"
-    },
-    "progresso": {
-     "hash": "ed61c6f87e4c3262",
-     "desde": "2026-11-15T21:28-03:00"
     },
     "proximo": {
      "hash": "0c8ca275dd25d8f0",
@@ -1346,7 +1278,7 @@
    }
   },
   "episodio_recente|Diários de Armário: Coven Academy": {
-   "hash": "8c8f5af1ec21f9f0",
+   "hash": "81a929b86c32e502",
    "desde": "2026-11-24T05:42-03:00",
    "campos": {
     "nome": {
@@ -1359,10 +1291,6 @@
     },
     "status": {
      "hash": "dd29ecf524b030a6",
-     "desde": "2026-11-14T05:41-03:00"
-    },
-    "progresso": {
-     "hash": "46a19f1c2843c298",
      "desde": "2026-11-14T05:41-03:00"
     },
     "proximo": {
@@ -1418,7 +1346,7 @@
    }
   },
   "episodio_recente|Red River": {
-   "hash": "09175b9811dffe41",
+   "hash": "ff980b78546bdbd3",
    "desde": "2026-12-08T05:40-03:00",
    "campos": {
     "nome": {
@@ -1432,10 +1360,6 @@
     "status": {
      "hash": "6045bfc7dbf0dcb4",
      "desde": "2026-11-18T05:37-03:00"
-    },
-    "progresso": {
-     "hash": "cc277d173679686c",
-     "desde": "2026-12-02T05:29-03:00"
     },
     "proximo": {
      "hash": "189fa33315d97681",
@@ -1452,7 +1376,7 @@
    }
   },
   "episodio_recente|Tudo É Justo": {
-   "hash": "70e6593f60918627",
+   "hash": "617f190a1d3b9973",
    "desde": "2026-12-17T05:42-03:00",
    "campos": {
     "nome": {
@@ -1466,10 +1390,6 @@
     "status": {
      "hash": "6045bfc7dbf0dcb4",
      "desde": "2026-11-19T05:35-03:00"
-    },
-    "progresso": {
-     "hash": "71622038bfbe2c27",
-     "desde": "2026-11-27T05:34-03:00"
     },
     "proximo": {
      "hash": "5235ffd7d2c920cf",
@@ -1554,7 +1474,7 @@
    }
   },
   "episodio_recente|Awkwafina - A Cozinheira Improvável": {
-   "hash": "8c1b37b7c47acaf4",
+   "hash": "042c3d12d1447f63",
    "desde": "2026-12-06T12:08-03:00",
    "campos": {
     "nome": {
@@ -1568,10 +1488,6 @@
     "status": {
      "hash": "6045bfc7dbf0dcb4",
      "desde": "2026-11-21T05:41-03:00"
-    },
-    "progresso": {
-     "hash": "36ecdbf6609b67b4",
-     "desde": "2026-11-28T05:43-03:00"
     },
     "proximo": {
      "hash": "cde5bbe03d10603b",
@@ -1588,7 +1504,7 @@
    }
   },
   "episodio_recente|Percy Jackson e os Olimpianos": {
-   "hash": "8c6b8b41e23b789d",
+   "hash": "d53276c6396ecfb8",
    "desde": "2026-12-06T12:08-03:00",
    "campos": {
     "nome": {
@@ -1602,10 +1518,6 @@
     "status": {
      "hash": "6045bfc7dbf0dcb4",
      "desde": "2026-11-21T05:41-03:00"
-    },
-    "progresso": {
-     "hash": "523b0a3a643d3543",
-     "desde": "2026-11-28T05:43-03:00"
     },
     "proximo": {
      "hash": "445b86ce1e629560",
@@ -1622,7 +1534,7 @@
    }
   },
   "finalizadas_atrasadas|Blade Runner 2099": {
-   "hash": "c5bf4b20a6d97eba",
+   "hash": "716e03be9f69a282",
    "desde": "2026-11-25T21:40-03:00",
    "campos": {
     "nome": {
@@ -1635,10 +1547,6 @@
     },
     "status": {
      "hash": "052c04d5c6954d95",
-     "desde": "2026-11-25T21:40-03:00"
-    },
-    "progresso": {
-     "hash": "4672e7f04f64636d",
      "desde": "2026-11-25T21:40-03:00"
     },
     "proximo": {
@@ -1690,7 +1598,7 @@
    }
   },
   "ativas_atrasadas|12 12 12": {
-   "hash": "e5b0befaa287571c",
+   "hash": "a6125a0f1f8927c6",
    "desde": "2026-12-18T05:38-03:00",
    "campos": {
     "nome": {
@@ -1703,10 +1611,6 @@
     },
     "status": {
      "hash": "6045bfc7dbf0dcb4",
-     "desde": "2026-11-26T21:40-03:00"
-    },
-    "progresso": {
-     "hash": "b7d477ada76c6bfd",
      "desde": "2026-11-26T21:40-03:00"
     },
     "proximo": {
@@ -1728,7 +1632,7 @@
    }
   },
   "ativas_atrasadas|Dragon Ball Super: Beerus": {
-   "hash": "2d05032da07129ec",
+   "hash": "9a5b387d07166447",
    "desde": "2026-12-13T05:30-03:00",
    "campos": {
     "nome": {
@@ -1742,10 +1646,6 @@
     "status": {
      "hash": "6045bfc7dbf0dcb4",
      "desde": "2026-11-27T05:34-03:00"
-    },
-    "progresso": {
-     "hash": "8313af5fe2dc9e25",
-     "desde": "2026-11-29T05:40-03:00"
     },
     "proximo": {
      "hash": "a391e76de5a8e370",
@@ -1762,7 +1662,7 @@
    }
   },
   "ativas_atrasadas|A Assassina": {
-   "hash": "dcdfce9e0267a7f0",
+   "hash": "f730bf92d48b8bcd",
    "desde": "2026-12-17T15:21-03:00",
    "campos": {
     "nome": {
@@ -1775,10 +1675,6 @@
     },
     "status": {
      "hash": "6045bfc7dbf0dcb4",
-     "desde": "2026-11-27T05:34-03:00"
-    },
-    "progresso": {
-     "hash": "2ae42f3b975a921d",
      "desde": "2026-11-27T05:34-03:00"
     },
     "proximo": {
@@ -1796,7 +1692,7 @@
    }
   },
   "ativas_atrasadas|O Instituto": {
-   "hash": "d92abe645f4603d6",
+   "hash": "d75dbbf539eab642",
    "desde": "2026-12-17T15:21-03:00",
    "campos": {
     "nome": {
@@ -1810,10 +1706,6 @@
     "status": {
      "hash": "6045bfc7dbf0dcb4",
      "desde": "2026-11-27T05:34-03:00"
-    },
-    "progresso": {
-     "hash": "d7ab564899592208",
-     "desde": "2026-11-29T05:40-03:00"
     },
     "proximo": {
      "hash": "e5e0c6cbc74c372a",
@@ -1830,7 +1722,7 @@
    }
   },
   "ativas_atrasadas|O Senhor dos Anéis: Os Anéis de Poder": {
-   "hash": "72da02d2ff45c273",
+   "hash": "6d5716ae9b7a0153",
    "desde": "2026-12-17T21:07-03:00",
    "campos": {
     "nome": {
@@ -1844,10 +1736,6 @@
     "status": {
      "hash": "6045bfc7dbf0dcb4",
      "desde": "2026-11-27T05:34-03:00"
-    },
-    "progresso": {
-     "hash": "e9b41398f6f700a4",
-     "desde": "2026-12-17T21:07-03:00"
     },
     "proximo": {
      "hash": "7d023f5cc275cfc6",
@@ -1864,7 +1752,7 @@
    }
   },
   "ativas_atrasadas|Segurança Nacional": {
-   "hash": "a601246ec9b3ba4d",
+   "hash": "f8046548bb4e2024",
    "desde": "2026-12-17T15:21-03:00",
    "campos": {
     "nome": {
@@ -1878,10 +1766,6 @@
     "status": {
      "hash": "052c04d5c6954d95",
      "desde": "2026-11-27T13:42-03:00"
-    },
-    "progresso": {
-     "hash": "49a412bebb2fe91a",
-     "desde": "2026-11-28T05:43-03:00"
     },
     "proximo": {
      "hash": "0355487898ee2272",
@@ -1932,7 +1816,7 @@
    }
   },
   "episodio_recente|The Exiled Heavy Knight Knows How to Game the System": {
-   "hash": "d802fdb7d007ff77",
+   "hash": "2d483b2542560ff5",
    "desde": "2026-12-08T05:42-03:00",
    "campos": {
     "nome": {
@@ -1945,10 +1829,6 @@
     },
     "status": {
      "hash": "6045bfc7dbf0dcb4",
-     "desde": "2026-12-04T05:38-03:00"
-    },
-    "progresso": {
-     "hash": "0a2bf0801e76adeb",
      "desde": "2026-12-04T05:38-03:00"
     },
     "proximo": {
@@ -2168,7 +2048,7 @@
    "assinatura": "novidade-filme-v1"
   },
   "ativas_atrasadas|Scrubs": {
-   "hash": "4d0eed9ff414bf78",
+   "hash": "8374f67582f7eedd",
    "desde": "2026-12-16T07:51-03:00",
    "campos": {
     "nome": {
@@ -2181,10 +2061,6 @@
     },
     "status": {
      "hash": "052c04d5c6954d95",
-     "desde": "2026-12-12T05:32-03:00"
-    },
-    "progresso": {
-     "hash": "ea3f987a1353e8c2",
      "desde": "2026-12-12T05:32-03:00"
     },
     "proximo": {
@@ -2400,7 +2276,7 @@
    }
   },
   "ativas_atrasadas|Overgeared": {
-   "hash": "a293f2fb0dcf7e2b",
+   "hash": "133f1cd6620726e3",
    "desde": "2026-12-13T18:12-03:00",
    "campos": {
     "nome": {
@@ -2413,10 +2289,6 @@
     },
     "status": {
      "hash": "6045bfc7dbf0dcb4",
-     "desde": "2026-12-13T18:12-03:00"
-    },
-    "progresso": {
-     "hash": "d98156d1540a9f86",
      "desde": "2026-12-13T18:12-03:00"
     },
     "proximo": {
@@ -2773,7 +2645,7 @@
    "assinatura": "novidade-filme-v1"
   },
   "lancamentos|12 12 12|1x07": {
-   "hash": "f430646ff651fc19",
+   "hash": "a7d979b2558888ab",
    "desde": "2026-12-18T05:39-03:00",
    "campos": {
     "nome": {
@@ -2786,10 +2658,6 @@
     },
     "episodios": {
      "hash": "0ffce4218a9dfa41",
-     "desde": "2026-12-18T05:38-03:00"
-    },
-    "progresso": {
-     "hash": "b7d477ada76c6bfd",
      "desde": "2026-12-18T05:38-03:00"
     },
     "brasil": {
@@ -2811,7 +2679,7 @@
    }
   },
   "lancamentos|Awkwafina - A Cozinheira Improvável|1x08": {
-   "hash": "a1926044431e32e6",
+   "hash": "c50f48303b5e6ddf",
    "desde": "2026-12-18T05:38-03:00",
    "campos": {
     "nome": {
@@ -2824,10 +2692,6 @@
     },
     "episodios": {
      "hash": "307e7479b9553dc7",
-     "desde": "2026-12-18T05:38-03:00"
-    },
-    "progresso": {
-     "hash": "36ecdbf6609b67b4",
      "desde": "2026-12-18T05:38-03:00"
     },
     "brasil": {
@@ -2853,7 +2717,7 @@
    }
   },
   "lancamentos|Noturno|1x09": {
-   "hash": "5404b5f7e7509266",
+   "hash": "d18dcb86a7cbbee8",
    "desde": "2026-12-18T05:38-03:00",
    "campos": {
     "nome": {
@@ -2866,10 +2730,6 @@
     },
     "episodios": {
      "hash": "79622485f01535c7",
-     "desde": "2026-12-18T05:38-03:00"
-    },
-    "progresso": {
-     "hash": "cfa4b42b4d7cde69",
      "desde": "2026-12-18T05:38-03:00"
     },
     "brasil": {
@@ -2891,7 +2751,7 @@
    }
   },
   "lancamentos|Ted: A Série Animada|1x01": {
-   "hash": "4998503362a51439",
+   "hash": "a34e8a67e591807e",
    "desde": "2026-12-18T05:39-03:00",
    "campos": {
     "nome": {
@@ -2904,10 +2764,6 @@
     },
     "episodios": {
      "hash": "c3e7f58c44e4c6d8",
-     "desde": "2026-12-18T05:38-03:00"
-    },
-    "progresso": {
-     "hash": "2be88ca4242c76e8",
      "desde": "2026-12-18T05:38-03:00"
     },
     "brasil": {
@@ -2929,7 +2785,7 @@
    }
   },
   "lancamentos|Ted: A Série Animada|1x02": {
-   "hash": "7d7b65f834e401fd",
+   "hash": "a07f6680dec675e3",
    "desde": "2026-12-18T05:39-03:00",
    "campos": {
     "nome": {
@@ -2942,10 +2798,6 @@
     },
     "episodios": {
      "hash": "f3684bfc5b79fe99",
-     "desde": "2026-12-18T05:38-03:00"
-    },
-    "progresso": {
-     "hash": "2be88ca4242c76e8",
      "desde": "2026-12-18T05:38-03:00"
     },
     "brasil": {
@@ -2967,7 +2819,7 @@
    }
   },
   "lancamentos|Ted: A Série Animada|1x03": {
-   "hash": "4938fb75b9589ad9",
+   "hash": "20eda9d722231b69",
    "desde": "2026-12-18T05:39-03:00",
    "campos": {
     "nome": {
@@ -2980,10 +2832,6 @@
     },
     "episodios": {
      "hash": "f465879e2e3e4d41",
-     "desde": "2026-12-18T05:38-03:00"
-    },
-    "progresso": {
-     "hash": "2be88ca4242c76e8",
      "desde": "2026-12-18T05:38-03:00"
     },
     "brasil": {
@@ -3005,7 +2853,7 @@
    }
   },
   "lancamentos|Ted: A Série Animada|1x04": {
-   "hash": "bebbce124a11c65f",
+   "hash": "71af3220e6b3582a",
    "desde": "2026-12-18T05:39-03:00",
    "campos": {
     "nome": {
@@ -3018,10 +2866,6 @@
     },
     "episodios": {
      "hash": "afa3ff4af02364b2",
-     "desde": "2026-12-18T05:38-03:00"
-    },
-    "progresso": {
-     "hash": "2be88ca4242c76e8",
      "desde": "2026-12-18T05:38-03:00"
     },
     "brasil": {
@@ -3043,7 +2887,7 @@
    }
   },
   "lancamentos|Ted: A Série Animada|1x05": {
-   "hash": "6e3c9ceeca594ddb",
+   "hash": "132fac70fe0c0064",
    "desde": "2026-12-18T05:39-03:00",
    "campos": {
     "nome": {
@@ -3056,10 +2900,6 @@
     },
     "episodios": {
      "hash": "7f849f69c560f277",
-     "desde": "2026-12-18T05:38-03:00"
-    },
-    "progresso": {
-     "hash": "2be88ca4242c76e8",
      "desde": "2026-12-18T05:38-03:00"
     },
     "brasil": {
@@ -3081,7 +2921,7 @@
    }
   },
   "lancamentos|Ted: A Série Animada|1x06": {
-   "hash": "f79c91532154ecec",
+   "hash": "dff18be4e7e42a35",
    "desde": "2026-12-18T05:39-03:00",
    "campos": {
     "nome": {
@@ -3094,10 +2934,6 @@
     },
     "episodios": {
      "hash": "73c15ba3b0d6cd0d",
-     "desde": "2026-12-18T05:38-03:00"
-    },
-    "progresso": {
-     "hash": "2be88ca4242c76e8",
      "desde": "2026-12-18T05:38-03:00"
     },
     "brasil": {
@@ -3119,7 +2955,7 @@
    }
   },
   "lancamentos|Ted: A Série Animada|1x07": {
-   "hash": "f4de47be44dabd14",
+   "hash": "469af565ac7b4a9a",
    "desde": "2026-12-18T05:39-03:00",
    "campos": {
     "nome": {
@@ -3132,10 +2968,6 @@
     },
     "episodios": {
      "hash": "0ffce4218a9dfa41",
-     "desde": "2026-12-18T05:38-03:00"
-    },
-    "progresso": {
-     "hash": "2be88ca4242c76e8",
      "desde": "2026-12-18T05:38-03:00"
     },
     "brasil": {
@@ -3157,7 +2989,7 @@
    }
   },
   "lancamentos|Ted: A Série Animada|1x08": {
-   "hash": "b1b967bda3e5e079",
+   "hash": "45bb6ae87d4682a9",
    "desde": "2026-12-18T05:39-03:00",
    "campos": {
     "nome": {
@@ -3170,10 +3002,6 @@
     },
     "episodios": {
      "hash": "307e7479b9553dc7",
-     "desde": "2026-12-18T05:38-03:00"
-    },
-    "progresso": {
-     "hash": "2be88ca4242c76e8",
      "desde": "2026-12-18T05:38-03:00"
     },
     "brasil": {
