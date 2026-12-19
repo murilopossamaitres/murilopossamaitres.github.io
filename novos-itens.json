@@ -469,13 +469,13 @@
     }
    }
   },
-  "finalizadas_atrasadas|Pôneis": {
-   "hash": "1b5de07b3e0dee76",
-   "desde": "2026-11-07T05:44-03:00",
+  "finalizadas_atrasadas|Ponies": {
+   "hash": "dc2b08ad8578bd6b",
+   "desde": "2026-12-19T06:13-03:00",
    "campos": {
     "nome": {
-     "hash": "00ef38b8b6d12b01",
-     "desde": "2026-10-22T08:00-03:00"
+     "hash": "9e57e6cec2b43793",
+     "desde": "2026-12-19T06:13-03:00"
     },
     "nome_original": {
      "hash": "2be88ca4242c76e8",
@@ -495,13 +495,13 @@
     }
    }
   },
-  "finalizadas_atrasadas|O Teste de Copenhague": {
-   "hash": "b3a20882221fcc40",
-   "desde": "2026-11-07T05:44-03:00",
+  "finalizadas_atrasadas|The Copenhagen Test": {
+   "hash": "9a9a67cef41239b5",
+   "desde": "2026-12-19T06:13-03:00",
    "campos": {
     "nome": {
-     "hash": "413062b9b2303479",
-     "desde": "2026-10-22T08:00-03:00"
+     "hash": "0e78fe8b1f6aa327",
+     "desde": "2026-12-19T06:13-03:00"
     },
     "nome_original": {
      "hash": "2be88ca4242c76e8",
@@ -1627,17 +1627,17 @@
     }
    }
   },
-  "ativas_atrasadas|A Assassina": {
-   "hash": "f730bf92d48b8bcd",
-   "desde": "2026-12-17T15:21-03:00",
+  "ativas_atrasadas|The Assassin": {
+   "hash": "3ad64f74a112c954",
+   "desde": "2026-12-19T06:13-03:00",
    "campos": {
     "nome": {
-     "hash": "a892c85092dbed5f",
-     "desde": "2026-11-27T05:34-03:00"
+     "hash": "c19e7a81e1e851f3",
+     "desde": "2026-12-19T06:13-03:00"
     },
     "nome_original": {
-     "hash": "c19e7a81e1e851f3",
-     "desde": "2026-11-27T05:34-03:00"
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-19T06:13-03:00"
     },
     "status": {
      "hash": "6045bfc7dbf0dcb4",

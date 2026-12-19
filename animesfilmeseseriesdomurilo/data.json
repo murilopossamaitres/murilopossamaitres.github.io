@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — sábado, 19 de dezembro de 2026",
-  "atualizado_em": "2026-12-19T06:01-03:00",
+  "atualizado_em": "2026-12-19T06:18-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -404,8 +404,8 @@
           ]
         },
         {
-          "nome": "A Assassina",
-          "nome_original": "The Assassin",
+          "nome": "The Assassin",
+          "nome_original": null,
           "status": "🟢",
           "progresso": {
             "texto": "6/6",
@@ -871,7 +871,7 @@
           "brasil": "Sol e Lua (T20 a T22) no Globoplay; as outras fases estão divididas entre Netflix e Prime Video, e algumas não estão em streaming (XY na Netflix e Ouro e Prata no Prime Video: fontes divergem)"
         },
         {
-          "nome": "Pôneis",
+          "nome": "Ponies",
           "nome_original": null,
           "status": "🔴",
           "progresso": {
@@ -890,7 +890,7 @@
           "brasil": "Sem streaming no Brasil · cancelada após 1 temporada"
         },
         {
-          "nome": "O Teste de Copenhague",
+          "nome": "The Copenhagen Test",
           "nome_original": null,
           "status": "🔴",
           "progresso": {
