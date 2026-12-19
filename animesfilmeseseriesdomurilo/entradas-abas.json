@@ -67,6 +67,9 @@
    },
    "Overgeared": {
     "entrou_em": "2026-11-29"
+   },
+   "Ted: A Série Animada": {
+    "entrou_em": "2026-12-18"
    }
   },
   "estreias": {
@@ -127,9 +130,6 @@
    "St. Denis Medical|": {
     "entrou_em": "2026-10-12"
    },
-   "Ted: A Série Animada|T1": {
-    "entrou_em": "2026-12-18"
-   },
    "The Pitt|T3": {
     "entrou_em": "2026-11-26"
    },
@@ -147,12 +147,6 @@
    }
   },
   "por_data": {
-   "O Senhor dos Anéis: Os Anéis de Poder|3x06": {
-    "entrou_em": "2026-12-02"
-   },
-   "Dragon Ball Super: Beerus|1x07": {
-    "entrou_em": "2026-12-02"
-   },
    "O Instituto|2x03": {
     "entrou_em": "2026-12-02"
    },
@@ -228,18 +222,6 @@
    "Tudo É Justo|2x08": {
     "entrou_em": "2026-12-02"
    },
-   "12 12 12|1x05": {
-    "entrou_em": "2026-12-04"
-   },
-   "Awkwafina - A Cozinheira Improvável|1x06": {
-    "entrou_em": "2026-12-04"
-   },
-   "Delegado|1x06": {
-    "entrou_em": "2026-12-04"
-   },
-   "Noturno|1x07": {
-    "entrou_em": "2026-12-04"
-   },
    "The Exiled Heavy Knight Knows How to Game the System|1x23": {
     "entrou_em": "2026-12-03"
    },
@@ -251,12 +233,6 @@
    },
    "Segurança Nacional|1x03": {
     "entrou_em": "2026-12-06"
-   },
-   "Percy Jackson e os Olimpianos|3x05": {
-    "entrou_em": "2026-12-05"
-   },
-   "Percy Jackson e os Olimpianos|3x06": {
-    "entrou_em": "2026-12-05"
    },
    "Red River|1x23": {
     "entrou_em": "2026-12-08"
@@ -321,6 +297,30 @@
    "Noturno|1x09": {
     "entrou_em": "2026-12-18"
    },
+   "Line of Fire|1x07": {
+    "entrou_em": "2026-12-17"
+   },
+   "Line of Fire|1x05": {
+    "entrou_em": "2026-12-18"
+   },
+   "12 12 12|1x05": {
+    "entrou_em": "2026-12-18"
+   },
+   "Awkwafina - A Cozinheira Improvável|1x06": {
+    "entrou_em": "2026-12-18"
+   },
+   "Delegado|1x06": {
+    "entrou_em": "2026-12-18"
+   },
+   "Noturno|1x07": {
+    "entrou_em": "2026-12-18"
+   },
+   "Percy Jackson e os Olimpianos|3x05": {
+    "entrou_em": "2026-12-18"
+   },
+   "Percy Jackson e os Olimpianos|3x06": {
+    "entrou_em": "2026-12-18"
+   },
    "Ted: A Série Animada|1x01": {
     "entrou_em": "2026-12-18"
    },
@@ -344,9 +344,6 @@
    },
    "Ted: A Série Animada|1x08": {
     "entrou_em": "2026-12-18"
-   },
-   "Line of Fire|1x07": {
-    "entrou_em": "2026-12-17"
    }
   }
  }

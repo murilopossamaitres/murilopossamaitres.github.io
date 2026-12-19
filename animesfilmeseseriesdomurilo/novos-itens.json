@@ -1031,7 +1031,7 @@
   },
   "episodio_recente|Delegado": {
    "hash": "2fd9e47a16d9512a",
-   "desde": "2026-11-30T05:36-03:00",
+   "desde": "2026-12-19T00:33-03:00",
    "campos": {
     "nome": {
      "hash": "3bca49533e333c72",
@@ -1055,7 +1055,7 @@
     },
     "notas:Título oficial (série brasileira). O 1x04 \"Velhos Amigos\" foi visto em 24/11/2026. O 1x06 (\"Tempo que Corre, Verdade que Foge\") sai na sexta-feira, 4 de dezembro de 2026, e o final da temporada (1x07, \"Cair pra Cima\") na sexta-feira, 11 de dezembro de 2026. Não é final de temporada nem de série": {
      "hash": "1",
-     "desde": "2026-11-28T05:43-03:00"
+     "desde": "2026-12-19T00:33-03:00"
     }
    }
   },
@@ -1308,40 +1308,6 @@
     "notas:Em 24/11/2026 o Banco de Séries tirou o 1x05 e o 1x06 da contagem (passou de 4/6 para 4/4, como no Bingebase, onde eles aparecem como \"Delete Me\"); o Bingers ainda mostra o 1x05 como próximo. Sem data e sem nome divulgados; a série foi renovada": {
      "hash": "1",
      "desde": "2026-11-24T05:42-03:00"
-    }
-   }
-  },
-  "novidades|Ted: A Série Animada|T1": {
-   "hash": "45584f83714a54db",
-   "desde": "2026-11-18T05:37-03:00",
-   "campos": {
-    "selo": {
-     "hash": "fad3858ef6319302",
-     "desde": "2026-11-18T05:37-03:00"
-    },
-    "data": {
-     "hash": "c8340f0f76381335",
-     "desde": "2026-11-18T05:37-03:00"
-    },
-    "dia_semana": {
-     "hash": "4cdd7b8198d32df0",
-     "desde": "2026-11-18T05:37-03:00"
-    },
-    "nome": {
-     "hash": "ec9ea8c12b4ac5a8",
-     "desde": "2026-11-18T05:37-03:00"
-    },
-    "temporada": {
-     "hash": "13930cfd09ff282f",
-     "desde": "2026-11-18T05:37-03:00"
-    },
-    "info": {
-     "hash": "95bdb703e94ed76d",
-     "desde": "2026-11-18T05:37-03:00"
-    },
-    "texto": {
-     "hash": "bcd76f1652cd100d",
-     "desde": "2026-11-18T05:37-03:00"
     }
    }
   },
@@ -1632,8 +1598,8 @@
    }
   },
   "ativas_atrasadas|Dragon Ball Super: Beerus": {
-   "hash": "9a5b387d07166447",
-   "desde": "2026-12-13T05:30-03:00",
+   "hash": "0f3ada662a6c3cda",
+   "desde": "2026-12-19T00:29-03:00",
    "campos": {
     "nome": {
      "hash": "af6533b8671afb89",
@@ -1648,8 +1614,8 @@
      "desde": "2026-11-27T05:34-03:00"
     },
     "proximo": {
-     "hash": "a391e76de5a8e370",
-     "desde": "2026-12-08T05:42-03:00"
+     "hash": "ecc17750aee147d3",
+     "desde": "2026-12-19T00:29-03:00"
     },
     "brasil": {
      "hash": "c186753bfb4d5f0c",
@@ -1722,8 +1688,8 @@
    }
   },
   "ativas_atrasadas|O Senhor dos Anéis: Os Anéis de Poder": {
-   "hash": "f0bd186d43df47e0",
-   "desde": "2026-12-18T21:36-03:00",
+   "hash": "0a79b203bba47176",
+   "desde": "2026-12-19T00:29-03:00",
    "campos": {
     "nome": {
      "hash": "a4d439e07d1ecfaa",
@@ -1738,8 +1704,8 @@
      "desde": "2026-11-27T05:34-03:00"
     },
     "proximo": {
-     "hash": "89e14e6dff9404f6",
-     "desde": "2026-12-18T21:36-03:00"
+     "hash": "ad8dd989ccdeb0e7",
+     "desde": "2026-12-19T00:29-03:00"
     },
     "brasil": {
      "hash": "fc7a8a18e64c6dd9",
@@ -3019,6 +2985,36 @@
     "duracao": {
      "hash": "b7b5d4ea7ac1a1f4",
      "desde": "2026-12-18T05:38-03:00"
+    }
+   }
+  },
+  "ativas_atrasadas|Ted: A Série Animada": {
+   "hash": "d188e0f98bc196bb",
+   "desde": "2026-12-19T00:32-03:00",
+   "campos": {
+    "nome": {
+     "hash": "ec9ea8c12b4ac5a8",
+     "desde": "2026-12-19T00:32-03:00"
+    },
+    "nome_original": {
+     "hash": "9c0721c487cd94fb",
+     "desde": "2026-12-19T00:32-03:00"
+    },
+    "status": {
+     "hash": "052c04d5c6954d95",
+     "desde": "2026-12-19T00:32-03:00"
+    },
+    "proximo": {
+     "hash": "29a48d6f4173d6c3",
+     "desde": "2026-12-19T00:32-03:00"
+    },
+    "brasil": {
+     "hash": "ac1b97265f3aa22c",
+     "desde": "2026-12-19T00:32-03:00"
+    },
+    "notas:Título oficial no Brasil: \"Ted: A Série Animada\" (Universal+ Brasil). Estreou na sexta-feira, 18 de dezembro de 2026, no Universal+, com os 8 episódios de uma vez; episódios adicionais em 2027. Nomes dos episódios em inglês (TVmaze/Bingers); sem nome oficial em português encontrado no streaming do Brasil (conferido em 18/12/2026). Passou para Atrasadas em 19/12/2026, ainda sem nenhum episódio visto (0/8).": {
+     "hash": "1",
+     "desde": "2026-12-19T00:32-03:00"
     }
    }
   }

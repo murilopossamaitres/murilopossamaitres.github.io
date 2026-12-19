@@ -1,441 +1,16 @@
 {
   "titulo": "📺 Séries — sexta-feira, 18 de dezembro de 2026",
-  "atualizado_em": "2026-12-18T21:36-03:00",
+  "atualizado_em": "2026-12-19T00:33-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
       "emoji": "🎬",
-      "itens": [
-        {
-          "nome": "12 12 12",
-          "nome_original": null,
-          "episodios": "1x07",
-          "progresso": {
-            "texto": "3/7",
-            "vistos": 3,
-            "total": 7
-          },
-          "brasil": "Apple TV, hoje",
-          "notas": [],
-          "proximo": {
-            "texto": "1x04 - That's How You Make a Boy Baby / É Assim Que Se Faz um Menino.",
-            "codigo": "1x04",
-            "titulo_en": "That's How You Make a Boy Baby",
-            "titulo_pt": "É Assim Que Se Faz um Menino.",
-            "rotulo": "próximo",
-            "duracao": "48 min"
-          },
-          "ep_titulos": {
-            "1x07": {
-              "en": "You’re One of Us, Maybe You Always Were",
-              "pt": "Você É Um de Nós, Talvez Sempre Tenha Sido."
-            }
-          },
-          "duracao": "48 min",
-          "campos_novos": [
-            "nome",
-            "nome_original",
-            "episodios",
-            "brasil",
-            "proximo",
-            "ep_titulos",
-            "duracao"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-19T05:39-03:00"
-        },
-        {
-          "nome": "Awkwafina - A Cozinheira Improvável",
-          "nome_original": "Awkwafina: The Unlikely Cook",
-          "episodios": "1x08",
-          "progresso": {
-            "texto": "4/8",
-            "vistos": 4,
-            "total": 8
-          },
-          "brasil": "Apple TV, hoje",
-          "notas": [
-            "Final da temporada"
-          ],
-          "proximo": {
-            "texto": "1x05 - Nora Learns to Serve / Nora Aprende a Servir",
-            "codigo": "1x05",
-            "titulo_en": "Nora Learns to Serve",
-            "titulo_pt": "Nora Aprende a Servir",
-            "rotulo": "próximo",
-            "duracao": "33 min"
-          },
-          "ep_titulos": {
-            "1x08": {
-              "en": "Opening Night",
-              "pt": "Inauguração"
-            }
-          },
-          "duracao": "33 min",
-          "campos_novos": [
-            "nome",
-            "nome_original",
-            "episodios",
-            "brasil",
-            "proximo",
-            "ep_titulos",
-            "duracao",
-            "notas:Final da temporada"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-19T05:38-03:00"
-        },
-        {
-          "nome": "Noturno",
-          "nome_original": "Nocturne",
-          "episodios": "1x09",
-          "progresso": {
-            "texto": "5/9",
-            "vistos": 5,
-            "total": 9
-          },
-          "brasil": "Apple TV, hoje",
-          "notas": [],
-          "proximo": {
-            "texto": "1x06 - Only Connect / Conexões",
-            "codigo": "1x06",
-            "titulo_en": "Only Connect",
-            "titulo_pt": "Conexões",
-            "rotulo": "próximo",
-            "duracao": "45 min"
-          },
-          "ep_titulos": {
-            "1x09": {
-              "en": "Reunion",
-              "pt": "Reencontro"
-            }
-          },
-          "duracao": "45 min",
-          "campos_novos": [
-            "nome",
-            "nome_original",
-            "episodios",
-            "brasil",
-            "proximo",
-            "ep_titulos",
-            "duracao"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-19T05:38-03:00"
-        },
-        {
-          "nome": "Ted: A Série Animada",
-          "nome_original": null,
-          "episodios": "1x01",
-          "progresso": {
-            "texto": "0/8",
-            "vistos": 0,
-            "total": 8
-          },
-          "brasil": "Universal+, hoje",
-          "notas": [],
-          "proximo": {
-            "codigo": "1x01",
-            "titulo_en": "You Say You Want a Revolution",
-            "titulo_pt": null,
-            "rotulo": "hoje",
-            "texto": "1x01 - You Say You Want a Revolution"
-          },
-          "ep_titulos": {
-            "1x01": {
-              "en": "You Say You Want a Revolution",
-              "pt": null
-            }
-          },
-          "duracao": "22 min",
-          "campos_novos": [
-            "nome",
-            "nome_original",
-            "episodios",
-            "brasil",
-            "proximo",
-            "ep_titulos",
-            "duracao"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-19T05:39-03:00"
-        },
-        {
-          "nome": "Ted: A Série Animada",
-          "nome_original": null,
-          "episodios": "1x02",
-          "progresso": {
-            "texto": "0/8",
-            "vistos": 0,
-            "total": 8
-          },
-          "brasil": "Universal+, hoje",
-          "notas": [],
-          "proximo": {
-            "codigo": "1x02",
-            "titulo_en": "The Jerk",
-            "titulo_pt": null,
-            "rotulo": "hoje",
-            "texto": "1x02 - The Jerk"
-          },
-          "ep_titulos": {
-            "1x02": {
-              "en": "The Jerk",
-              "pt": null
-            }
-          },
-          "duracao": "21 min",
-          "campos_novos": [
-            "nome",
-            "nome_original",
-            "episodios",
-            "brasil",
-            "proximo",
-            "ep_titulos",
-            "duracao"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-19T05:39-03:00"
-        },
-        {
-          "nome": "Ted: A Série Animada",
-          "nome_original": null,
-          "episodios": "1x03",
-          "progresso": {
-            "texto": "0/8",
-            "vistos": 0,
-            "total": 8
-          },
-          "brasil": "Universal+, hoje",
-          "notas": [],
-          "proximo": {
-            "codigo": "1x03",
-            "titulo_en": "A Star Is Burped",
-            "titulo_pt": null,
-            "rotulo": "hoje",
-            "texto": "1x03 - A Star Is Burped"
-          },
-          "ep_titulos": {
-            "1x03": {
-              "en": "A Star Is Burped",
-              "pt": null
-            }
-          },
-          "duracao": "24 min",
-          "campos_novos": [
-            "nome",
-            "nome_original",
-            "episodios",
-            "brasil",
-            "proximo",
-            "ep_titulos",
-            "duracao"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-19T05:39-03:00"
-        },
-        {
-          "nome": "Ted: A Série Animada",
-          "nome_original": null,
-          "episodios": "1x04",
-          "progresso": {
-            "texto": "0/8",
-            "vistos": 0,
-            "total": 8
-          },
-          "brasil": "Universal+, hoje",
-          "notas": [],
-          "proximo": {
-            "codigo": "1x04",
-            "titulo_en": "Dad Weed",
-            "titulo_pt": null,
-            "rotulo": "hoje",
-            "texto": "1x04 - Dad Weed"
-          },
-          "ep_titulos": {
-            "1x04": {
-              "en": "Dad Weed",
-              "pt": null
-            }
-          },
-          "duracao": "24 min",
-          "campos_novos": [
-            "nome",
-            "nome_original",
-            "episodios",
-            "brasil",
-            "proximo",
-            "ep_titulos",
-            "duracao"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-19T05:39-03:00"
-        },
-        {
-          "nome": "Ted: A Série Animada",
-          "nome_original": null,
-          "episodios": "1x05",
-          "progresso": {
-            "texto": "0/8",
-            "vistos": 0,
-            "total": 8
-          },
-          "brasil": "Universal+, hoje",
-          "notas": [],
-          "proximo": {
-            "codigo": "1x05",
-            "titulo_en": "Bearenheit 451",
-            "titulo_pt": null,
-            "rotulo": "hoje",
-            "texto": "1x05 - Bearenheit 451"
-          },
-          "ep_titulos": {
-            "1x05": {
-              "en": "Bearenheit 451",
-              "pt": null
-            }
-          },
-          "duracao": "22 min",
-          "campos_novos": [
-            "nome",
-            "nome_original",
-            "episodios",
-            "brasil",
-            "proximo",
-            "ep_titulos",
-            "duracao"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-19T05:39-03:00"
-        },
-        {
-          "nome": "Ted: A Série Animada",
-          "nome_original": null,
-          "episodios": "1x06",
-          "progresso": {
-            "texto": "0/8",
-            "vistos": 0,
-            "total": 8
-          },
-          "brasil": "Universal+, hoje",
-          "notas": [],
-          "proximo": {
-            "codigo": "1x06",
-            "titulo_en": "A Very Bennett Thanksgiving",
-            "titulo_pt": null,
-            "rotulo": "hoje",
-            "texto": "1x06 - A Very Bennett Thanksgiving"
-          },
-          "ep_titulos": {
-            "1x06": {
-              "en": "A Very Bennett Thanksgiving",
-              "pt": null
-            }
-          },
-          "duracao": "23 min",
-          "campos_novos": [
-            "nome",
-            "nome_original",
-            "episodios",
-            "brasil",
-            "proximo",
-            "ep_titulos",
-            "duracao"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-19T05:39-03:00"
-        },
-        {
-          "nome": "Ted: A Série Animada",
-          "nome_original": null,
-          "episodios": "1x07",
-          "progresso": {
-            "texto": "0/8",
-            "vistos": 0,
-            "total": 8
-          },
-          "brasil": "Universal+, hoje",
-          "notas": [],
-          "proximo": {
-            "codigo": "1x07",
-            "titulo_en": "Cookie Monsters",
-            "titulo_pt": null,
-            "rotulo": "hoje",
-            "texto": "1x07 - Cookie Monsters"
-          },
-          "ep_titulos": {
-            "1x07": {
-              "en": "Cookie Monsters",
-              "pt": null
-            }
-          },
-          "duracao": "24 min",
-          "campos_novos": [
-            "nome",
-            "nome_original",
-            "episodios",
-            "brasil",
-            "proximo",
-            "ep_titulos",
-            "duracao"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-19T05:39-03:00"
-        },
-        {
-          "nome": "Ted: A Série Animada",
-          "nome_original": null,
-          "episodios": "1x08",
-          "progresso": {
-            "texto": "0/8",
-            "vistos": 0,
-            "total": 8
-          },
-          "brasil": "Universal+, hoje",
-          "notas": [],
-          "proximo": {
-            "codigo": "1x08",
-            "titulo_en": "Beary Christmas",
-            "titulo_pt": null,
-            "rotulo": "hoje",
-            "texto": "1x08 - Beary Christmas"
-          },
-          "ep_titulos": {
-            "1x08": {
-              "en": "Beary Christmas",
-              "pt": null
-            }
-          },
-          "duracao": "25 min",
-          "campos_novos": [
-            "nome",
-            "nome_original",
-            "episodios",
-            "brasil",
-            "proximo",
-            "ep_titulos",
-            "duracao"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-19T05:39-03:00"
-        }
-      ]
+      "itens": []
     },
     "novidades": {
       "titulo": "Novidades de streaming no Brasil",
       "emoji": "🆕",
       "itens": [
-        {
-          "selo": "🆕",
-          "data": "18/12",
-          "dia_semana": "sex",
-          "nome": "Ted: A Série Animada",
-          "temporada": "T1",
-          "info": "Universal+, 8 episódios na estreia; episódios adicionais em 2027",
-          "texto": "🆕 18/12 (sex) - Ted: A Série Animada - T1 - Universal+, 8 episódios na estreia; episódios adicionais em 2027",
-          "novo": true,
-          "novo_ate": "2026-12-19T00:00-03:00"
-        },
         {
           "selo": "",
           "data": "23/12",
@@ -704,15 +279,15 @@
           "nome_original": null,
           "status": "🟢",
           "progresso": {
-            "texto": "6/10",
-            "vistos": 6,
+            "texto": "7/10",
+            "vistos": 7,
             "total": 10
           },
           "proximo": {
-            "texto": "1x07 - Resurrection 'F' / Ressurreição \"F\"",
-            "codigo": "1x07",
-            "titulo_en": "Resurrection 'F'",
-            "titulo_pt": "Ressurreição \"F\"",
+            "texto": "1x08 - Revenge 'F' / Vingança \"F\"",
+            "codigo": "1x08",
+            "titulo_en": "Revenge 'F'",
+            "titulo_pt": "Vingança \"F\"",
             "rotulo": "próximo",
             "duracao": "30 min"
           },
@@ -877,17 +452,17 @@
           "nome_original": "The Lord of the Rings: The Rings of Power",
           "status": "🟢",
           "progresso": {
-            "texto": "21/24",
-            "vistos": 21,
+            "texto": "22/24",
+            "vistos": 22,
             "total": 24
           },
           "proximo": {
-            "texto": "3x06 - From Valinor / De Valinor",
-            "codigo": "3x06",
-            "titulo_en": "From Valinor",
-            "titulo_pt": "De Valinor",
+            "texto": "3x07 - Orodruin",
+            "codigo": "3x07",
+            "titulo_en": "Orodruin",
+            "titulo_pt": "Orodruin",
             "rotulo": "próximo",
-            "duracao": "64 min"
+            "duracao": "67 min"
           },
           "brasil": "Prime Video (3ª temporada completa: 3x01 a 3x04 no ar desde quarta-feira, 11 de novembro de 2026, às 5h; 3x05 e 3x06 desde quarta-feira, 18 de novembro de 2026, às 5h; 3x07 e 3x08 desde terça-feira, 24 de novembro de 2026, às 23h)",
           "notas": [
@@ -936,6 +511,28 @@
           "brasil": "Crunchyroll (1x10 no ar desde domingo, 29 de novembro de 2026, às 11h30; legendado)",
           "notas": [
             "Murilo, 13/12/2026 18h10: não viu do 1x10 em diante; visto real até 1x09. Pendentes: 1x10 \"Episódio 10\" (domingo, 29/11/2026, às 11h30), 1x11 \"Episódio 11\" (domingo, 06/12/2026, às 11h30) e 1x12 \"Episódio 12\", final da temporada (domingo, 13/12/2026, às 11h30), na Crunchyroll Brasil. No catálogo pt-BR da Crunchyroll os três chamam-se só «Episódio 10», «Episódio 11» e «Episódio 12» (nomes genéricos oficiais)."
+          ]
+        },
+        {
+          "nome": "Ted: A Série Animada",
+          "nome_original": "Ted: The Animated Series",
+          "status": "🔴",
+          "progresso": {
+            "texto": "0/8",
+            "vistos": 0,
+            "total": 8
+          },
+          "proximo": {
+            "texto": "1x01 - You Say You Want a Revolution",
+            "codigo": "1x01",
+            "titulo_en": "You Say You Want a Revolution",
+            "titulo_pt": null,
+            "rotulo": "próximo",
+            "duracao": "22 min"
+          },
+          "brasil": "Universal+ (App oficial ou Canal no Prime Video), T1 com os 8 episódios (1x01 a 1x08) de uma vez desde sexta-feira, 18 de dezembro de 2026",
+          "notas": [
+            "Título oficial no Brasil: \"Ted: A Série Animada\" (Universal+ Brasil). Estreou na sexta-feira, 18 de dezembro de 2026, no Universal+, com os 8 episódios de uma vez; episódios adicionais em 2027. Nomes dos episódios em inglês (TVmaze/Bingers); sem nome oficial em português encontrado no streaming do Brasil (conferido em 18/12/2026). Passou para Atrasadas em 19/12/2026, ainda sem nenhum episódio visto (0/8)."
           ]
         }
       ]
