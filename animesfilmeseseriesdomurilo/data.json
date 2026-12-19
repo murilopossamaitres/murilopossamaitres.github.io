@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — sexta-feira, 18 de dezembro de 2026",
-  "atualizado_em": "2026-12-18T14:39-03:00",
+  "atualizado_em": "2026-12-18T21:36-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -877,17 +877,17 @@
           "nome_original": "The Lord of the Rings: The Rings of Power",
           "status": "🟢",
           "progresso": {
-            "texto": "20/24",
-            "vistos": 20,
+            "texto": "21/24",
+            "vistos": 21,
             "total": 24
           },
           "proximo": {
-            "texto": "3x05 - The Lady of Lórien / A Senhora de Lórien",
-            "codigo": "3x05",
-            "titulo_en": "The Lady of Lórien",
-            "titulo_pt": "A Senhora de Lórien",
+            "texto": "3x06 - From Valinor / De Valinor",
+            "codigo": "3x06",
+            "titulo_en": "From Valinor",
+            "titulo_pt": "De Valinor",
             "rotulo": "próximo",
-            "duracao": "55 min"
+            "duracao": "64 min"
           },
           "brasil": "Prime Video (3ª temporada completa: 3x01 a 3x04 no ar desde quarta-feira, 11 de novembro de 2026, às 5h; 3x05 e 3x06 desde quarta-feira, 18 de novembro de 2026, às 5h; 3x07 e 3x08 desde terça-feira, 24 de novembro de 2026, às 23h)",
           "notas": [
