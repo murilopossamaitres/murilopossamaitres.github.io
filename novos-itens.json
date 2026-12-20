@@ -1718,8 +1718,8 @@
    }
   },
   "ativas_atrasadas|Segurança Nacional": {
-   "hash": "f8046548bb4e2024",
-   "desde": "2026-12-17T15:21-03:00",
+   "hash": "032d75f12446d2d1",
+   "desde": "2026-12-20T17:42-03:00",
    "campos": {
     "nome": {
      "hash": "b81472730606c749",
@@ -1734,8 +1734,8 @@
      "desde": "2026-11-27T13:42-03:00"
     },
     "proximo": {
-     "hash": "0355487898ee2272",
-     "desde": "2026-12-06T12:08-03:00"
+     "hash": "a3bfc5727138355a",
+     "desde": "2026-12-20T17:42-03:00"
     },
     "brasil": {
      "hash": "6bae263bcba7847a",
@@ -2939,8 +2939,8 @@
    }
   },
   "lancamentos|Segurança Nacional|1x05": {
-   "hash": "f118ea97b9403f34",
-   "desde": "2026-12-20T05:54-03:00",
+   "hash": "f5293dd2fad90b65",
+   "desde": "2026-12-20T17:42-03:00",
    "campos": {
     "nome": {
      "hash": "b81472730606c749",
@@ -2959,8 +2959,8 @@
      "desde": "2026-12-20T05:54-03:00"
     },
     "proximo": {
-     "hash": "0355487898ee2272",
-     "desde": "2026-12-20T05:54-03:00"
+     "hash": "a3bfc5727138355a",
+     "desde": "2026-12-20T17:42-03:00"
     },
     "ep_titulos": {
      "hash": "977ebdda4f4bd3cd",

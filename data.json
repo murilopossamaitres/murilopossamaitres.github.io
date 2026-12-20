@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — domingo, 20 de dezembro de 2026",
-  "atualizado_em": "2026-12-20T14:17-03:00",
+  "atualizado_em": "2026-12-20T17:42-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -49,8 +49,8 @@
           "nome_original": "Secret Service",
           "episodios": "1x05",
           "progresso": {
-            "texto": "0/5",
-            "vistos": 0,
+            "texto": "1/5",
+            "vistos": 1,
             "total": 5
           },
           "brasil": "MGM+, hoje, às 2h",
@@ -58,10 +58,10 @@
             "Final da temporada"
           ],
           "proximo": {
-            "texto": "1x01 - Episode 01",
-            "codigo": "1x01",
-            "titulo_en": "Episode 01",
-            "titulo_pt": "Episode 01",
+            "texto": "1x02 - Episode 02",
+            "codigo": "1x02",
+            "titulo_en": "Episode 02",
+            "titulo_pt": "Episode 02",
             "rotulo": "próximo",
             "duracao": "47 min"
           },
@@ -83,7 +83,7 @@
             "notas:Final da temporada"
           ],
           "novo": true,
-          "novo_ate": "2026-12-21T05:54-03:00"
+          "novo_ate": "2026-12-21T17:42-03:00"
         },
         {
           "nome": "O Instituto",
@@ -523,15 +523,15 @@
           "nome_original": "Secret Service",
           "status": "🔴",
           "progresso": {
-            "texto": "0/5",
-            "vistos": 0,
+            "texto": "1/5",
+            "vistos": 1,
             "total": 5
           },
           "proximo": {
-            "texto": "1x01 - Episode 01",
-            "codigo": "1x01",
-            "titulo_en": "Episode 01",
-            "titulo_pt": "Episode 01",
+            "texto": "1x02 - Episode 02",
+            "codigo": "1x02",
+            "titulo_en": "Episode 02",
+            "titulo_pt": "Episode 02",
             "rotulo": "próximo",
             "duracao": "47 min"
           },
