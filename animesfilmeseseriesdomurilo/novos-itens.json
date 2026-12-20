@@ -2043,44 +2043,6 @@
     }
    }
   },
-  "lancamentos|O Instituto|2x06": {
-   "hash": "7847968d2bfbff88",
-   "desde": "2026-12-13T10:55-03:00",
-   "campos": {
-    "nome": {
-     "hash": "431bbe6e81675e5a",
-     "desde": "2026-12-13T05:28-03:00"
-    },
-    "nome_original": {
-     "hash": "e91ae47023f9f183",
-     "desde": "2026-12-13T05:28-03:00"
-    },
-    "episodios": {
-     "hash": "bbd5b696e2a06bc7",
-     "desde": "2026-12-13T05:28-03:00"
-    },
-    "progresso": {
-     "hash": "d7ab564899592208",
-     "desde": "2026-12-13T05:28-03:00"
-    },
-    "brasil": {
-     "hash": "eb8d0ad92d4cc720",
-     "desde": "2026-12-13T05:28-03:00"
-    },
-    "proximo": {
-     "hash": "e5e0c6cbc74c372a",
-     "desde": "2026-12-13T05:28-03:00"
-    },
-    "ep_titulos": {
-     "hash": "d94ccad93203acaf",
-     "desde": "2026-12-13T10:55-03:00"
-    },
-    "duracao": {
-     "hash": "465d9e1d17ada73d",
-     "desde": "2026-12-13T05:28-03:00"
-    }
-   }
-  },
   "lancamentos|Overgeared|1x12": {
    "hash": "c78b1baceed6d74d",
    "desde": "2026-12-13T18:12-03:00",
