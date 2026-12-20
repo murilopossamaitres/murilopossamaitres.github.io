@@ -1,11 +1,170 @@
 {
-  "titulo": "📺 Séries — sábado, 19 de dezembro de 2026",
-  "atualizado_em": "2026-12-19T10:03-03:00",
+  "titulo": "📺 Séries — domingo, 20 de dezembro de 2026",
+  "atualizado_em": "2026-12-20T10:49-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
       "emoji": "🎬",
-      "itens": []
+      "itens": [
+        {
+          "nome": "Dragon Ball Super: Beerus",
+          "nome_original": null,
+          "episodios": "1x11",
+          "progresso": {
+            "texto": "7/11",
+            "vistos": 7,
+            "total": 11
+          },
+          "brasil": "Crunchyroll, hoje, às 13h",
+          "notas": [],
+          "proximo": {
+            "texto": "1x08 - Revenge 'F' / Vingança \"F\"",
+            "codigo": "1x08",
+            "titulo_en": "Revenge 'F'",
+            "titulo_pt": "Vingança \"F\"",
+            "rotulo": "próximo",
+            "duracao": "30 min"
+          },
+          "ep_titulos": {
+            "1x11": {
+              "en": "Climax 'F'",
+              "pt": null
+            }
+          },
+          "duracao": "30 min",
+          "campos_novos": [
+            "nome",
+            "nome_original",
+            "episodios",
+            "brasil",
+            "proximo",
+            "ep_titulos",
+            "duracao"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-21T05:54-03:00"
+        },
+        {
+          "nome": "Segurança Nacional",
+          "nome_original": "Secret Service",
+          "episodios": "1x05",
+          "progresso": {
+            "texto": "0/5",
+            "vistos": 0,
+            "total": 5
+          },
+          "brasil": "MGM+, hoje, às 2h",
+          "notas": [
+            "Final da temporada"
+          ],
+          "proximo": {
+            "texto": "1x01 - Episode 01",
+            "codigo": "1x01",
+            "titulo_en": "Episode 01",
+            "titulo_pt": "Episode 01",
+            "rotulo": "próximo",
+            "duracao": "47 min"
+          },
+          "ep_titulos": {
+            "1x05": {
+              "en": "Episode 05",
+              "pt": "Episode 05"
+            }
+          },
+          "duracao": "47 min",
+          "campos_novos": [
+            "nome",
+            "nome_original",
+            "episodios",
+            "brasil",
+            "proximo",
+            "ep_titulos",
+            "duracao",
+            "notas:Final da temporada"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-21T05:54-03:00"
+        },
+        {
+          "nome": "O Instituto",
+          "nome_original": "The Institute",
+          "episodios": "2x07",
+          "progresso": {
+            "texto": "10/16",
+            "vistos": 10,
+            "total": 16
+          },
+          "brasil": "MGM+, hoje, às 2h",
+          "notas": [],
+          "proximo": {
+            "texto": "2x03 - Double Cross / Traição",
+            "codigo": "2x03",
+            "titulo_en": "Double Cross",
+            "titulo_pt": "Traição",
+            "rotulo": "próximo",
+            "duracao": "60 min"
+          },
+          "ep_titulos": {
+            "2x07": {
+              "en": "Break On Through",
+              "pt": "Rompa as Barreiras"
+            }
+          },
+          "duracao": "60 min",
+          "campos_novos": [
+            "nome",
+            "nome_original",
+            "episodios",
+            "brasil",
+            "proximo",
+            "ep_titulos",
+            "duracao"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-21T05:54-03:00"
+        },
+        {
+          "nome": "O Instituto",
+          "nome_original": "The Institute",
+          "episodios": "2x08",
+          "progresso": {
+            "texto": "10/16",
+            "vistos": 10,
+            "total": 16
+          },
+          "brasil": "MGM+, hoje, às 2h",
+          "notas": [
+            "Final da temporada"
+          ],
+          "proximo": {
+            "texto": "2x03 - Double Cross / Traição",
+            "codigo": "2x03",
+            "titulo_en": "Double Cross",
+            "titulo_pt": "Traição",
+            "rotulo": "próximo",
+            "duracao": "60 min"
+          },
+          "ep_titulos": {
+            "2x08": {
+              "en": "The Other Side",
+              "pt": "O Outro Lado"
+            }
+          },
+          "duracao": "60 min",
+          "campos_novos": [
+            "nome",
+            "nome_original",
+            "episodios",
+            "brasil",
+            "proximo",
+            "ep_titulos",
+            "duracao",
+            "notas:Final da temporada"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-21T05:54-03:00"
+        }
+      ]
     },
     "novidades": {
       "titulo": "Novidades de streaming no Brasil",
@@ -279,9 +438,9 @@
           "nome_original": null,
           "status": "🟢",
           "progresso": {
-            "texto": "7/10",
+            "texto": "7/11",
             "vistos": 7,
-            "total": 10
+            "total": 11
           },
           "proximo": {
             "texto": "1x08 - Revenge 'F' / Vingança \"F\"",
@@ -364,9 +523,9 @@
           "nome_original": "Secret Service",
           "status": "🔴",
           "progresso": {
-            "texto": "0/4",
+            "texto": "0/5",
             "vistos": 0,
-            "total": 4
+            "total": 5
           },
           "proximo": {
             "texto": "1x01 - Episode 01",
@@ -430,9 +589,9 @@
           "nome_original": "The Institute",
           "status": "🟢",
           "progresso": {
-            "texto": "10/14",
+            "texto": "10/16",
             "vistos": 10,
-            "total": 14
+            "total": 16
           },
           "proximo": {
             "texto": "2x03 - Double Cross / Traição",
