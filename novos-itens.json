@@ -1658,8 +1658,8 @@
    }
   },
   "ativas_atrasadas|O Instituto": {
-   "hash": "d75dbbf539eab642",
-   "desde": "2026-12-17T15:21-03:00",
+   "hash": "ec0d8ca70fdda9d7",
+   "desde": "2026-12-20T14:17-03:00",
    "campos": {
     "nome": {
      "hash": "431bbe6e81675e5a",
@@ -1674,8 +1674,8 @@
      "desde": "2026-11-27T05:34-03:00"
     },
     "proximo": {
-     "hash": "e5e0c6cbc74c372a",
-     "desde": "2026-11-27T05:34-03:00"
+     "hash": "4a00c471030d6b13",
+     "desde": "2026-12-20T14:17-03:00"
     },
     "brasil": {
      "hash": "25bcdde89cda530f",
@@ -2126,44 +2126,6 @@
     }
    },
    "assinatura": "novidade-filme-v1"
-  },
-  "lancamentos|Segurança Nacional|1x04": {
-   "hash": "a5a644176e506a75",
-   "desde": "2026-12-13T11:39-03:00",
-   "campos": {
-    "nome": {
-     "hash": "b81472730606c749",
-     "desde": "2026-12-13T10:55-03:00"
-    },
-    "nome_original": {
-     "hash": "3b0635406f6569f7",
-     "desde": "2026-12-13T10:55-03:00"
-    },
-    "episodios": {
-     "hash": "afa3ff4af02364b2",
-     "desde": "2026-12-13T10:55-03:00"
-    },
-    "progresso": {
-     "hash": "49a412bebb2fe91a",
-     "desde": "2026-12-13T10:55-03:00"
-    },
-    "brasil": {
-     "hash": "eb8d0ad92d4cc720",
-     "desde": "2026-12-13T10:55-03:00"
-    },
-    "proximo": {
-     "hash": "0355487898ee2272",
-     "desde": "2026-12-13T10:55-03:00"
-    },
-    "ep_titulos": {
-     "hash": "5d3c205fd5513d51",
-     "desde": "2026-12-13T11:39-03:00"
-    },
-    "duracao": {
-     "hash": "e9dc3acfbcab597c",
-     "desde": "2026-12-13T10:55-03:00"
-    }
-   }
   },
   "ativas_atrasadas|Overgeared": {
    "hash": "133f1cd6620726e3",
@@ -3015,8 +2977,8 @@
    }
   },
   "lancamentos|O Instituto|2x07": {
-   "hash": "051aaf2f8f73df0c",
-   "desde": "2026-12-20T05:54-03:00",
+   "hash": "40fb050e5370615d",
+   "desde": "2026-12-20T14:17-03:00",
    "campos": {
     "nome": {
      "hash": "431bbe6e81675e5a",
@@ -3035,8 +2997,8 @@
      "desde": "2026-12-20T05:54-03:00"
     },
     "proximo": {
-     "hash": "e5e0c6cbc74c372a",
-     "desde": "2026-12-20T05:54-03:00"
+     "hash": "4a00c471030d6b13",
+     "desde": "2026-12-20T14:17-03:00"
     },
     "ep_titulos": {
      "hash": "0a4d6fc7403b1bb3",
@@ -3049,8 +3011,8 @@
    }
   },
   "lancamentos|O Instituto|2x08": {
-   "hash": "322c6856029e528e",
-   "desde": "2026-12-20T05:54-03:00",
+   "hash": "14f6e349b98b202e",
+   "desde": "2026-12-20T14:17-03:00",
    "campos": {
     "nome": {
      "hash": "431bbe6e81675e5a",
@@ -3069,8 +3031,8 @@
      "desde": "2026-12-20T05:54-03:00"
     },
     "proximo": {
-     "hash": "e5e0c6cbc74c372a",
-     "desde": "2026-12-20T05:54-03:00"
+     "hash": "4a00c471030d6b13",
+     "desde": "2026-12-20T14:17-03:00"
     },
     "ep_titulos": {
      "hash": "32d80c0a1446441a",

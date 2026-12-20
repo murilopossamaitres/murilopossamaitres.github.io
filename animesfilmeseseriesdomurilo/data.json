@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — domingo, 20 de dezembro de 2026",
-  "atualizado_em": "2026-12-20T11:01-03:00",
+  "atualizado_em": "2026-12-20T14:17-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -90,17 +90,17 @@
           "nome_original": "The Institute",
           "episodios": "2x07",
           "progresso": {
-            "texto": "10/16",
-            "vistos": 10,
+            "texto": "11/16",
+            "vistos": 11,
             "total": 16
           },
           "brasil": "MGM+, hoje, às 2h",
           "notas": [],
           "proximo": {
-            "texto": "2x03 - Double Cross / Traição",
-            "codigo": "2x03",
-            "titulo_en": "Double Cross",
-            "titulo_pt": "Traição",
+            "texto": "2x04 - Truth and Consequences / Verdade e Consequência",
+            "codigo": "2x04",
+            "titulo_en": "Truth and Consequences",
+            "titulo_pt": "Verdade e Consequência",
             "rotulo": "próximo",
             "duracao": "60 min"
           },
@@ -121,15 +121,15 @@
             "duracao"
           ],
           "novo": true,
-          "novo_ate": "2026-12-21T05:54-03:00"
+          "novo_ate": "2026-12-21T14:17-03:00"
         },
         {
           "nome": "O Instituto",
           "nome_original": "The Institute",
           "episodios": "2x08",
           "progresso": {
-            "texto": "10/16",
-            "vistos": 10,
+            "texto": "11/16",
+            "vistos": 11,
             "total": 16
           },
           "brasil": "MGM+, hoje, às 2h",
@@ -137,10 +137,10 @@
             "Final da temporada"
           ],
           "proximo": {
-            "texto": "2x03 - Double Cross / Traição",
-            "codigo": "2x03",
-            "titulo_en": "Double Cross",
-            "titulo_pt": "Traição",
+            "texto": "2x04 - Truth and Consequences / Verdade e Consequência",
+            "codigo": "2x04",
+            "titulo_en": "Truth and Consequences",
+            "titulo_pt": "Verdade e Consequência",
             "rotulo": "próximo",
             "duracao": "60 min"
           },
@@ -162,7 +162,7 @@
             "notas:Final da temporada"
           ],
           "novo": true,
-          "novo_ate": "2026-12-21T05:54-03:00"
+          "novo_ate": "2026-12-21T14:17-03:00"
         }
       ]
     },
@@ -589,15 +589,15 @@
           "nome_original": "The Institute",
           "status": "🟢",
           "progresso": {
-            "texto": "10/16",
-            "vistos": 10,
+            "texto": "11/16",
+            "vistos": 11,
             "total": 16
           },
           "proximo": {
-            "texto": "2x03 - Double Cross / Traição",
-            "codigo": "2x03",
-            "titulo_en": "Double Cross",
-            "titulo_pt": "Traição",
+            "texto": "2x04 - Truth and Consequences / Verdade e Consequência",
+            "codigo": "2x04",
+            "titulo_en": "Truth and Consequences",
+            "titulo_pt": "Verdade e Consequência",
             "rotulo": "próximo",
             "duracao": "60 min"
           },
