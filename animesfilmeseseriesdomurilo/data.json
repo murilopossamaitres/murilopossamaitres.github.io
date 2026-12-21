@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — domingo, 20 de dezembro de 2026",
-  "atualizado_em": "2026-12-21T05:42-03:00",
+  "atualizado_em": "2026-12-21T20:58-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -772,15 +772,15 @@
           "nome_original": null,
           "status": "🔴",
           "progresso": {
-            "texto": "2/8",
-            "vistos": 2,
+            "texto": "3/8",
+            "vistos": 3,
             "total": 8
           },
           "proximo": {
-            "texto": "1x03 - Ho, Ho, Folks / Ho, Ho, Amigos",
-            "codigo": "1x03",
-            "titulo_en": "Ho, Ho, Folks",
-            "titulo_pt": "Ho, Ho, Amigos",
+            "texto": "1x04 - Memory, Hither Come / Memória, Vem Cá",
+            "codigo": "1x04",
+            "titulo_en": "Memory, Hither Come",
+            "titulo_pt": "Memória, Vem Cá",
             "rotulo": "próximo",
             "duracao": "63 min"
           },
