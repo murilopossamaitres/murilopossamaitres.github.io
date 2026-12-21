@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — domingo, 20 de dezembro de 2026",
-  "atualizado_em": "2026-12-20T22:46-03:00",
+  "atualizado_em": "2026-12-20T23:41-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -931,15 +931,15 @@
           "nome_original": null,
           "status": "🔴",
           "progresso": {
-            "texto": "1/8",
-            "vistos": 1,
+            "texto": "2/8",
+            "vistos": 2,
             "total": 8
           },
           "proximo": {
-            "texto": "1x02 - Birther of Worlds / Geradora de Mundos",
-            "codigo": "1x02",
-            "titulo_en": "Birther of Worlds",
-            "titulo_pt": "Geradora de Mundos",
+            "texto": "1x03 - Ho, Ho, Folks / Ho, Ho, Amigos",
+            "codigo": "1x03",
+            "titulo_en": "Ho, Ho, Folks",
+            "titulo_pt": "Ho, Ho, Amigos",
             "rotulo": "próximo",
             "duracao": "63 min"
           },
