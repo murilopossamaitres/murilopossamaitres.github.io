@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — domingo, 20 de dezembro de 2026",
-  "atualizado_em": "2026-12-20T17:42-03:00",
+  "atualizado_em": "2026-12-20T22:46-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -931,15 +931,15 @@
           "nome_original": null,
           "status": "🔴",
           "progresso": {
-            "texto": "0/8",
-            "vistos": 0,
+            "texto": "1/8",
+            "vistos": 1,
             "total": 8
           },
           "proximo": {
-            "texto": "1x01 - Hades",
-            "codigo": "1x01",
-            "titulo_en": "Hades",
-            "titulo_pt": "Hades",
+            "texto": "1x02 - Birther of Worlds / Geradora de Mundos",
+            "codigo": "1x02",
+            "titulo_en": "Birther of Worlds",
+            "titulo_pt": "Geradora de Mundos",
             "rotulo": "próximo",
             "duracao": "63 min"
           },

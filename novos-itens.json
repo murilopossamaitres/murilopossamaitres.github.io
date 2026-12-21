@@ -1137,40 +1137,6 @@
     }
    }
   },
-  "ativas_atrasadas|Cyberpunk: Mercenários": {
-   "hash": "19d44fe55ab70113",
-   "desde": "2026-12-13T21:07-03:00",
-   "campos": {
-    "nome": {
-     "hash": "5d3ea5c2169d9bcc",
-     "desde": "2026-11-06T05:47-03:00"
-    },
-    "nome_original": {
-     "hash": "9d319632fd9dfe20",
-     "desde": "2026-11-06T05:47-03:00"
-    },
-    "status": {
-     "hash": "6045bfc7dbf0dcb4",
-     "desde": "2026-11-06T05:47-03:00"
-    },
-    "progresso": {
-     "hash": "8698d8c1a8703794",
-     "desde": "2026-12-13T21:07-03:00"
-    },
-    "proximo": {
-     "hash": "388054aa32e04ec9",
-     "desde": "2026-12-13T21:07-03:00"
-    },
-    "brasil": {
-     "hash": "3cd2623b8c1561b5",
-     "desde": "2026-11-06T05:47-03:00"
-    },
-    "notas:Na Netflix a 2ª temporada se chama \"Cyberpunk: Mercenários 2\" (história nova, com outros protagonistas). Título em português da página da Netflix Brasil": {
-     "hash": "1",
-     "desde": "2026-11-06T05:47-03:00"
-    }
-   }
-  },
   "ativas_atrasadas|De Mal a Pior": {
    "hash": "c9abcc5f13e9d206",
    "desde": "2026-12-15T20:57-03:00",
@@ -1500,8 +1466,8 @@
    }
   },
   "finalizadas_atrasadas|Blade Runner 2099": {
-   "hash": "716e03be9f69a282",
-   "desde": "2026-11-25T21:40-03:00",
+   "hash": "ce907efb72a86e47",
+   "desde": "2026-12-20T22:46-03:00",
    "campos": {
     "nome": {
      "hash": "f1fc506e92f79258",
@@ -1516,8 +1482,8 @@
      "desde": "2026-11-25T21:40-03:00"
     },
     "proximo": {
-     "hash": "1a2b79522aede0cf",
-     "desde": "2026-11-25T21:40-03:00"
+     "hash": "b512829cd78c2e4c",
+     "desde": "2026-12-20T22:46-03:00"
     },
     "brasil": {
      "hash": "7099730536371eab",
@@ -2040,48 +2006,6 @@
     "notas:Título oficial no Disney+ BR (conferido em 06/12/2026 e 10/12/2026): o catálogo pt-br mantém os nomes em inglês: 2x09 «My Worthless Peon» e 2x10 «My Wonderful Life» (final da temporada). O 2x08 \"My Emergency\" foi visto em 12/11/2026. Em 12/12/2026, a página pt-br do Disney+ BR passou a listar o 2x09 como «Meu Peão Inútil».": {
      "hash": "1",
      "desde": "2026-12-12T05:49-03:00"
-    }
-   }
-  },
-  "lancamentos|Overgeared|1x12": {
-   "hash": "c78b1baceed6d74d",
-   "desde": "2026-12-13T18:12-03:00",
-   "campos": {
-    "nome": {
-     "hash": "074a984872e1e4d8",
-     "desde": "2026-12-13T05:28-03:00"
-    },
-    "nome_original": {
-     "hash": "2be88ca4242c76e8",
-     "desde": "2026-12-13T05:28-03:00"
-    },
-    "episodios": {
-     "hash": "2a2d691408017ce6",
-     "desde": "2026-12-13T05:28-03:00"
-    },
-    "progresso": {
-     "hash": "d98156d1540a9f86",
-     "desde": "2026-12-13T18:12-03:00"
-    },
-    "brasil": {
-     "hash": "ab026dd7e2ad7ab6",
-     "desde": "2026-12-13T05:28-03:00"
-    },
-    "proximo": {
-     "hash": "ea795e0bc1196c7e",
-     "desde": "2026-12-13T18:12-03:00"
-    },
-    "ep_titulos": {
-     "hash": "5274b4d7b5665e79",
-     "desde": "2026-12-13T18:12-03:00"
-    },
-    "duracao": {
-     "hash": "7650b40f4f585ada",
-     "desde": "2026-12-13T05:28-03:00"
-    },
-    "notas:Final da temporada": {
-     "hash": "1",
-     "desde": "2026-12-13T05:28-03:00"
     }
    }
   },
