@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — domingo, 20 de dezembro de 2026",
-  "atualizado_em": "2026-12-22T14:22-03:00",
+  "atualizado_em": "2026-12-22T17:40-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -1116,6 +1116,57 @@
               }
             ]
           }
+        },
+        {
+          "titulo": "Jumanji - Mundo Real",
+          "titulo_original": "Jumanji: Open World",
+          "ano": "2027",
+          "tipo_lancamento": {
+            "emoji": "🏷️",
+            "rotulo": "Tipo de lançamento",
+            "valor": "cinema (exclusivamente nos cinemas), depois aluguel/compra e streaming (Sony Pictures; direção de Jake Kasdan; quarto filme da franquia, com Dwayne Johnson, Kevin Hart, Jack Black e Karen Gillan)",
+            "notas": []
+          },
+          "cinema_brasil": {
+            "emoji": "🎟️",
+            "rotulo": "Cinema no Brasil",
+            "valor": "quinta-feira, 7 de janeiro de 2027 (Ingresso.com, distribuidor Sony Pictures; exclusivamente nos cinemas)",
+            "notas": [
+              "Título oficial no Brasil: Jumanji - Mundo Real (Ingresso.com); a Sony Pictures Brasil usa Jumanji: Mundo Real nos trailers dublados no YouTube",
+              "O Vício (04/07/2026), Jornal Bits (19/12/2026) e o Letterboxd também dão a estreia nos cinemas brasileiros em 7 de janeiro de 2027",
+              "EUA: sexta-feira, 25 de dezembro de 2026 (só referência)",
+              "A @Boxreport informou em 22/12/2026 um orçamento estimado em US$ 150 milhões (via Deadline) (https://x.com/boxreport/status/2135472276585816313)"
+            ]
+          },
+          "aluguel_compra": {
+            "emoji": "🛒",
+            "rotulo": "Aluguel e compra",
+            "valor": "sem data no Brasil",
+            "notas": [
+              "Data de aluguel e compra ainda não anunciada"
+            ],
+            "linhas": []
+          },
+          "streaming": {
+            "emoji": "📺",
+            "rotulo": "Streaming",
+            "valor": "sem data no Brasil",
+            "notas": [
+              "Plataforma e data de streaming no Brasil ainda não anunciadas"
+            ],
+            "linhas": []
+          },
+          "campos_novos": [
+            "titulo",
+            "titulo_original",
+            "ano",
+            "tipo_lancamento",
+            "cinema_brasil",
+            "aluguel_compra",
+            "streaming"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-23T00:00-03:00"
         },
         {
           "titulo": "OPERATION NIGHTFALL",

@@ -2891,6 +2891,48 @@
     }
    },
    "assinatura": "novidade-filme-v1"
+  },
+  "filmes|Jumanji: Open World|2027": {
+   "hash": "5f25868633e0c8d7",
+   "desde": "2026-12-22T17:40-03:00",
+   "campos": {
+    "titulo": {
+     "hash": "9b432e0cc6b857d5",
+     "desde": "2026-12-22T17:40-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "titulo_original": {
+     "hash": "e392c4e26f3a23b3",
+     "desde": "2026-12-22T17:40-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "ano": {
+     "hash": "a91b2ee6e16204bd",
+     "desde": "2026-12-22T17:40-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "tipo_lancamento": {
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-12-22T17:40-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "cinema_brasil": {
+     "hash": "895cdd997f5f301a",
+     "desde": "2026-12-22T17:40-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "aluguel_compra": {
+     "hash": "11ded836a3164ed4",
+     "desde": "2026-12-22T17:40-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "streaming": {
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-12-22T17:40-03:00",
+     "assinatura": "novidade-filme-v1"
+    }
+   },
+   "assinatura": "novidade-filme-v1"
   }
  }
 }
