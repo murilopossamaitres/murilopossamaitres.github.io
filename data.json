@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — domingo, 20 de dezembro de 2026",
-  "atualizado_em": "2026-12-22T07:08-03:00",
+  "atualizado_em": "2026-12-22T13:26-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -546,15 +546,15 @@
           "nome_original": null,
           "status": "🟢",
           "progresso": {
-            "texto": "21/24",
-            "vistos": 21,
+            "texto": "22/24",
+            "vistos": 22,
             "total": 24
           },
           "proximo": {
-            "texto": "1x22 - The Flames of War Erupt / As Chamas da Guerra Se Acendem",
-            "codigo": "1x22",
-            "titulo_en": "The Flames of War Erupt",
-            "titulo_pt": "As Chamas da Guerra Se Acendem",
+            "texto": "1x23 - The Dancer of Arzawa / A Dançarina de Arzaua",
+            "codigo": "1x23",
+            "titulo_en": "The Dancer of Arzawa",
+            "titulo_pt": "A Dançarina de Arzaua",
             "rotulo": "próximo",
             "duracao": "30 min"
           },
