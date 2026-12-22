@@ -1,47 +1,11 @@
 {
   "titulo": "📺 Séries — domingo, 20 de dezembro de 2026",
-  "atualizado_em": "2026-12-22T05:53-03:00",
+  "atualizado_em": "2026-12-22T07:08-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
       "emoji": "🎬",
-      "itens": [
-        {
-          "nome": "Only Murders in the Building",
-          "nome_original": null,
-          "episodios": "6x05",
-          "progresso": {
-            "texto": "0/5",
-            "vistos": 0,
-            "total": 5
-          },
-          "brasil": "Disney+, hoje",
-          "notas": [],
-          "proximo": {
-            "codigo": "6x05",
-            "titulo_en": "Forced Perspective",
-            "titulo_pt": "Perspectiva Forçada",
-            "rotulo": "hoje",
-            "texto": "6x05 - Forced Perspective / Perspectiva Forçada"
-          },
-          "ep_titulos": {
-            "6x05": {
-              "en": "Forced Perspective",
-              "pt": "Perspectiva Forçada"
-            }
-          },
-          "campos_novos": [
-            "nome",
-            "nome_original",
-            "episodios",
-            "brasil",
-            "proximo",
-            "ep_titulos"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-23T05:48-03:00"
-        }
-      ]
+      "itens": []
     },
     "novidades": {
       "titulo": "Novidades de streaming no Brasil",
