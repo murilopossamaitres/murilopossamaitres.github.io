@@ -223,40 +223,6 @@
     }
    }
   },
-  "ativas_atrasadas|Avatar: Os Sete Refúgios": {
-   "hash": "03f3a6ebd519e798",
-   "desde": "2026-12-14T21:05-03:00",
-   "campos": {
-    "nome": {
-     "hash": "8e3d6bcdb708e1b8",
-     "desde": "2026-10-30T05:35-03:00"
-    },
-    "nome_original": {
-     "hash": "f908addd5a6253f0",
-     "desde": "2026-10-30T05:35-03:00"
-    },
-    "status": {
-     "hash": "052c04d5c6954d95",
-     "desde": "2026-10-30T05:35-03:00"
-    },
-    "progresso": {
-     "hash": "5fbca82dd8457ece",
-     "desde": "2026-12-14T21:05-03:00"
-    },
-    "proximo": {
-     "hash": "89a9208d09547227",
-     "desde": "2026-12-14T21:05-03:00"
-    },
-    "brasil": {
-     "hash": "4af60a34e2ce7f14",
-     "desde": "2026-10-31T05:49-03:00"
-    },
-    "notas:Nomes em português dos episódios 1x01 a 1x13 conferidos no Apple TV BR (canal Paramount+) em 08/12/2026": {
-     "hash": "1",
-     "desde": "2026-12-08T18:51-03:00"
-    }
-   }
-  },
   "ativas_atrasadas|Doc": {
    "hash": "fe0eb1480c2508c5",
    "desde": "2026-11-17T05:41-03:00",
@@ -1466,8 +1432,8 @@
    }
   },
   "finalizadas_atrasadas|Blade Runner 2099": {
-   "hash": "1f3da294ebf7f82b",
-   "desde": "2026-12-21T20:58-03:00",
+   "hash": "69c1a3d9489e2922",
+   "desde": "2026-12-21T23:19-03:00",
    "campos": {
     "nome": {
      "hash": "f1fc506e92f79258",
@@ -1482,8 +1448,8 @@
      "desde": "2026-11-25T21:40-03:00"
     },
     "proximo": {
-     "hash": "4594649605a646ae",
-     "desde": "2026-12-21T20:58-03:00"
+     "hash": "1b53f59c05225300",
+     "desde": "2026-12-21T23:19-03:00"
     },
     "brasil": {
      "hash": "7099730536371eab",
