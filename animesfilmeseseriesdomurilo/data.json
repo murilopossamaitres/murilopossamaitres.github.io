@@ -1,11 +1,47 @@
 {
   "titulo": "📺 Séries — domingo, 20 de dezembro de 2026",
-  "atualizado_em": "2026-12-21T23:19-03:00",
+  "atualizado_em": "2026-12-22T05:48-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
       "emoji": "🎬",
-      "itens": []
+      "itens": [
+        {
+          "nome": "Only Murders in the Building",
+          "nome_original": null,
+          "episodios": "6x05",
+          "progresso": {
+            "texto": "0/1",
+            "vistos": 0,
+            "total": 1
+          },
+          "brasil": "Disney+, hoje",
+          "notas": [],
+          "proximo": {
+            "codigo": "6x05",
+            "titulo_en": "Forced Perspective",
+            "titulo_pt": "Perspectiva Forçada",
+            "rotulo": "hoje",
+            "texto": "6x05 - Forced Perspective / Perspectiva Forçada"
+          },
+          "ep_titulos": {
+            "6x05": {
+              "en": "Forced Perspective",
+              "pt": "Perspectiva Forçada"
+            }
+          },
+          "campos_novos": [
+            "nome",
+            "nome_original",
+            "episodios",
+            "brasil",
+            "proximo",
+            "ep_titulos"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-23T05:48-03:00"
+        }
+      ]
     },
     "novidades": {
       "titulo": "Novidades de streaming no Brasil",
@@ -227,10 +263,10 @@
             "total": 148
           },
           "proximo": {
-            "texto": "5x05 - Peer Pressure / Pressão do Grupo",
+            "texto": "5x05 - Peer Pressure / Pressão dos Colegas",
             "codigo": "5x05",
             "titulo_en": "Peer Pressure",
-            "titulo_pt": "Pressão do Grupo",
+            "titulo_pt": "Pressão dos Colegas",
             "rotulo": "próximo",
             "duracao": "60 min"
           },

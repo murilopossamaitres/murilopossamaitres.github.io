@@ -172,8 +172,8 @@
    }
   },
   "ativas_atrasadas|9-1-1": {
-   "hash": "ff981eb4d085042d",
-   "desde": "2026-11-20T05:45-03:00",
+   "hash": "29cf5116daebc764",
+   "desde": "2026-12-22T05:48-03:00",
    "campos": {
     "nome": {
      "hash": "06a302f793ecff5d",
@@ -188,8 +188,8 @@
      "desde": "2026-10-22T08:00-03:00"
     },
     "proximo": {
-     "hash": "d2951981cea9edbc",
-     "desde": "2026-11-07T05:44-03:00"
+     "hash": "1cdb4c7d95ad5151",
+     "desde": "2026-12-22T05:48-03:00"
     },
     "brasil": {
      "hash": "7aa3e0f790bd0f51",
@@ -2094,124 +2094,6 @@
    },
    "assinatura": "novidade-filme-v1"
   },
-  "lancamentos|Only Murders in the Building|6x03": {
-   "hash": "2eacb3804d41809b",
-   "desde": "2026-12-15T05:37-03:00",
-   "campos": {
-    "nome": {
-     "hash": "155ebfa932e4c098",
-     "desde": "2026-12-15T00:27-03:00"
-    },
-    "nome_original": {
-     "hash": "2be88ca4242c76e8",
-     "desde": "2026-12-15T00:27-03:00"
-    },
-    "episodios": {
-     "hash": "e7f9703eeb433b69",
-     "desde": "2026-12-15T00:27-03:00"
-    },
-    "progresso": {
-     "hash": "2be88ca4242c76e8",
-     "desde": "2026-12-15T00:27-03:00"
-    },
-    "brasil": {
-     "hash": "648a1c1e225a1a91",
-     "desde": "2026-12-15T00:27-03:00"
-    },
-    "proximo": {
-     "hash": "13d2b9485a6170f4",
-     "desde": "2026-12-15T05:36-03:00"
-    },
-    "ep_titulos": {
-     "hash": "41748a1c005c1a66",
-     "desde": "2026-12-15T05:36-03:00"
-    },
-    "duracao": {
-     "hash": "8e04d3fd6a95e7d7",
-     "desde": "2026-12-15T05:37-03:00"
-    }
-   }
-  },
-  "lancamentos|Only Murders in the Building|6x04": {
-   "hash": "a6f574b81292e30e",
-   "desde": "2026-12-15T05:37-03:00",
-   "campos": {
-    "nome": {
-     "hash": "155ebfa932e4c098",
-     "desde": "2026-12-15T00:27-03:00"
-    },
-    "nome_original": {
-     "hash": "2be88ca4242c76e8",
-     "desde": "2026-12-15T00:27-03:00"
-    },
-    "episodios": {
-     "hash": "3628a8e0e3f808ae",
-     "desde": "2026-12-15T00:27-03:00"
-    },
-    "progresso": {
-     "hash": "2be88ca4242c76e8",
-     "desde": "2026-12-15T00:27-03:00"
-    },
-    "brasil": {
-     "hash": "648a1c1e225a1a91",
-     "desde": "2026-12-15T00:27-03:00"
-    },
-    "proximo": {
-     "hash": "edeadef1591e1aaf",
-     "desde": "2026-12-15T05:36-03:00"
-    },
-    "ep_titulos": {
-     "hash": "08c32651baa488ff",
-     "desde": "2026-12-15T05:36-03:00"
-    },
-    "duracao": {
-     "hash": "c9c9e4addca7528a",
-     "desde": "2026-12-15T05:37-03:00"
-    }
-   }
-  },
-  "lancamentos|Red River|1x24": {
-   "hash": "d5bf0fbacdd8508a",
-   "desde": "2026-12-15T05:36-03:00",
-   "campos": {
-    "nome": {
-     "hash": "5c176d96f17747d7",
-     "desde": "2026-12-15T00:27-03:00"
-    },
-    "nome_original": {
-     "hash": "2be88ca4242c76e8",
-     "desde": "2026-12-15T00:27-03:00"
-    },
-    "episodios": {
-     "hash": "c01cbb6e5df79597",
-     "desde": "2026-12-15T00:27-03:00"
-    },
-    "progresso": {
-     "hash": "cc277d173679686c",
-     "desde": "2026-12-15T00:27-03:00"
-    },
-    "brasil": {
-     "hash": "95fc2cde49e5de6d",
-     "desde": "2026-12-15T00:27-03:00"
-    },
-    "proximo": {
-     "hash": "189fa33315d97681",
-     "desde": "2026-12-15T00:27-03:00"
-    },
-    "ep_titulos": {
-     "hash": "8abe23c8b08d2bc3",
-     "desde": "2026-12-15T05:36-03:00"
-    },
-    "duracao": {
-     "hash": "d1e3ca772a8f8a49",
-     "desde": "2026-12-15T00:27-03:00"
-    },
-    "notas:Final da temporada": {
-     "hash": "1",
-     "desde": "2026-12-15T00:27-03:00"
-    }
-   }
-  },
   "novidades_sem_data|Digimon Crest Azul": {
    "hash": "ec8b3c8c78ba6557",
    "desde": "2026-12-15T12:15-03:00",
@@ -2935,6 +2817,36 @@
     "notas:Final da temporada": {
      "hash": "1",
      "desde": "2026-12-20T05:54-03:00"
+    }
+   }
+  },
+  "lancamentos|Only Murders in the Building|6x05": {
+   "hash": "c3994e465bef75cf",
+   "desde": "2026-12-22T05:48-03:00",
+   "campos": {
+    "nome": {
+     "hash": "155ebfa932e4c098",
+     "desde": "2026-12-22T05:48-03:00"
+    },
+    "nome_original": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-22T05:48-03:00"
+    },
+    "episodios": {
+     "hash": "bf5c199efbeb89e3",
+     "desde": "2026-12-22T05:48-03:00"
+    },
+    "brasil": {
+     "hash": "648a1c1e225a1a91",
+     "desde": "2026-12-22T05:48-03:00"
+    },
+    "proximo": {
+     "hash": "5a73eba555cd5efe",
+     "desde": "2026-12-22T05:48-03:00"
+    },
+    "ep_titulos": {
+     "hash": "6394bbad8c053064",
+     "desde": "2026-12-22T05:48-03:00"
     }
    }
   }
