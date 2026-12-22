@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — domingo, 20 de dezembro de 2026",
-  "atualizado_em": "2026-12-22T13:27-03:00",
+  "atualizado_em": "2026-12-22T14:22-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -1276,6 +1276,55 @@
             ],
             "linhas": []
           }
+        },
+        {
+          "titulo": "A Lenda de Zelda",
+          "titulo_original": "The Legend of Zelda",
+          "ano": "2027",
+          "tipo_lancamento": {
+            "emoji": "🏷️",
+            "rotulo": "Tipo de lançamento",
+            "valor": "cinema, depois aluguel/compra e streaming (live-action da Nintendo; no Brasil, distribuição Sony Pictures, segundo a Ingresso.com; direção de Wes Ball)",
+            "notas": []
+          },
+          "cinema_brasil": {
+            "emoji": "🎟️",
+            "rotulo": "Cinema no Brasil",
+            "valor": "quinta-feira, 29 de abril de 2027 (Ingresso.com, distribuidor Sony Pictures)",
+            "notas": [
+              "Título oficial no Brasil: A Lenda de Zelda (Ingresso.com)",
+              "O @poptime divulgou em 22/12/2026 o primeiro trailer do live-action e informou estreia em 30 de abril de 2027, sem dizer o país (https://x.com/poptime/status/2135378992098369708)"
+            ]
+          },
+          "aluguel_compra": {
+            "emoji": "🛒",
+            "rotulo": "Aluguel e compra",
+            "valor": "sem data no Brasil",
+            "notas": [
+              "Data de aluguel e compra ainda não anunciada"
+            ],
+            "linhas": []
+          },
+          "streaming": {
+            "emoji": "📺",
+            "rotulo": "Streaming",
+            "valor": "sem data no Brasil",
+            "notas": [
+              "Plataforma e data de streaming no Brasil ainda não anunciadas"
+            ],
+            "linhas": []
+          },
+          "campos_novos": [
+            "titulo",
+            "titulo_original",
+            "ano",
+            "tipo_lancamento",
+            "cinema_brasil",
+            "aluguel_compra",
+            "streaming"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-23T00:00-03:00"
         },
         {
           "titulo": "Homem-Aranha: Além do Aranhaverso",

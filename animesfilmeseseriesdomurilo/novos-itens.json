@@ -2849,6 +2849,48 @@
      "desde": "2026-12-22T05:48-03:00"
     }
    }
+  },
+  "filmes|The Legend of Zelda|2027": {
+   "hash": "ce0e9d4932ec549e",
+   "desde": "2026-12-22T14:22-03:00",
+   "campos": {
+    "titulo": {
+     "hash": "3223887acc2ca72f",
+     "desde": "2026-12-22T14:22-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "titulo_original": {
+     "hash": "5c046bad2d682b2c",
+     "desde": "2026-12-22T14:22-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "ano": {
+     "hash": "a91b2ee6e16204bd",
+     "desde": "2026-12-22T14:22-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "tipo_lancamento": {
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-12-22T14:22-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "cinema_brasil": {
+     "hash": "1edb834472b93073",
+     "desde": "2026-12-22T14:22-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "aluguel_compra": {
+     "hash": "11ded836a3164ed4",
+     "desde": "2026-12-22T14:22-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "streaming": {
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-12-22T14:22-03:00",
+     "assinatura": "novidade-filme-v1"
+    }
+   },
+   "assinatura": "novidade-filme-v1"
   }
  }
 }
