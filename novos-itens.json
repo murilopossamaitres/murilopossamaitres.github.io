@@ -1103,40 +1103,6 @@
     }
    }
   },
-  "ativas_atrasadas|De Mal a Pior": {
-   "hash": "c9abcc5f13e9d206",
-   "desde": "2026-12-15T20:57-03:00",
-   "campos": {
-    "nome": {
-     "hash": "9885c30824cd9d6d",
-     "desde": "2026-11-06T05:47-03:00"
-    },
-    "nome_original": {
-     "hash": "3ba4e243bafe3c41",
-     "desde": "2026-11-06T05:47-03:00"
-    },
-    "status": {
-     "hash": "052c04d5c6954d95",
-     "desde": "2026-11-06T05:47-03:00"
-    },
-    "progresso": {
-     "hash": "cfa4b42b4d7cde69",
-     "desde": "2026-12-15T20:57-03:00"
-    },
-    "proximo": {
-     "hash": "af4aa3ed32ecf53e",
-     "desde": "2026-12-15T20:57-03:00"
-    },
-    "brasil": {
-     "hash": "944bf256a1142ed1",
-     "desde": "2026-11-09T05:43-03:00"
-    },
-    "notas:Título oficial no Brasil: \"De Mal a Pior\"": {
-     "hash": "1",
-     "desde": "2026-11-06T05:47-03:00"
-    }
-   }
-  },
   "finalizadas_atrasadas|Dance in the Vampire Bund": {
    "hash": "482e7813412180fe",
    "desde": "2026-11-16T05:40-03:00",
@@ -1432,8 +1398,8 @@
    }
   },
   "finalizadas_atrasadas|Blade Runner 2099": {
-   "hash": "69c1a3d9489e2922",
-   "desde": "2026-12-21T23:19-03:00",
+   "hash": "3f1d633f516c2d24",
+   "desde": "2026-12-22T21:33-03:00",
    "campos": {
     "nome": {
      "hash": "f1fc506e92f79258",
@@ -1448,8 +1414,8 @@
      "desde": "2026-11-25T21:40-03:00"
     },
     "proximo": {
-     "hash": "1b53f59c05225300",
-     "desde": "2026-12-21T23:19-03:00"
+     "hash": "6eec3114a7c10548",
+     "desde": "2026-12-22T21:33-03:00"
     },
     "brasil": {
      "hash": "7099730536371eab",
