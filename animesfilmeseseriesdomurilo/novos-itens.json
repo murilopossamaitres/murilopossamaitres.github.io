@@ -2168,44 +2168,6 @@
    },
    "assinatura": "novidade-filme-v1"
   },
-  "lancamentos|The Exiled Heavy Knight Knows How to Game the System|1x25": {
-   "hash": "c62491ac20a3d52b",
-   "desde": "2026-12-17T05:42-03:00",
-   "campos": {
-    "nome": {
-     "hash": "1fc0a708f3a19c4c",
-     "desde": "2026-12-17T05:42-03:00"
-    },
-    "nome_original": {
-     "hash": "2be88ca4242c76e8",
-     "desde": "2026-12-17T05:42-03:00"
-    },
-    "episodios": {
-     "hash": "be00989969eb3f79",
-     "desde": "2026-12-17T05:42-03:00"
-    },
-    "progresso": {
-     "hash": "0a2bf0801e76adeb",
-     "desde": "2026-12-17T05:42-03:00"
-    },
-    "brasil": {
-     "hash": "95fc2cde49e5de6d",
-     "desde": "2026-12-17T05:42-03:00"
-    },
-    "proximo": {
-     "hash": "28f99d022c03fba1",
-     "desde": "2026-12-17T05:42-03:00"
-    },
-    "ep_titulos": {
-     "hash": "c8469d4d92bf87f6",
-     "desde": "2026-12-17T05:42-03:00"
-    },
-    "duracao": {
-     "hash": "d1e3ca772a8f8a49",
-     "desde": "2026-12-17T05:42-03:00"
-    }
-   }
-  },
   "novidades|The Assassin|T2": {
    "hash": "7faf33ff0349c4fb",
    "desde": "2026-12-23T23:04-03:00",
@@ -3085,6 +3047,78 @@
     "notas:T1 completa vista (8 de 8). O 2x01 \"Busca Emocionante\" (nome oficial no Disney+ BR) saiu na quarta-feira, 23 de dezembro de 2026.": {
      "hash": "1",
      "desde": "2026-12-23T22:27-03:00"
+    }
+   }
+  },
+  "lancamentos|Line of Fire|1x07": {
+   "hash": "db48a0740b1b4f7e",
+   "desde": "2026-12-24T05:52-03:00",
+   "campos": {
+    "nome": {
+     "hash": "a763e14e758f7822",
+     "desde": "2026-12-24T05:50-03:00"
+    },
+    "nome_original": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-24T05:50-03:00"
+    },
+    "episodios": {
+     "hash": "0ffce4218a9dfa41",
+     "desde": "2026-12-24T05:50-03:00"
+    },
+    "brasil": {
+     "hash": "c377fa456f2dcf5b",
+     "desde": "2026-12-24T05:50-03:00"
+    },
+    "proximo": {
+     "hash": "00c131a0609c0252",
+     "desde": "2026-12-24T05:50-03:00"
+    },
+    "ep_titulos": {
+     "hash": "8a21b4557c230ee1",
+     "desde": "2026-12-24T05:52-03:00"
+    },
+    "duracao": {
+     "hash": "465d9e1d17ada73d",
+     "desde": "2026-12-24T05:50-03:00"
+    }
+   }
+  },
+  "lancamentos|The Exiled Heavy Knight Knows How to Game the System|1x26": {
+   "hash": "7169868a8324769b",
+   "desde": "2026-12-24T05:52-03:00",
+   "campos": {
+    "nome": {
+     "hash": "1fc0a708f3a19c4c",
+     "desde": "2026-12-24T05:50-03:00"
+    },
+    "nome_original": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-24T05:50-03:00"
+    },
+    "episodios": {
+     "hash": "ba18f79cd0843b93",
+     "desde": "2026-12-24T05:50-03:00"
+    },
+    "brasil": {
+     "hash": "95fc2cde49e5de6d",
+     "desde": "2026-12-24T05:50-03:00"
+    },
+    "proximo": {
+     "hash": "28f99d022c03fba1",
+     "desde": "2026-12-24T05:50-03:00"
+    },
+    "ep_titulos": {
+     "hash": "ba408aea03485df2",
+     "desde": "2026-12-24T05:52-03:00"
+    },
+    "duracao": {
+     "hash": "d1e3ca772a8f8a49",
+     "desde": "2026-12-24T05:50-03:00"
+    },
+    "notas:Final da temporada": {
+     "hash": "1",
+     "desde": "2026-12-24T05:50-03:00"
     }
    }
   }

@@ -1,127 +1,89 @@
 {
   "titulo": "📺 Séries — domingo, 20 de dezembro de 2026",
-  "atualizado_em": "2026-12-23T23:04-03:00",
+  "atualizado_em": "2026-12-24T05:52-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
       "emoji": "🎬",
       "itens": [
         {
-          "nome": "12 12 12",
+          "nome": "Line of Fire",
           "nome_original": null,
-          "episodios": "1x08",
+          "episodios": "1x07",
           "progresso": {
-            "texto": "3/8",
+            "texto": "3/7",
             "vistos": 3,
-            "total": 8
+            "total": 7
           },
-          "brasil": "Apple TV, hoje",
-          "notas": [
-            "Final da temporada"
-          ],
-          "proximo": {
-            "texto": "1x04 - That's How You Make a Boy Baby / É Assim Que Se Faz um Menino.",
-            "codigo": "1x04",
-            "titulo_en": "That's How You Make a Boy Baby",
-            "titulo_pt": "É Assim Que Se Faz um Menino.",
-            "rotulo": "próximo",
-            "duracao": "48 min"
-          },
-          "ep_titulos": {
-            "1x08": {
-              "en": "The Banks Must Pay",
-              "pt": "Os Bancos Devem Pagar"
-            }
-          },
-          "duracao": "48 min",
-          "campos_novos": [
-            "nome",
-            "nome_original",
-            "episodios",
-            "brasil",
-            "proximo",
-            "ep_titulos",
-            "duracao",
-            "notas:Final da temporada"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-24T05:47-03:00"
-        },
-        {
-          "nome": "Noturno",
-          "nome_original": "Nocturne",
-          "episodios": "1x10",
-          "progresso": {
-            "texto": "5/10",
-            "vistos": 5,
-            "total": 10
-          },
-          "brasil": "Apple TV, hoje",
-          "notas": [
-            "Final da temporada"
-          ],
-          "proximo": {
-            "texto": "1x06 - Only Connect / Conexões",
-            "codigo": "1x06",
-            "titulo_en": "Only Connect",
-            "titulo_pt": "Conexões",
-            "rotulo": "próximo",
-            "duracao": "45 min"
-          },
-          "ep_titulos": {
-            "1x10": {
-              "en": "No Good Deed",
-              "pt": "Sem Boa Intenção"
-            }
-          },
-          "duracao": "45 min",
-          "campos_novos": [
-            "nome",
-            "nome_original",
-            "episodios",
-            "brasil",
-            "proximo",
-            "ep_titulos",
-            "duracao",
-            "notas:Final da temporada"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-24T05:47-03:00"
-        },
-        {
-          "nome": "Disney Twisted-Wonderland: A Série",
-          "nome_original": null,
-          "episodios": "2x01",
-          "progresso": {
-            "texto": "8/9",
-            "vistos": 8,
-            "total": 9
-          },
-          "brasil": "Disney+, hoje",
+          "brasil": "HBO Max, hoje",
           "notas": [],
           "proximo": {
-            "texto": "2x01 - A Thrilling Pursuit / Busca Emocionante",
-            "codigo": "2x01",
-            "titulo_en": "A Thrilling Pursuit",
-            "titulo_pt": "Busca Emocionante",
-            "rotulo": "próximo"
+            "texto": "1x04 - Paper Trail",
+            "codigo": "1x04",
+            "titulo_en": "Paper Trail",
+            "titulo_pt": "Paper Trail",
+            "rotulo": "próximo",
+            "duracao": "60 min"
           },
           "ep_titulos": {
-            "2x01": {
-              "en": "A Thrilling Pursuit",
-              "pt": "Busca Emocionante"
+            "1x07": {
+              "en": "Guest List",
+              "pt": "Guest List"
             }
           },
+          "duracao": "60 min",
           "campos_novos": [
             "nome",
             "nome_original",
             "episodios",
             "brasil",
             "proximo",
-            "ep_titulos"
+            "ep_titulos",
+            "duracao"
           ],
           "novo": true,
-          "novo_ate": "2026-12-24T05:47-03:00"
+          "novo_ate": "2026-12-25T05:52-03:00"
+        },
+        {
+          "nome": "The Exiled Heavy Knight Knows How to Game the System",
+          "nome_original": null,
+          "episodios": "1x26",
+          "progresso": {
+            "texto": "22/26",
+            "vistos": 22,
+            "total": 26
+          },
+          "brasil": "Crunchyroll, hoje",
+          "notas": [
+            "Final da temporada"
+          ],
+          "proximo": {
+            "texto": "1x23 - Three-armed God of Death / Deus da Morte de Três Braços",
+            "codigo": "1x23",
+            "titulo_en": "Three-armed God of Death",
+            "titulo_pt": "Deus da Morte de Três Braços",
+            "rotulo": "próximo",
+            "duracao": "30 min"
+          },
+          "ep_titulos": {
+            "1x26": {
+              "en": "Elymas the Reincarnated Heavy Knight",
+              "pt": null
+            }
+          },
+          "duracao": "30 min",
+          "campos_novos": [
+            "nome",
+            "nome_original",
+            "episodios",
+            "brasil",
+            "proximo",
+            "ep_titulos",
+            "duracao",
+            "notas:Final da temporada"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-25T05:52-03:00"
         }
       ]
     },
@@ -129,18 +91,6 @@
       "titulo": "Novidades de streaming no Brasil",
       "emoji": "🆕",
       "itens": [
-        {
-          "selo": "",
-          "data": "23/12",
-          "dia_semana": "qua",
-          "nome": "Disney Twisted-Wonderland: A Série",
-          "temporada": "T2",
-          "info": "Disney+, 8 episódios (semanal, às quartas; \"O Episódio de Savanaclaw\")",
-          "como_estreia": "1 na estreia, depois semanal (8 episódios)",
-          "texto": "23/12 (qua) - Disney Twisted-Wonderland: A Série - T2 - Disney+, 8 episódios (semanal, às quartas; \"O Episódio de Savanaclaw\")",
-          "novo": true,
-          "novo_ate": "2026-12-24T00:00-03:00"
-        },
         {
           "selo": "🆕",
           "data": "25/12",
@@ -701,9 +651,9 @@
           "nome_original": null,
           "status": "🟢",
           "progresso": {
-            "texto": "22/25",
+            "texto": "22/26",
             "vistos": 22,
-            "total": 25
+            "total": 26
           },
           "proximo": {
             "texto": "1x23 - Three-armed God of Death / Deus da Morte de Três Braços",
@@ -870,17 +820,7 @@
           "brasil": "Disney+ (T2 \"O Episódio de Savanaclaw\": 2x01 no ar desde quarta-feira, 23 de dezembro de 2026; 8 episódios semanais às quartas, até 2x08 em 10/02/2027)",
           "notas": [
             "T1 completa vista (8 de 8). O 2x01 \"Busca Emocionante\" (nome oficial no Disney+ BR) saiu na quarta-feira, 23 de dezembro de 2026."
-          ],
-          "campos_novos": [
-            "nome",
-            "nome_original",
-            "status",
-            "proximo",
-            "brasil",
-            "notas:T1 completa vista (8 de 8). O 2x01 \"Busca Emocionante\" (nome oficial no Disney+ BR) saiu na quarta-feira, 23 de dezembro de 2026."
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-24T22:27-03:00"
+          ]
         }
       ]
     },
