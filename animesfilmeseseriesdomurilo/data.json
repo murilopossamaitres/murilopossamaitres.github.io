@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — domingo, 20 de dezembro de 2026",
-  "atualizado_em": "2026-12-23T05:48-03:00",
+  "atualizado_em": "2026-12-23T22:27-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -84,6 +84,41 @@
             "ep_titulos",
             "duracao",
             "notas:Final da temporada"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-24T05:47-03:00"
+        },
+        {
+          "nome": "Disney Twisted-Wonderland: A Série",
+          "nome_original": null,
+          "episodios": "2x01",
+          "progresso": {
+            "texto": "8/9",
+            "vistos": 8,
+            "total": 9
+          },
+          "brasil": "Disney+, hoje",
+          "notas": [],
+          "proximo": {
+            "texto": "2x01 - A Thrilling Pursuit / Busca Emocionante",
+            "codigo": "2x01",
+            "titulo_en": "A Thrilling Pursuit",
+            "titulo_pt": "Busca Emocionante",
+            "rotulo": "próximo"
+          },
+          "ep_titulos": {
+            "2x01": {
+              "en": "A Thrilling Pursuit",
+              "pt": "Busca Emocionante"
+            }
+          },
+          "campos_novos": [
+            "nome",
+            "nome_original",
+            "episodios",
+            "brasil",
+            "proximo",
+            "ep_titulos"
           ],
           "novo": true,
           "novo_ate": "2026-12-24T05:47-03:00"
@@ -802,6 +837,37 @@
             "Título oficial no Brasil: \"Diários de Armário: Coven Academy\". Spin-off em curtas verticais (2 a 3 minutos) de Coven Academy (série separada da de 21 episódios). No Disney+ Brasil os episódios se chamam \"O Feitiço\", \"Espelho, Espelho Meu\", \"Dezesseis Desejos\" e \"O Limiar\". 1x01 a 1x04 vistos em 13/11/2026 (Banco de Séries serieid 47454)",
             "Em 24/11/2026 o Banco de Séries tirou o 1x05 e o 1x06 da contagem (passou de 4/6 para 4/4, como no Bingebase, onde eles aparecem como \"Delete Me\"); o Bingers ainda mostra o 1x05 como próximo. Sem data e sem nome divulgados; a série foi renovada"
           ]
+        },
+        {
+          "nome": "Disney Twisted-Wonderland: A Série",
+          "nome_original": null,
+          "status": "🟢",
+          "progresso": {
+            "texto": "8/9",
+            "vistos": 8,
+            "total": 9
+          },
+          "proximo": {
+            "texto": "2x01 - A Thrilling Pursuit / Busca Emocionante",
+            "codigo": "2x01",
+            "titulo_en": "A Thrilling Pursuit",
+            "titulo_pt": "Busca Emocionante",
+            "rotulo": "próximo"
+          },
+          "brasil": "Disney+ (T2 \"O Episódio de Savanaclaw\": 2x01 no ar desde quarta-feira, 23 de dezembro de 2026; 8 episódios semanais às quartas, até 2x08 em 10/02/2027)",
+          "notas": [
+            "T1 completa vista (8 de 8). O 2x01 \"Busca Emocionante\" (nome oficial no Disney+ BR) saiu na quarta-feira, 23 de dezembro de 2026."
+          ],
+          "campos_novos": [
+            "nome",
+            "nome_original",
+            "status",
+            "proximo",
+            "brasil",
+            "notas:T1 completa vista (8 de 8). O 2x01 \"Busca Emocionante\" (nome oficial no Disney+ BR) saiu na quarta-feira, 23 de dezembro de 2026."
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-24T22:27-03:00"
         }
       ]
     },

@@ -2975,6 +2975,66 @@
      "desde": "2026-12-23T05:47-03:00"
     }
    }
+  },
+  "lancamentos|Disney Twisted-Wonderland: A Série|2x01": {
+   "hash": "22d6edbc647013a3",
+   "desde": "2026-12-23T05:47-03:00",
+   "campos": {
+    "nome": {
+     "hash": "e1dde41bc0ab5733",
+     "desde": "2026-12-23T05:47-03:00"
+    },
+    "nome_original": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-23T05:47-03:00"
+    },
+    "episodios": {
+     "hash": "07ec5038b8f11489",
+     "desde": "2026-12-23T05:47-03:00"
+    },
+    "brasil": {
+     "hash": "648a1c1e225a1a91",
+     "desde": "2026-12-23T05:47-03:00"
+    },
+    "proximo": {
+     "hash": "58360e11905f0807",
+     "desde": "2026-12-23T05:47-03:00"
+    },
+    "ep_titulos": {
+     "hash": "a619c6419b5583d1",
+     "desde": "2026-12-23T05:47-03:00"
+    }
+   }
+  },
+  "episodio_recente|Disney Twisted-Wonderland: A Série": {
+   "hash": "40346f87a1ecb26a",
+   "desde": "2026-12-23T22:27-03:00",
+   "campos": {
+    "nome": {
+     "hash": "e1dde41bc0ab5733",
+     "desde": "2026-12-23T22:27-03:00"
+    },
+    "nome_original": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-23T22:27-03:00"
+    },
+    "status": {
+     "hash": "6045bfc7dbf0dcb4",
+     "desde": "2026-12-23T22:27-03:00"
+    },
+    "proximo": {
+     "hash": "58360e11905f0807",
+     "desde": "2026-12-23T22:27-03:00"
+    },
+    "brasil": {
+     "hash": "215603968f7312bb",
+     "desde": "2026-12-23T22:27-03:00"
+    },
+    "notas:T1 completa vista (8 de 8). O 2x01 \"Busca Emocionante\" (nome oficial no Disney+ BR) saiu na quarta-feira, 23 de dezembro de 2026.": {
+     "hash": "1",
+     "desde": "2026-12-23T22:27-03:00"
+    }
+   }
   }
  }
 }
