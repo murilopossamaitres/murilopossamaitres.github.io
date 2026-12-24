@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — domingo, 20 de dezembro de 2026",
-  "atualizado_em": "2026-12-23T22:53-03:00",
+  "atualizado_em": "2026-12-23T23:04-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -136,6 +136,7 @@
           "nome": "Disney Twisted-Wonderland: A Série",
           "temporada": "T2",
           "info": "Disney+, 8 episódios (semanal, às quartas; \"O Episódio de Savanaclaw\")",
+          "como_estreia": "1 na estreia, depois semanal (8 episódios)",
           "texto": "23/12 (qua) - Disney Twisted-Wonderland: A Série - T2 - Disney+, 8 episódios (semanal, às quartas; \"O Episódio de Savanaclaw\")",
           "novo": true,
           "novo_ate": "2026-12-24T00:00-03:00"
@@ -147,6 +148,7 @@
           "nome": "Harry Potter e a Pedra Filosofal",
           "temporada": "T1",
           "info": "HBO Max, 8 episódios; os episódios 1 e 2 saem juntos às 5h (Horário de Brasília); os demais, aos domingos às 22h, de 3 de janeiro a 7 de fevereiro de 2027 (HBO e HBO Max anunciaram em 01/12/2026; Metrópoles, UOL, O Globo, AdoroCinema)",
+          "como_estreia": "2 na estreia, depois semanal (8 episódios)",
           "texto": "🆕 25/12 (sex) - Harry Potter e a Pedra Filosofal - T1 - HBO Max, 8 episódios; os episódios 1 e 2 saem juntos às 5h (Horário de Brasília); os demais, aos domingos às 22h, de 3 de janeiro a 7 de fevereiro de 2027 (HBO e HBO Max anunciaram em 01/12/2026; Metrópoles, UOL, O Globo, AdoroCinema)"
         },
         {
@@ -156,6 +158,7 @@
           "nome": "Uma Mente Excepcional",
           "temporada": "T3",
           "info": "Disney+, número de episódios não divulgado (semanal; nos EUA estreia na ABC na terça-feira, 5 de janeiro de 2027; anunciado pelo Guia Disney+ Brasil e pelo Info Disney Hulu no X em 20/11)",
+          "como_estreia": "Semanal (episódios na estreia ainda não divulgados)",
           "texto": "🆕 06/01/2027 (qua) - Uma Mente Excepcional - T3 - Disney+, número de episódios não divulgado (semanal; nos EUA estreia na ABC na terça-feira, 5 de janeiro de 2027; anunciado pelo Guia Disney+ Brasil e pelo Info Disney Hulu no X em 20/11)"
         },
         {
@@ -165,6 +168,7 @@
           "nome": "The Pitt",
           "temporada": "T3",
           "info": "HBO Max, número de episódios e formato não divulgados (anunciado pela @HBOMaxBrasil no X em 25/11, às 14h22; o Bingers já aponta o 3x01 nesta data)",
+          "como_estreia": "Semanal, 15 episódios (episódios na estreia ainda não divulgados)",
           "texto": "🆕 07/01/2027 (qui) - The Pitt - T3 - HBO Max, número de episódios e formato não divulgados (anunciado pela @HBOMaxBrasil no X em 25/11, às 14h22; o Bingers já aponta o 3x01 nesta data)"
         },
         {
@@ -174,6 +178,7 @@
           "nome": "Seu Amigão da Vizinhança: Homem-Aranha",
           "temporada": "T2",
           "info": "Disney+, número de episódios e formato não divulgados",
+          "como_estreia": "10 episódios, tudo de uma vez",
           "texto": "13/01/2027 (qua) - Seu Amigão da Vizinhança: Homem-Aranha - T2 - Disney+, número de episódios e formato não divulgados"
         },
         {
@@ -183,6 +188,7 @@
           "nome": "Ahsoka",
           "temporada": "T2",
           "info": "Disney+, horário e formato não divulgados",
+          "como_estreia": "2 na estreia (cadência dos demais ainda não divulgada)",
           "texto": "20/01/2027 (qua) - Ahsoka - T2 - Disney+, horário e formato não divulgados"
         },
         {
@@ -192,6 +198,7 @@
           "nome": "Neuromancer",
           "temporada": "T1",
           "info": "Apple TV, 10 episódios (2 na estreia, depois semanal)",
+          "como_estreia": "2 na estreia, depois semanal (10 episódios)",
           "texto": "22/01/2027 (sex) - Neuromancer - T1 - Apple TV, 10 episódios (2 na estreia, depois semanal)"
         },
         {
@@ -201,6 +208,7 @@
           "nome": "The Assassin",
           "temporada": "T2",
           "info": "Universal+ (App oficial ou Canal no Prime Video), 6 episódios de uma vez, horário não divulgado (o Universal+ revelou com exclusividade ao Omelete em 17/12/2026; Reino Unido e Irlanda: no ar desde sexta-feira, 6 de novembro de 2026, Prime Video)",
+          "como_estreia": "6 episódios, tudo de uma vez",
           "texto": "29/01/2027 (sex) - The Assassin - T2 - Universal+ (App oficial ou Canal no Prime Video), 6 episódios de uma vez, horário não divulgado (o Universal+ revelou com exclusividade ao Omelete em 17/12/2026; Reino Unido e Irlanda: no ar desde sexta-feira, 6 de novembro de 2026, Prime Video)"
         },
         {
@@ -210,6 +218,7 @@
           "nome": "Invencível",
           "temporada": "T5",
           "info": "Prime Video, número de episódios e formato não divulgados (anunciado pelo Prime Video em 19/11, com teaser; mesma data em mais de 240 países, inclusive o Brasil)",
+          "como_estreia": "Formato de lançamento ainda não divulgado",
           "texto": "🆕 17/02/2027 (qua) - Invencível - T5 - Prime Video, número de episódios e formato não divulgados (anunciado pelo Prime Video em 19/11, com teaser; mesma data em mais de 240 países, inclusive o Brasil)"
         },
         {
@@ -219,6 +228,7 @@
           "nome": "O Cavaleiro dos Sete Reinos",
           "temporada": "T2",
           "info": "HBO Max, 6 episódios, semanal, às 23h (Horário de Brasília); anunciado pela @hbomax no X em 10/12/2026 com teaser (mesma data no teaser do YouTube da HBO Max); Glamour e Coxinha Nerd confirmam domingo, 21 de fevereiro de 2027, 23h (Brasília), na HBO Max; trailer oficial da T2 divulgado em 12/12 (Portal Skydance no X)",
+          "como_estreia": "1 na estreia, depois semanal (6 episódios)",
           "texto": "🆕 21/02/2027 (dom) - O Cavaleiro dos Sete Reinos - T2 - HBO Max, 6 episódios, semanal, às 23h (Horário de Brasília); anunciado pela @hbomax no X em 10/12/2026 com teaser (mesma data no teaser do YouTube da HBO Max); Glamour e Coxinha Nerd confirmam domingo, 21 de fevereiro de 2027, 23h (Brasília), na HBO Max; trailer oficial da T2 divulgado em 12/12 (Portal Skydance no X)"
         },
         {
@@ -228,6 +238,7 @@
           "nome": "A Série Pokémon: Horizontes",
           "temporada": "T4",
           "info": "Netflix, Parte 1 (\"Maravilhas à Vista\"; número de episódios não divulgado)",
+          "como_estreia": "Parte 1 (formato de lançamento ainda não divulgado)",
           "texto": "27/02/2027 (sáb) - A Série Pokémon: Horizontes - T4 - Netflix, Parte 1 (\"Maravilhas à Vista\"; número de episódios não divulgado)"
         },
         {
@@ -237,6 +248,7 @@
           "nome": "Avatar: Os Sete Refúgios",
           "temporada": "T2",
           "info": "Paramount+, 13 episódios (\"Livro 2: Descoberta\"; 3 na estreia, mais 3 em 28/05, 3 em 04/06 e os 4 últimos em 11/06)",
+          "como_estreia": "3 na estreia, depois 3 por semana (13 episódios)",
           "texto": "🆕 21/05/2027 (sex) - Avatar: Os Sete Refúgios - T2 - Paramount+, 13 episódios (\"Livro 2: Descoberta\"; 3 na estreia, mais 3 em 28/05, 3 em 04/06 e os 4 últimos em 11/06)"
         },
         {
@@ -246,6 +258,7 @@
           "nome": "Silo",
           "temporada": "T4",
           "info": "Apple TV, temporada final",
+          "como_estreia": "Temporada final (formato de lançamento ainda não divulgado)",
           "texto": "🧊 09/07/2027 (sex) - Silo - T4 - Apple TV, temporada final"
         }
       ],

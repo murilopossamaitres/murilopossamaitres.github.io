@@ -2,8 +2,8 @@
  "_leia": "Estado do selo New (build.py, marcar_novos). Chave = seção|item; hash do conteúdo; desde = quando apareceu/mudou. Novo por 24 h.",
  "itens": {
   "novidades|Seu Amigão da Vizinhança: Homem-Aranha|T2": {
-   "hash": "771c9ea5f266e9ad",
-   "desde": "2026-10-22T08:00-03:00",
+   "hash": "0249b304955ad8df",
+   "desde": "2026-12-23T23:04-03:00",
    "campos": {
     "selo": {
      "hash": "dd29ecf524b030a6",
@@ -32,12 +32,16 @@
     "texto": {
      "hash": "bbfd27ca6286ffb3",
      "desde": "2026-10-22T08:00-03:00"
+    },
+    "como_estreia": {
+     "hash": "cc742c246eb3356e",
+     "desde": "2026-12-23T23:04-03:00"
     }
    }
   },
   "novidades|Ahsoka|T2": {
-   "hash": "b3d7c617f2c937f7",
-   "desde": "2026-10-22T08:00-03:00",
+   "hash": "42a5112e94c1c47e",
+   "desde": "2026-12-23T23:04-03:00",
    "campos": {
     "selo": {
      "hash": "dd29ecf524b030a6",
@@ -66,12 +70,16 @@
     "texto": {
      "hash": "403ebb62e01892c2",
      "desde": "2026-10-22T08:00-03:00"
+    },
+    "como_estreia": {
+     "hash": "3c833e91f47a541b",
+     "desde": "2026-12-23T23:04-03:00"
     }
    }
   },
   "novidades|Neuromancer|T1": {
-   "hash": "3216833bdd47e85b",
-   "desde": "2026-10-22T08:00-03:00",
+   "hash": "bfede704bdfdc178",
+   "desde": "2026-12-23T23:04-03:00",
    "campos": {
     "selo": {
      "hash": "dd29ecf524b030a6",
@@ -100,12 +108,16 @@
     "texto": {
      "hash": "8d789764d1a2e98c",
      "desde": "2026-10-22T08:00-03:00"
+    },
+    "como_estreia": {
+     "hash": "112edcf22c640ed1",
+     "desde": "2026-12-23T23:04-03:00"
     }
    }
   },
   "novidades|A Série Pokémon: Horizontes|T4": {
-   "hash": "ea5879d1f5581b20",
-   "desde": "2026-10-22T08:00-03:00",
+   "hash": "57e3708a233a9cbf",
+   "desde": "2026-12-23T23:04-03:00",
    "campos": {
     "selo": {
      "hash": "dd29ecf524b030a6",
@@ -134,12 +146,16 @@
     "texto": {
      "hash": "97f7c9c238c711f7",
      "desde": "2026-10-22T08:00-03:00"
+    },
+    "como_estreia": {
+     "hash": "2f73085adc538b51",
+     "desde": "2026-12-23T23:04-03:00"
     }
    }
   },
   "novidades|Silo|T4": {
-   "hash": "313068936a0a260b",
-   "desde": "2026-10-22T08:00-03:00",
+   "hash": "c2cbdd2d3c47a206",
+   "desde": "2026-12-23T23:04-03:00",
    "campos": {
     "selo": {
      "hash": "7bb70ffaca9d8f4d",
@@ -168,6 +184,10 @@
     "texto": {
      "hash": "221b37ecb9676db0",
      "desde": "2026-10-22T08:00-03:00"
+    },
+    "como_estreia": {
+     "hash": "6546bbb46a544338",
+     "desde": "2026-12-23T23:04-03:00"
     }
    }
   },
@@ -932,8 +952,8 @@
    }
   },
   "novidades|Disney Twisted-Wonderland: A Série|T2": {
-   "hash": "bf4d785071b901ef",
-   "desde": "2026-11-01T05:43-03:00",
+   "hash": "2334d3033754f167",
+   "desde": "2026-12-23T23:04-03:00",
    "campos": {
     "selo": {
      "hash": "dd29ecf524b030a6",
@@ -962,6 +982,10 @@
     "texto": {
      "hash": "d1b33ff483448483",
      "desde": "2026-11-01T05:43-03:00"
+    },
+    "como_estreia": {
+     "hash": "6f49d76d228211f3",
+     "desde": "2026-12-23T23:04-03:00"
     }
    }
   },
@@ -1142,8 +1166,8 @@
    }
   },
   "novidades|Avatar: Os Sete Refúgios|T2": {
-   "hash": "3a15221ca07d9934",
-   "desde": "2026-11-13T05:43-03:00",
+   "hash": "85875a5bdf3b714f",
+   "desde": "2026-12-23T23:04-03:00",
    "campos": {
     "selo": {
      "hash": "fad3858ef6319302",
@@ -1172,6 +1196,10 @@
     "texto": {
      "hash": "cb2fd71bab422d8f",
      "desde": "2026-11-13T05:43-03:00"
+    },
+    "como_estreia": {
+     "hash": "fb90b8ac14809ab8",
+     "desde": "2026-12-23T23:04-03:00"
     }
    }
   },
@@ -1270,8 +1298,8 @@
    }
   },
   "novidades|Invencível|T5": {
-   "hash": "9808ff8771819ad5",
-   "desde": "2026-11-20T05:45-03:00",
+   "hash": "f802f11d25a9e09e",
+   "desde": "2026-12-23T23:04-03:00",
    "campos": {
     "selo": {
      "hash": "fad3858ef6319302",
@@ -1300,12 +1328,16 @@
     "texto": {
      "hash": "403757c4c4d14050",
      "desde": "2026-11-20T05:45-03:00"
+    },
+    "como_estreia": {
+     "hash": "e718180258ca0928",
+     "desde": "2026-12-23T23:04-03:00"
     }
    }
   },
   "novidades|Uma Mente Excepcional|T3": {
-   "hash": "9e4a1ab2bf156955",
-   "desde": "2026-11-21T05:41-03:00",
+   "hash": "4c4586ce9cd2cf6e",
+   "desde": "2026-12-23T23:04-03:00",
    "campos": {
     "selo": {
      "hash": "fad3858ef6319302",
@@ -1334,6 +1366,10 @@
     "texto": {
      "hash": "c56a64c8a185cc70",
      "desde": "2026-11-21T05:41-03:00"
+    },
+    "como_estreia": {
+     "hash": "c562d0d13460890d",
+     "desde": "2026-12-23T23:04-03:00"
     }
    }
   },
@@ -1428,8 +1464,8 @@
    }
   },
   "novidades|The Pitt|T3": {
-   "hash": "7f772c3bdbc9195f",
-   "desde": "2026-11-26T21:40-03:00",
+   "hash": "c46d3ddcf76a5ec4",
+   "desde": "2026-12-23T23:04-03:00",
    "campos": {
     "selo": {
      "hash": "fad3858ef6319302",
@@ -1458,6 +1494,10 @@
     "texto": {
      "hash": "8587355a110c2ec3",
      "desde": "2026-11-26T21:40-03:00"
+    },
+    "como_estreia": {
+     "hash": "a802811e7e48658e",
+     "desde": "2026-12-23T23:04-03:00"
     }
    }
   },
@@ -1646,8 +1686,8 @@
    }
   },
   "novidades|Harry Potter e a Pedra Filosofal|T1": {
-   "hash": "c177a877319942f5",
-   "desde": "2026-12-02T05:29-03:00",
+   "hash": "e3de50bcce2e6ba1",
+   "desde": "2026-12-23T23:04-03:00",
    "campos": {
     "selo": {
      "hash": "fad3858ef6319302",
@@ -1676,6 +1716,10 @@
     "texto": {
      "hash": "c262ca63531e16a1",
      "desde": "2026-12-02T05:29-03:00"
+    },
+    "como_estreia": {
+     "hash": "32aafb6c857704fc",
+     "desde": "2026-12-23T23:04-03:00"
     }
    }
   },
@@ -1836,8 +1880,8 @@
    "assinatura": "novidade-filme-v1"
   },
   "novidades|O Cavaleiro dos Sete Reinos|T2": {
-   "hash": "3ef46dac1f0541b2",
-   "desde": "2026-12-12T05:32-03:00",
+   "hash": "6f9786d9275dad12",
+   "desde": "2026-12-23T23:04-03:00",
    "campos": {
     "selo": {
      "hash": "fad3858ef6319302",
@@ -1866,6 +1910,10 @@
     "texto": {
      "hash": "37cb48e43e35f667",
      "desde": "2026-12-12T05:32-03:00"
+    },
+    "como_estreia": {
+     "hash": "d3025b32d02b21bb",
+     "desde": "2026-12-23T23:04-03:00"
     }
    }
   },
@@ -2159,8 +2207,8 @@
    }
   },
   "novidades|The Assassin|T2": {
-   "hash": "01c6a33b5958059c",
-   "desde": "2026-12-17T15:21-03:00",
+   "hash": "7faf33ff0349c4fb",
+   "desde": "2026-12-23T23:04-03:00",
    "campos": {
     "selo": {
      "hash": "dd29ecf524b030a6",
@@ -2189,6 +2237,10 @@
     "texto": {
      "hash": "92fd18717bb45c83",
      "desde": "2026-12-17T15:21-03:00"
+    },
+    "como_estreia": {
+     "hash": "5e38c5a0df79ff7e",
+     "desde": "2026-12-23T23:04-03:00"
     }
    }
   },
