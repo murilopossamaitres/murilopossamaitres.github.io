@@ -2803,6 +2803,44 @@
      "desde": "2026-12-25T10:37-03:00"
     }
    }
+  },
+  "novidades|One-Punch Man|T3 (Parte 2)": {
+   "hash": "81fb3994113c3573",
+   "desde": "2026-12-25T11:27-03:00",
+   "campos": {
+    "selo": {
+     "hash": "fad3858ef6319302",
+     "desde": "2026-12-25T11:26-03:00"
+    },
+    "data": {
+     "hash": "74865cdf1503dcd8",
+     "desde": "2026-12-25T11:26-03:00"
+    },
+    "dia_semana": {
+     "hash": "0e5fbca396532f2a",
+     "desde": "2026-12-25T11:26-03:00"
+    },
+    "nome": {
+     "hash": "6749ef602e0edd41",
+     "desde": "2026-12-25T11:26-03:00"
+    },
+    "temporada": {
+     "hash": "979f841b49c3e1e3",
+     "desde": "2026-12-25T11:26-03:00"
+    },
+    "info": {
+     "hash": "7fce8dc58294ac2b",
+     "desde": "2026-12-25T11:27-03:00"
+    },
+    "como_estreia": {
+     "hash": "4d10e8a220ac9609",
+     "desde": "2026-12-25T11:26-03:00"
+    },
+    "texto": {
+     "hash": "abda15bc471a47d4",
+     "desde": "2026-12-25T11:27-03:00"
+    }
+   }
   }
  }
 }
