@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — domingo, 20 de dezembro de 2026",
-  "atualizado_em": "2026-12-25T05:42-03:00",
+  "atualizado_em": "2026-12-25T05:49-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -20,13 +20,14 @@
           "proximo": {
             "codigo": "1x01",
             "titulo_en": "The Boy Who Lived",
-            "titulo_pt": null,
-            "rotulo": "hoje"
+            "titulo_pt": "O Menino Que Sobreviveu",
+            "rotulo": "hoje",
+            "texto": "1x01 - The Boy Who Lived / O Menino Que Sobreviveu"
           },
           "ep_titulos": {
             "1x01": {
               "en": "The Boy Who Lived",
-              "pt": null
+              "pt": "O Menino Que Sobreviveu"
             }
           },
           "campos_novos": [
@@ -38,7 +39,7 @@
             "ep_titulos"
           ],
           "novo": true,
-          "novo_ate": "2026-12-26T05:42-03:00"
+          "novo_ate": "2026-12-26T05:47-03:00"
         },
         {
           "nome": "Harry Potter e a Pedra Filosofal",
@@ -54,13 +55,14 @@
           "proximo": {
             "codigo": "1x02",
             "titulo_en": "The Sorting Hat",
-            "titulo_pt": null,
-            "rotulo": "hoje"
+            "titulo_pt": "O Chapéu Seletor",
+            "rotulo": "hoje",
+            "texto": "1x02 - The Sorting Hat / O Chapéu Seletor"
           },
           "ep_titulos": {
             "1x02": {
               "en": "The Sorting Hat",
-              "pt": null
+              "pt": "O Chapéu Seletor"
             }
           },
           "campos_novos": [
@@ -72,7 +74,7 @@
             "ep_titulos"
           ],
           "novo": true,
-          "novo_ate": "2026-12-26T05:42-03:00"
+          "novo_ate": "2026-12-26T05:47-03:00"
         }
       ]
     },

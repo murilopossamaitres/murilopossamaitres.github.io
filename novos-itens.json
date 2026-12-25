@@ -2745,8 +2745,8 @@
    }
   },
   "lancamentos|Harry Potter e a Pedra Filosofal|1x01": {
-   "hash": "5b7e5473a66369c5",
-   "desde": "2026-12-25T05:42-03:00",
+   "hash": "a4683d89c03b9ae6",
+   "desde": "2026-12-25T05:47-03:00",
    "campos": {
     "nome": {
      "hash": "a68432e67000c646",
@@ -2765,18 +2765,18 @@
      "desde": "2026-12-25T05:42-03:00"
     },
     "proximo": {
-     "hash": "9f14eabea1086c18",
-     "desde": "2026-12-25T05:42-03:00"
+     "hash": "b29e83b637b520cc",
+     "desde": "2026-12-25T05:47-03:00"
     },
     "ep_titulos": {
-     "hash": "0d65f68337687e14",
-     "desde": "2026-12-25T05:42-03:00"
+     "hash": "df99b0f19ac7d580",
+     "desde": "2026-12-25T05:47-03:00"
     }
    }
   },
   "lancamentos|Harry Potter e a Pedra Filosofal|1x02": {
-   "hash": "72be7be5ba95cad6",
-   "desde": "2026-12-25T05:42-03:00",
+   "hash": "5da932f174b9e48b",
+   "desde": "2026-12-25T05:47-03:00",
    "campos": {
     "nome": {
      "hash": "a68432e67000c646",
@@ -2795,12 +2795,12 @@
      "desde": "2026-12-25T05:42-03:00"
     },
     "proximo": {
-     "hash": "3ec4e2e2df60bdc7",
-     "desde": "2026-12-25T05:42-03:00"
+     "hash": "5275874df73bddcd",
+     "desde": "2026-12-25T05:47-03:00"
     },
     "ep_titulos": {
-     "hash": "852e50ac3bf80385",
-     "desde": "2026-12-25T05:42-03:00"
+     "hash": "82c208d76fa366ef",
+     "desde": "2026-12-25T05:47-03:00"
     }
    }
   }
