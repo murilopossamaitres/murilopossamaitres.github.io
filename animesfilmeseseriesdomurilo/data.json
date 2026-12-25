@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — domingo, 20 de dezembro de 2026",
-  "atualizado_em": "2026-12-25T05:49-03:00",
+  "atualizado_em": "2026-12-25T10:37-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -640,28 +640,6 @@
           ]
         },
         {
-          "nome": "The Exiled Heavy Knight Knows How to Game the System",
-          "nome_original": null,
-          "status": "🟢",
-          "progresso": {
-            "texto": "22/26",
-            "vistos": 22,
-            "total": 26
-          },
-          "proximo": {
-            "texto": "1x23 - Three-armed God of Death / Deus da Morte de Três Braços",
-            "codigo": "1x23",
-            "titulo_en": "Three-armed God of Death",
-            "titulo_pt": "Deus da Morte de Três Braços",
-            "rotulo": "próximo",
-            "duracao": "30 min"
-          },
-          "brasil": "Crunchyroll (1x23 no ar desde quinta-feira, 3 de dezembro de 2026; legendado)",
-          "notas": [
-            "O 1x23 na Crunchyroll Brasil chama-se «Deus da Morte de Três Braços» (conferido no navegador em 08/12/2026). O 1x22 foi visto em 26/11/2026. Semanal às quintas; o final da temporada (1x26) sai na quinta-feira, 24 de dezembro de 2026. Não é final de temporada nem de série"
-          ]
-        },
-        {
           "nome": "Tudo É Justo",
           "nome_original": "All's Fair",
           "status": "🟢",
@@ -1004,6 +982,28 @@
             "duracao": "57 min"
           },
           "brasil": "Sem streaming no Brasil · cancelada após 1 temporada"
+        },
+        {
+          "nome": "The Exiled Heavy Knight Knows How to Game the System",
+          "nome_original": null,
+          "status": "🟢",
+          "progresso": {
+            "texto": "22/26",
+            "vistos": 22,
+            "total": 26
+          },
+          "proximo": {
+            "texto": "1x23 - Three-armed God of Death / Deus da Morte de Três Braços",
+            "codigo": "1x23",
+            "titulo_en": "Three-armed God of Death",
+            "titulo_pt": "Deus da Morte de Três Braços",
+            "rotulo": "próximo",
+            "duracao": "30 min"
+          },
+          "brasil": "Crunchyroll (1x23 no ar desde quinta-feira, 3 de dezembro de 2026; legendado)",
+          "notas": [
+            "O 1x23 na Crunchyroll Brasil chama-se «Deus da Morte de Três Braços» (conferido no navegador em 08/12/2026). O 1x22 foi visto em 26/11/2026. Semanal às quintas; o final da temporada (1x26) saiu na quinta-feira, 24 de dezembro de 2026. Não é final de temporada nem de série"
+          ]
         }
       ]
     },
