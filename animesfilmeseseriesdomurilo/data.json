@@ -1,89 +1,78 @@
 {
   "titulo": "📺 Séries — domingo, 20 de dezembro de 2026",
-  "atualizado_em": "2026-12-24T05:52-03:00",
+  "atualizado_em": "2026-12-25T05:42-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
       "emoji": "🎬",
       "itens": [
         {
-          "nome": "Line of Fire",
+          "nome": "Harry Potter e a Pedra Filosofal",
           "nome_original": null,
-          "episodios": "1x07",
+          "episodios": "1x01",
           "progresso": {
-            "texto": "3/7",
-            "vistos": 3,
-            "total": 7
+            "texto": "0/2",
+            "vistos": 0,
+            "total": 2
           },
-          "brasil": "HBO Max, hoje",
+          "brasil": "HBO Max, hoje, às 5h",
           "notas": [],
           "proximo": {
-            "texto": "1x04 - Paper Trail",
-            "codigo": "1x04",
-            "titulo_en": "Paper Trail",
-            "titulo_pt": "Paper Trail",
-            "rotulo": "próximo",
-            "duracao": "60 min"
+            "codigo": "1x01",
+            "titulo_en": "The Boy Who Lived",
+            "titulo_pt": null,
+            "rotulo": "hoje"
           },
           "ep_titulos": {
-            "1x07": {
-              "en": "Guest List",
-              "pt": "Guest List"
-            }
-          },
-          "duracao": "60 min",
-          "campos_novos": [
-            "nome",
-            "nome_original",
-            "episodios",
-            "brasil",
-            "proximo",
-            "ep_titulos",
-            "duracao"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-25T05:52-03:00"
-        },
-        {
-          "nome": "The Exiled Heavy Knight Knows How to Game the System",
-          "nome_original": null,
-          "episodios": "1x26",
-          "progresso": {
-            "texto": "22/26",
-            "vistos": 22,
-            "total": 26
-          },
-          "brasil": "Crunchyroll, hoje",
-          "notas": [
-            "Final da temporada"
-          ],
-          "proximo": {
-            "texto": "1x23 - Three-armed God of Death / Deus da Morte de Três Braços",
-            "codigo": "1x23",
-            "titulo_en": "Three-armed God of Death",
-            "titulo_pt": "Deus da Morte de Três Braços",
-            "rotulo": "próximo",
-            "duracao": "30 min"
-          },
-          "ep_titulos": {
-            "1x26": {
-              "en": "Elymas the Reincarnated Heavy Knight",
+            "1x01": {
+              "en": "The Boy Who Lived",
               "pt": null
             }
           },
-          "duracao": "30 min",
           "campos_novos": [
             "nome",
             "nome_original",
             "episodios",
             "brasil",
             "proximo",
-            "ep_titulos",
-            "duracao",
-            "notas:Final da temporada"
+            "ep_titulos"
           ],
           "novo": true,
-          "novo_ate": "2026-12-25T05:52-03:00"
+          "novo_ate": "2026-12-26T05:42-03:00"
+        },
+        {
+          "nome": "Harry Potter e a Pedra Filosofal",
+          "nome_original": null,
+          "episodios": "1x02",
+          "progresso": {
+            "texto": "0/2",
+            "vistos": 0,
+            "total": 2
+          },
+          "brasil": "HBO Max, hoje, às 5h",
+          "notas": [],
+          "proximo": {
+            "codigo": "1x02",
+            "titulo_en": "The Sorting Hat",
+            "titulo_pt": null,
+            "rotulo": "hoje"
+          },
+          "ep_titulos": {
+            "1x02": {
+              "en": "The Sorting Hat",
+              "pt": null
+            }
+          },
+          "campos_novos": [
+            "nome",
+            "nome_original",
+            "episodios",
+            "brasil",
+            "proximo",
+            "ep_titulos"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-26T05:42-03:00"
         }
       ]
     },
@@ -99,7 +88,9 @@
           "temporada": "T1",
           "info": "HBO Max, 8 episódios; os episódios 1 e 2 saem juntos às 5h (Horário de Brasília); os demais, aos domingos às 22h, de 3 de janeiro a 7 de fevereiro de 2027 (HBO e HBO Max anunciaram em 01/12/2026; Metrópoles, UOL, O Globo, AdoroCinema)",
           "como_estreia": "2 na estreia, depois semanal (8 episódios)",
-          "texto": "🆕 25/12 (sex) - Harry Potter e a Pedra Filosofal - T1 - HBO Max, 8 episódios; os episódios 1 e 2 saem juntos às 5h (Horário de Brasília); os demais, aos domingos às 22h, de 3 de janeiro a 7 de fevereiro de 2027 (HBO e HBO Max anunciaram em 01/12/2026; Metrópoles, UOL, O Globo, AdoroCinema)"
+          "texto": "🆕 25/12 (sex) - Harry Potter e a Pedra Filosofal - T1 - HBO Max, 8 episódios; os episódios 1 e 2 saem juntos às 5h (Horário de Brasília); os demais, aos domingos às 22h, de 3 de janeiro a 7 de fevereiro de 2027 (HBO e HBO Max anunciaram em 01/12/2026; Metrópoles, UOL, O Globo, AdoroCinema)",
+          "novo": true,
+          "novo_ate": "2026-12-26T00:00-03:00"
         },
         {
           "selo": "🆕",
