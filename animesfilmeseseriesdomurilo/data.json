@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — domingo, 20 de dezembro de 2026",
-  "atualizado_em": "2026-12-25T11:27-03:00",
+  "atualizado_em": "2026-12-25T13:48-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -1337,6 +1337,57 @@
             "fonte_nome": null,
             "verificado_em": "2026-12-15T05:50-03:00"
           }
+        },
+        {
+          "titulo": "Gatto",
+          "titulo_original": "Gatto",
+          "ano": "2027",
+          "tipo_lancamento": {
+            "emoji": "🏷️",
+            "rotulo": "Tipo de lançamento",
+            "valor": "cinema (exclusivamente nos cinemas), depois aluguel/compra e streaming (Disney e Pixar; distribuído pela Walt Disney Studios Motion Pictures; direção de Enrico Casarosa, produção de Andrea Warren, a equipe de Luca)",
+            "notas": []
+          },
+          "cinema_brasil": {
+            "emoji": "🎟️",
+            "rotulo": "Cinema no Brasil",
+            "valor": "quinta-feira, 4 de março de 2027 (Ingresso.com, distribuidor Disney; exclusivamente nos cinemas)",
+            "notas": [
+              "Título oficial no Brasil: Gatto (Disney Brasil e Ingresso.com mantêm o título original, sem nome separado em português)",
+              "A Disney Brasil (imprensa oficial) anunciou só \"março de 2027\"; a Ingresso.com lista a estreia em 04/03/2027, e Cinema de Buteco e Cinema & Afins também dão 4 de março de 2027 no Brasil",
+              "EUA: sexta-feira, 5 de março de 2027 (Pixar: \"Only in Theaters. March 5, 2027\")",
+              "Animação original da Pixar ambientada no mundo secreto dos gatos de Veneza, na Itália; o curta Loving Dory será exibido antes do filme nos cinemas"
+            ]
+          },
+          "aluguel_compra": {
+            "emoji": "🛒",
+            "rotulo": "Aluguel e compra",
+            "valor": "sem data no Brasil",
+            "notas": [
+              "Data de aluguel e compra ainda não anunciada"
+            ],
+            "linhas": []
+          },
+          "streaming": {
+            "emoji": "📺",
+            "rotulo": "Streaming",
+            "valor": "sem data no Brasil",
+            "notas": [
+              "Plataforma e data de streaming no Brasil ainda não anunciadas"
+            ],
+            "linhas": []
+          },
+          "campos_novos": [
+            "titulo",
+            "titulo_original",
+            "ano",
+            "tipo_lancamento",
+            "cinema_brasil",
+            "aluguel_compra",
+            "streaming"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-26T00:00-03:00"
         },
         {
           "titulo": "Sonic 4: O Filme",

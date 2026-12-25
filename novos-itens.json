@@ -2841,6 +2841,48 @@
      "desde": "2026-12-25T11:27-03:00"
     }
    }
+  },
+  "filmes|Gatto|2027": {
+   "hash": "f08d9076295b789c",
+   "desde": "2026-12-25T13:48-03:00",
+   "campos": {
+    "titulo": {
+     "hash": "aa5064c797c9f290",
+     "desde": "2026-12-25T13:48-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "titulo_original": {
+     "hash": "aa5064c797c9f290",
+     "desde": "2026-12-25T13:48-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "ano": {
+     "hash": "a91b2ee6e16204bd",
+     "desde": "2026-12-25T13:48-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "tipo_lancamento": {
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-12-25T13:48-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "cinema_brasil": {
+     "hash": "aabdec47b7e895bb",
+     "desde": "2026-12-25T13:48-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "aluguel_compra": {
+     "hash": "11ded836a3164ed4",
+     "desde": "2026-12-25T13:48-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "streaming": {
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-12-25T13:48-03:00",
+     "assinatura": "novidade-filme-v1"
+    }
+   },
+   "assinatura": "novidade-filme-v1"
   }
  }
 }
