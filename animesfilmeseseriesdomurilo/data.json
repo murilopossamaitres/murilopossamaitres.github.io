@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — domingo, 20 de dezembro de 2026",
-  "atualizado_em": "2026-12-26T05:46-03:00",
+  "atualizado_em": "2026-12-26T06:48-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -20,6 +20,28 @@
           "info": "Disney+, número de episódios não divulgado (semanal; nos EUA estreia na ABC na terça-feira, 5 de janeiro de 2027; anunciado pelo Guia Disney+ Brasil e pelo Info Disney Hulu no X em 20/11)",
           "como_estreia": "Semanal (episódios na estreia ainda não divulgados)",
           "texto": "🆕 06/01/2027 (qua) - Uma Mente Excepcional - T3 - Disney+, número de episódios não divulgado (semanal; nos EUA estreia na ABC na terça-feira, 5 de janeiro de 2027; anunciado pelo Guia Disney+ Brasil e pelo Info Disney Hulu no X em 20/11)"
+        },
+        {
+          "selo": "🆕",
+          "data": "07/01/2027",
+          "dia_semana": "qui",
+          "nome": "Baywatch",
+          "temporada": "T1",
+          "info": "Prime Video, 12 episódios (estreia no Brasil em quinta-feira, 7 de janeiro de 2027, anunciada pelo Prime Video Brasil e noticiada pelo Omelete em 23/11/2026; formato de lançamento no Brasil ainda não divulgado; nos EUA, estreia antecipada na FOX no domingo, 3 de janeiro de 2027)",
+          "como_estreia": "12 episódios (formato de lançamento ainda não divulgado)",
+          "texto": "🆕 07/01/2027 (qui) - Baywatch - T1 - Prime Video, 12 episódios (estreia no Brasil em quinta-feira, 7 de janeiro de 2027, anunciada pelo Prime Video Brasil e noticiada pelo Omelete em 23/11/2026; formato de lançamento no Brasil ainda não divulgado; nos EUA, estreia antecipada na FOX no domingo, 3 de janeiro de 2027)",
+          "campos_novos": [
+            "selo",
+            "data",
+            "dia_semana",
+            "nome",
+            "temporada",
+            "info",
+            "como_estreia",
+            "texto"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-27T00:00-03:00"
         },
         {
           "selo": "🆕",
@@ -154,11 +176,6 @@
             "nome": "As Bruxas Mayfair",
             "info": "T3 🔜 EUA: quarta-feira, 30 de dezembro de 2026 (AMC e AMC+, subtítulo \"Salem Coven\"); sem data no Brasil",
             "texto": "As Bruxas Mayfair - T3 🔜 EUA: quarta-feira, 30 de dezembro de 2026 (AMC e AMC+, subtítulo \"Salem Coven\"); sem data no Brasil"
-          },
-          {
-            "nome": "Baywatch",
-            "info": "T1 🔜 EUA: domingo, 3 de janeiro de 2027 (FOX; estreia antecipada de 6 para 3 de janeiro, segundo o TVmaze e a Wikipedia); no Brasil: Prime Video, janeiro de 2027 (anunciado pelo Prime Video Brasil; dia ainda não divulgado), 12 episódios",
-            "texto": "Baywatch - T1 🔜 EUA: domingo, 3 de janeiro de 2027 (FOX; estreia antecipada de 6 para 3 de janeiro, segundo o TVmaze e a Wikipedia); no Brasil: Prime Video, janeiro de 2027 (anunciado pelo Prime Video Brasil; dia ainda não divulgado), 12 episódios"
           },
           {
             "nome": "Coven Academy",
