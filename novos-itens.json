@@ -1959,48 +1959,6 @@
     }
    }
   },
-  "filmes|Avengers: Doomsday|2026": {
-   "hash": "a7595a2d20fb87b8",
-   "desde": "2026-12-13T10:37-03:00",
-   "campos": {
-    "titulo": {
-     "hash": "d7129e35f16ba594",
-     "desde": "2026-12-13T10:37-03:00",
-     "assinatura": "novidade-filme-v1"
-    },
-    "titulo_original": {
-     "hash": "f609679d6c4ce9c5",
-     "desde": "2026-12-13T10:37-03:00",
-     "assinatura": "novidade-filme-v1"
-    },
-    "ano": {
-     "hash": "08cca676f7f4bb6d",
-     "desde": "2026-12-13T10:37-03:00",
-     "assinatura": "novidade-filme-v1"
-    },
-    "tipo_lancamento": {
-     "hash": "c25a47c149d8f98d",
-     "desde": "2026-12-13T10:37-03:00",
-     "assinatura": "novidade-filme-v1"
-    },
-    "cinema_brasil": {
-     "hash": "ba004c42ba301d0f",
-     "desde": "2026-12-13T10:37-03:00",
-     "assinatura": "novidade-filme-v1"
-    },
-    "aluguel_compra": {
-     "hash": "11ded836a3164ed4",
-     "desde": "2026-12-13T10:37-03:00",
-     "assinatura": "novidade-filme-v1"
-    },
-    "streaming": {
-     "hash": "3f081ab5405cf168",
-     "desde": "2026-12-13T10:37-03:00",
-     "assinatura": "novidade-filme-v1"
-    }
-   },
-   "assinatura": "novidade-filme-v1"
-  },
   "ativas_atrasadas|Overgeared": {
    "hash": "133f1cd6620726e3",
    "desde": "2026-12-13T18:12-03:00",
