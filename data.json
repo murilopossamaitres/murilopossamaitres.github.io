@@ -1,99 +1,16 @@
 {
   "titulo": "📺 Séries — domingo, 20 de dezembro de 2026",
-  "atualizado_em": "2026-12-25T21:18-03:00",
+  "atualizado_em": "2026-12-26T05:46-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
       "emoji": "🎬",
-      "itens": [
-        {
-          "nome": "Harry Potter e a Pedra Filosofal",
-          "nome_original": null,
-          "episodios": "1x01",
-          "progresso": {
-            "texto": "0/2",
-            "vistos": 0,
-            "total": 2
-          },
-          "brasil": "HBO Max, hoje, às 5h",
-          "notas": [],
-          "proximo": {
-            "codigo": "1x01",
-            "titulo_en": "The Boy Who Lived",
-            "titulo_pt": "O Menino Que Sobreviveu",
-            "rotulo": "hoje",
-            "texto": "1x01 - The Boy Who Lived / O Menino Que Sobreviveu"
-          },
-          "ep_titulos": {
-            "1x01": {
-              "en": "The Boy Who Lived",
-              "pt": "O Menino Que Sobreviveu"
-            }
-          },
-          "campos_novos": [
-            "nome",
-            "nome_original",
-            "episodios",
-            "brasil",
-            "proximo",
-            "ep_titulos"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-26T05:47-03:00"
-        },
-        {
-          "nome": "Harry Potter e a Pedra Filosofal",
-          "nome_original": null,
-          "episodios": "1x02",
-          "progresso": {
-            "texto": "0/2",
-            "vistos": 0,
-            "total": 2
-          },
-          "brasil": "HBO Max, hoje, às 5h",
-          "notas": [],
-          "proximo": {
-            "codigo": "1x02",
-            "titulo_en": "The Sorting Hat",
-            "titulo_pt": "O Chapéu Seletor",
-            "rotulo": "hoje",
-            "texto": "1x02 - The Sorting Hat / O Chapéu Seletor"
-          },
-          "ep_titulos": {
-            "1x02": {
-              "en": "The Sorting Hat",
-              "pt": "O Chapéu Seletor"
-            }
-          },
-          "campos_novos": [
-            "nome",
-            "nome_original",
-            "episodios",
-            "brasil",
-            "proximo",
-            "ep_titulos"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-26T05:47-03:00"
-        }
-      ]
+      "itens": []
     },
     "novidades": {
       "titulo": "Novidades de streaming no Brasil",
       "emoji": "🆕",
       "itens": [
-        {
-          "selo": "🆕",
-          "data": "25/12",
-          "dia_semana": "sex",
-          "nome": "Harry Potter e a Pedra Filosofal",
-          "temporada": "T1",
-          "info": "HBO Max, 8 episódios; os episódios 1 e 2 saem juntos às 5h (Horário de Brasília); os demais, aos domingos às 22h, de 3 de janeiro a 7 de fevereiro de 2027 (HBO e HBO Max anunciaram em 01/12/2026; Metrópoles, UOL, O Globo, AdoroCinema)",
-          "como_estreia": "2 na estreia, depois semanal (8 episódios)",
-          "texto": "🆕 25/12 (sex) - Harry Potter e a Pedra Filosofal - T1 - HBO Max, 8 episódios; os episódios 1 e 2 saem juntos às 5h (Horário de Brasília); os demais, aos domingos às 22h, de 3 de janeiro a 7 de fevereiro de 2027 (HBO e HBO Max anunciaram em 01/12/2026; Metrópoles, UOL, O Globo, AdoroCinema)",
-          "novo": true,
-          "novo_ate": "2026-12-26T00:00-03:00"
-        },
         {
           "selo": "🆕",
           "data": "06/01/2027",
@@ -122,19 +39,7 @@
           "temporada": "T3 (Parte 2)",
           "info": "Crunchyroll / Netflix / Disney+ — legendado no mesmo dia do Japão (simultâneo) e dublagem a partir de 27/02/2027 (idiomas ainda não divulgados), semanal aos sábados (no Japão, aos sábados às 23h na TV Tokyo); número de episódios da Parte 2 não divulgado; anunciado pela VIZ Media em 25/12/2026 (Variety, Anime Corner)",
           "como_estreia": "Semanal (episódios na estreia e total da Parte 2 ainda não divulgados)",
-          "texto": "🆕 09/01/2027 (sáb) - One-Punch Man - T3 (Parte 2) - Crunchyroll / Netflix / Disney+ — legendado no mesmo dia do Japão (simultâneo) e dublagem a partir de 27/02/2027 (idiomas ainda não divulgados), semanal aos sábados (no Japão, aos sábados às 23h na TV Tokyo); número de episódios da Parte 2 não divulgado; anunciado pela VIZ Media em 25/12/2026 (Variety, Anime Corner)",
-          "campos_novos": [
-            "selo",
-            "data",
-            "dia_semana",
-            "nome",
-            "temporada",
-            "info",
-            "como_estreia",
-            "texto"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-26T00:00-03:00"
+          "texto": "🆕 09/01/2027 (sáb) - One-Punch Man - T3 (Parte 2) - Crunchyroll / Netflix / Disney+ — legendado no mesmo dia do Japão (simultâneo) e dublagem a partir de 27/02/2027 (idiomas ainda não divulgados), semanal aos sábados (no Japão, aos sábados às 23h na TV Tokyo); número de episódios da Parte 2 não divulgado; anunciado pela VIZ Media em 25/12/2026 (Variety, Anime Corner)"
         },
         {
           "selo": "",
@@ -632,6 +537,37 @@
           "notas": [
             "Título oficial no Brasil: \"Ted: A Série Animada\" (Universal+ Brasil). Estreou na sexta-feira, 18 de dezembro de 2026, no Universal+, com os 8 episódios de uma vez; episódios adicionais em 2027. Nomes oficiais dos episódios em português no canal Universal+ do Prime Video BR (conferido em 19/12/2026): 1x01 \"Você Diz Que Quer uma Revolução\" a 1x08 \"Um Natal de Urso\". Passou para Atrasadas em 19/12/2026, ainda sem nenhum episódio visto (0/8)."
           ]
+        },
+        {
+          "nome": "Harry Potter e a Pedra Filosofal",
+          "nome_original": "Harry Potter and the Philosopher's Stone",
+          "status": "🔴",
+          "progresso": {
+            "texto": "0/2",
+            "vistos": 0,
+            "total": 2
+          },
+          "proximo": {
+            "texto": "1x01 - The Boy Who Lived / O Menino Que Sobreviveu",
+            "codigo": "1x01",
+            "titulo_en": "The Boy Who Lived",
+            "titulo_pt": "O Menino Que Sobreviveu",
+            "rotulo": "próximo"
+          },
+          "brasil": "HBO Max (1x01 e 1x02 no ar desde sexta-feira, 25 de dezembro de 2026, às 5h; os demais episódios saem aos domingos às 22h, de 3 de janeiro a 7 de fevereiro de 2027)",
+          "notas": [
+            "Título oficial no Brasil: \"Harry Potter e a Pedra Filosofal\" (HBO Max Brasil). Os episódios 1 e 2 estrearam juntos na sexta-feira, 25 de dezembro de 2026, às 5h. Nomes oficiais em português no Canal Max do Prime Video Brasil (conferido em 25/12/2026): 1x01 \"O Menino Que Sobreviveu\" e 1x02 \"O Chapéu Seletor\". Passou para Atrasadas em 26/12/2026, ainda sem nenhum episódio visto (0/2). O Bingers registra os dois como pendentes."
+          ],
+          "ep_titulos": {
+            "1x01": {
+              "en": "The Boy Who Lived",
+              "pt": "O Menino Que Sobreviveu"
+            },
+            "1x02": {
+              "en": "The Sorting Hat",
+              "pt": "O Chapéu Seletor"
+            }
+          }
         }
       ]
     },
@@ -1331,18 +1267,7 @@
               "Plataforma e data de streaming no Brasil ainda não anunciadas"
             ],
             "linhas": []
-          },
-          "campos_novos": [
-            "titulo",
-            "titulo_original",
-            "ano",
-            "tipo_lancamento",
-            "cinema_brasil",
-            "aluguel_compra",
-            "streaming"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-26T00:00-03:00"
+          }
         },
         {
           "titulo": "Sonic 4: O Filme",
@@ -1768,18 +1693,7 @@
               "Plataforma e data de streaming no Brasil ainda não anunciadas"
             ],
             "linhas": []
-          },
-          "campos_novos": [
-            "titulo",
-            "titulo_original",
-            "ano",
-            "tipo_lancamento",
-            "cinema_brasil",
-            "aluguel_compra",
-            "streaming"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-26T00:00-03:00"
+          }
         }
       ]
     }
