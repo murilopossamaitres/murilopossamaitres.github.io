@@ -2883,6 +2883,48 @@
     }
    },
    "assinatura": "novidade-filme-v1"
+  },
+  "filmes|Demon Slayer: Kimetsu no Yaiba - Infinity Castle 2|": {
+   "hash": "6d6d2287a6ceac45",
+   "desde": "2026-12-25T21:18-03:00",
+   "campos": {
+    "titulo": {
+     "hash": "e5b5bf7045a4824e",
+     "desde": "2026-12-25T21:18-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "titulo_original": {
+     "hash": "e5b5bf7045a4824e",
+     "desde": "2026-12-25T21:18-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "ano": {
+     "hash": "dd29ecf524b030a6",
+     "desde": "2026-12-25T21:18-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "tipo_lancamento": {
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-12-25T21:18-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "cinema_brasil": {
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-12-25T21:18-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "aluguel_compra": {
+     "hash": "11ded836a3164ed4",
+     "desde": "2026-12-25T21:18-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "streaming": {
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-12-25T21:18-03:00",
+     "assinatura": "novidade-filme-v1"
+    }
+   },
+   "assinatura": "novidade-filme-v1"
   }
  }
 }

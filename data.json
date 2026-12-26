@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — domingo, 20 de dezembro de 2026",
-  "atualizado_em": "2026-12-25T16:17-03:00",
+  "atualizado_em": "2026-12-25T21:18-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -1772,6 +1772,59 @@
             "fonte_nome": null,
             "verificado_em": "2026-12-15T05:50-03:00"
           }
+        },
+        {
+          "titulo": "Demon Slayer: Kimetsu no Yaiba - Infinity Castle 2",
+          "titulo_original": "Demon Slayer: Kimetsu no Yaiba - Infinity Castle 2",
+          "ano": "",
+          "tipo_lancamento": {
+            "emoji": "🏷️",
+            "rotulo": "Tipo de lançamento",
+            "valor": "cinema, depois aluguel/compra e streaming (ufotable; segundo filme da trilogia do arco final, depois de Demon Slayer: Kimetsu no Yaiba Castelo Infinito, de 2025; no Brasil, a Parte 1 foi distribuída pela Sony Pictures/Crunchyroll)",
+            "notas": [
+              "Sem título oficial em português no Brasil até 25/12/2026: a Parte 2 ainda não foi anunciada por distribuidora brasileira. Fica o título em inglês do catálogo (TMDB/Bingers: \"Demon Slayer: Kimetsu no Yaiba - Infinity Castle 2\"); no Japão, o registro provisório é \"劇場版「鬼滅の刃」無限城編 2\""
+            ]
+          },
+          "cinema_brasil": {
+            "emoji": "🎟️",
+            "rotulo": "Cinema no Brasil",
+            "valor": "sem data no Brasil (não anunciada)",
+            "notas": [
+              "Japão: sem data anunciada (Aniplex/ufotable); a Jump Festa 2027, em 20/12/2026, terminou sem novidades sobre o filme, e a Weekly Shonen Jump anunciou \"informações secretas\" de Demon Slayer para a edição de 04/01/2027",
+              "O vídeo publicado no X pelo @m4moviesupdate em 25/12/2026 como \"OFFICIAL Trailer\" não é oficial: é uma montagem com legendas em chinês, terminando em \"未完待续\" (continua), e o portal oficial kimetsu.com não traz nenhum anúncio da Parte 2 (a novidade de 25/12/2026 lá é só uma ilustração de Natal)",
+              "A data de 17/09/2027 que circula é de um \"filme sem título\" da Sony/Crunchyroll em calendários de bilheteria dos EUA, sem confirmação de que seja este filme",
+              "Referência: a Parte 1 estreou no Japão em 18/07/2025 e no Brasil em 11/09/2025"
+            ]
+          },
+          "aluguel_compra": {
+            "emoji": "🛒",
+            "rotulo": "Aluguel e compra",
+            "valor": "sem data no Brasil",
+            "notas": [
+              "Data de aluguel e compra ainda não anunciada"
+            ],
+            "linhas": []
+          },
+          "streaming": {
+            "emoji": "📺",
+            "rotulo": "Streaming",
+            "valor": "sem data no Brasil",
+            "notas": [
+              "Plataforma e data de streaming no Brasil ainda não anunciadas"
+            ],
+            "linhas": []
+          },
+          "campos_novos": [
+            "titulo",
+            "titulo_original",
+            "ano",
+            "tipo_lancamento",
+            "cinema_brasil",
+            "aluguel_compra",
+            "streaming"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-26T00:00-03:00"
         }
       ]
     }
