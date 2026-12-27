@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — domingo, 20 de dezembro de 2026",
-  "atualizado_em": "2026-12-27T05:58-03:00",
+  "atualizado_em": "2026-12-27T18:04-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -1188,6 +1188,56 @@
             ],
             "linhas": []
           }
+        },
+        {
+          "titulo": "Lobis-Homem",
+          "titulo_original": "Werwulf",
+          "ano": "2026",
+          "tipo_lancamento": {
+            "emoji": "🏷️",
+            "rotulo": "Tipo de lançamento",
+            "valor": "cinema, depois aluguel/compra e streaming (terror de Robert Eggers, com Aaron Taylor-Johnson, Willem Dafoe e Lily-Rose Depp; Focus Features nos EUA e Universal Pictures no exterior; no Brasil, distribuição da Universal Pictures Brasil)",
+            "notas": []
+          },
+          "cinema_brasil": {
+            "emoji": "🎟️",
+            "rotulo": "Cinema no Brasil",
+            "valor": "quinta-feira, 21 de janeiro de 2027 (Ingresso.com, distribuidor Universal Pictures Brasil)",
+            "notas": [
+              "Título oficial no Brasil: Lobis-Homem (Ingresso.com, nome original Werwulf; a Universal Pictures Brasil divulgou o título em julho de 2026, junto com o trailer legendado)",
+              "Pré-venda de ingressos já começou na Ingresso.com (conferido em 27/12/2026)",
+              "EUA: sexta-feira, 25 de dezembro de 2026 (Focus Features); Reino Unido: sexta-feira, 1 de janeiro de 2027 (Universal Pictures)"
+            ]
+          },
+          "aluguel_compra": {
+            "emoji": "🛒",
+            "rotulo": "Aluguel e compra",
+            "valor": "sem data no Brasil",
+            "notas": [
+              "Conferido em 27/12/2026: sem pré-venda, compra ou aluguel na Apple TV Brasil (o filme não está disponível no Brasil; a página dos EUA mostra \"Coming Soon\"), no Prime Video Brasil (\"Lobis-Homem está indisponível no Prime Video\") e na Claro tv+ (não está entre os lançamentos do mês)"
+            ],
+            "linhas": []
+          },
+          "streaming": {
+            "emoji": "📺",
+            "rotulo": "Streaming",
+            "valor": "sem data no Brasil",
+            "notas": [
+              "Plataforma e data de streaming no Brasil ainda não anunciadas"
+            ],
+            "linhas": []
+          },
+          "campos_novos": [
+            "titulo",
+            "titulo_original",
+            "ano",
+            "tipo_lancamento",
+            "cinema_brasil",
+            "aluguel_compra",
+            "streaming"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-28T00:00-03:00"
         },
         {
           "titulo": "OPERATION NIGHTFALL",
