@@ -1,11 +1,50 @@
 {
   "titulo": "📺 Séries — domingo, 20 de dezembro de 2026",
-  "atualizado_em": "2026-12-26T06:48-03:00",
+  "atualizado_em": "2026-12-27T05:58-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
       "emoji": "🎬",
-      "itens": []
+      "itens": [
+        {
+          "nome": "Dragon Ball Super: Beerus",
+          "nome_original": null,
+          "episodios": "1x12",
+          "progresso": {
+            "texto": "9/12",
+            "vistos": 9,
+            "total": 12
+          },
+          "brasil": "Crunchyroll, hoje, às 13h",
+          "notas": [],
+          "proximo": {
+            "texto": "1x10 - Gold 'F' / O Dourado \"F\"",
+            "codigo": "1x10",
+            "titulo_en": "Gold 'F'",
+            "titulo_pt": "O Dourado \"F\"",
+            "rotulo": "próximo",
+            "duracao": "30 min"
+          },
+          "ep_titulos": {
+            "1x12": {
+              "en": null,
+              "pt": null
+            }
+          },
+          "duracao": "30 min",
+          "campos_novos": [
+            "nome",
+            "nome_original",
+            "episodios",
+            "brasil",
+            "proximo",
+            "ep_titulos",
+            "duracao"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-28T05:58-03:00"
+        }
+      ]
     },
     "novidades": {
       "titulo": "Novidades de streaming no Brasil",
@@ -29,19 +68,7 @@
           "temporada": "T1",
           "info": "Prime Video, 12 episódios (estreia no Brasil em quinta-feira, 7 de janeiro de 2027, anunciada pelo Prime Video Brasil e noticiada pelo Omelete em 23/11/2026; formato de lançamento no Brasil ainda não divulgado; nos EUA, estreia antecipada na FOX no domingo, 3 de janeiro de 2027)",
           "como_estreia": "12 episódios (formato de lançamento ainda não divulgado)",
-          "texto": "🆕 07/01/2027 (qui) - Baywatch - T1 - Prime Video, 12 episódios (estreia no Brasil em quinta-feira, 7 de janeiro de 2027, anunciada pelo Prime Video Brasil e noticiada pelo Omelete em 23/11/2026; formato de lançamento no Brasil ainda não divulgado; nos EUA, estreia antecipada na FOX no domingo, 3 de janeiro de 2027)",
-          "campos_novos": [
-            "selo",
-            "data",
-            "dia_semana",
-            "nome",
-            "temporada",
-            "info",
-            "como_estreia",
-            "texto"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-27T00:00-03:00"
+          "texto": "🆕 07/01/2027 (qui) - Baywatch - T1 - Prime Video, 12 episódios (estreia no Brasil em quinta-feira, 7 de janeiro de 2027, anunciada pelo Prime Video Brasil e noticiada pelo Omelete em 23/11/2026; formato de lançamento no Brasil ainda não divulgado; nos EUA, estreia antecipada na FOX no domingo, 3 de janeiro de 2027)"
         },
         {
           "selo": "🆕",
@@ -299,9 +326,9 @@
           "nome_original": null,
           "status": "🟢",
           "progresso": {
-            "texto": "9/11",
+            "texto": "9/12",
             "vistos": 9,
-            "total": 11
+            "total": 12
           },
           "proximo": {
             "texto": "1x10 - Gold 'F' / O Dourado \"F\"",

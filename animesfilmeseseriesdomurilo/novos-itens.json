@@ -2206,40 +2206,6 @@
     }
    }
   },
-  "lancamentos|Dragon Ball Super: Beerus|1x11": {
-   "hash": "fddda5779133fa66",
-   "desde": "2026-12-20T05:54-03:00",
-   "campos": {
-    "nome": {
-     "hash": "af6533b8671afb89",
-     "desde": "2026-12-20T05:54-03:00"
-    },
-    "nome_original": {
-     "hash": "2be88ca4242c76e8",
-     "desde": "2026-12-20T05:54-03:00"
-    },
-    "episodios": {
-     "hash": "e1c16650c6e64dd2",
-     "desde": "2026-12-20T05:54-03:00"
-    },
-    "brasil": {
-     "hash": "9ea25c6cfa20c020",
-     "desde": "2026-12-20T05:54-03:00"
-    },
-    "proximo": {
-     "hash": "ecc17750aee147d3",
-     "desde": "2026-12-20T05:54-03:00"
-    },
-    "ep_titulos": {
-     "hash": "f75d1c5d4d8f4596",
-     "desde": "2026-12-20T05:54-03:00"
-    },
-    "duracao": {
-     "hash": "d1e3ca772a8f8a49",
-     "desde": "2026-12-20T05:54-03:00"
-    }
-   }
-  },
   "lancamentos|Segurança Nacional|1x05": {
    "hash": "f5293dd2fad90b65",
    "desde": "2026-12-20T17:42-03:00",
@@ -2953,6 +2919,40 @@
     "texto": {
      "hash": "71853d76d7d1fdd3",
      "desde": "2026-12-26T06:48-03:00"
+    }
+   }
+  },
+  "lancamentos|Dragon Ball Super: Beerus|1x12": {
+   "hash": "92acad1e664fa4ab",
+   "desde": "2026-12-27T05:58-03:00",
+   "campos": {
+    "nome": {
+     "hash": "af6533b8671afb89",
+     "desde": "2026-12-27T05:58-03:00"
+    },
+    "nome_original": {
+     "hash": "2be88ca4242c76e8",
+     "desde": "2026-12-27T05:58-03:00"
+    },
+    "episodios": {
+     "hash": "2a2d691408017ce6",
+     "desde": "2026-12-27T05:58-03:00"
+    },
+    "brasil": {
+     "hash": "9ea25c6cfa20c020",
+     "desde": "2026-12-27T05:58-03:00"
+    },
+    "proximo": {
+     "hash": "ff8434b5075931de",
+     "desde": "2026-12-27T05:58-03:00"
+    },
+    "ep_titulos": {
+     "hash": "aaaabc5cf5bd503c",
+     "desde": "2026-12-27T05:58-03:00"
+    },
+    "duracao": {
+     "hash": "d1e3ca772a8f8a49",
+     "desde": "2026-12-27T05:58-03:00"
     }
    }
   }
