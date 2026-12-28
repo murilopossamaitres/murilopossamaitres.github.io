@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — domingo, 20 de dezembro de 2026",
-  "atualizado_em": "2026-12-28T09:48-03:00",
+  "atualizado_em": "2026-12-28T13:10-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -1230,6 +1230,55 @@
               }
             ]
           }
+        },
+        {
+          "titulo": "A Era do Gelo: Mundo de Lava",
+          "titulo_original": "Ice Age: Boiling Point",
+          "ano": "2027",
+          "tipo_lancamento": {
+            "emoji": "🏷️",
+            "rotulo": "Tipo de lançamento",
+            "valor": "cinema, depois aluguel/compra e streaming (20th Century Animation / 20th Century Studios; direção de John C. Donkin, produção de Lori Forte)",
+            "notas": []
+          },
+          "cinema_brasil": {
+            "emoji": "🎟️",
+            "rotulo": "Cinema no Brasil",
+            "valor": "quinta-feira, 28 de janeiro de 2027 (oficial no Brasil, 20th Century Studios / Disney)",
+            "notas": [
+              "Sexto filme principal da franquia A Era do Gelo, com retorno das vozes originais de Ray Romano (Manny), John Leguizamo (Sid), Denis Leary (Diego), Queen Latifah (Ellie) e Simon Pegg (Buck)",
+              "EUA: sexta-feira, 5 de fevereiro de 2027 (20th Century Studios)"
+            ]
+          },
+          "aluguel_compra": {
+            "emoji": "🛒",
+            "rotulo": "Aluguel e compra",
+            "valor": "sem data no Brasil",
+            "notas": [
+              "Data de aluguel e compra ainda não anunciada"
+            ],
+            "linhas": []
+          },
+          "streaming": {
+            "emoji": "📺",
+            "rotulo": "Streaming",
+            "valor": "sem data no Brasil",
+            "notas": [
+              "Plataforma e data de streaming no Brasil ainda não anunciadas (por ser da 20th Century Studios / Disney, o mais provável é o Disney+ depois da janela de cinema)"
+            ],
+            "linhas": []
+          },
+          "campos_novos": [
+            "titulo",
+            "titulo_original",
+            "ano",
+            "tipo_lancamento",
+            "cinema_brasil",
+            "aluguel_compra",
+            "streaming"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-29T00:00-03:00"
         },
         {
           "titulo": "Nárnia: O Sobrinho do Mago",

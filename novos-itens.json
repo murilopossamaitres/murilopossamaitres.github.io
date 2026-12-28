@@ -2887,6 +2887,48 @@
     }
    },
    "assinatura": "novidade-filme-v1"
+  },
+  "filmes|Ice Age: Boiling Point|2027": {
+   "hash": "dc276065c5dd35ff",
+   "desde": "2026-12-28T13:10-03:00",
+   "campos": {
+    "titulo": {
+     "hash": "0c585145892597be",
+     "desde": "2026-12-28T13:10-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "titulo_original": {
+     "hash": "b5a0131fc4e1d1cd",
+     "desde": "2026-12-28T13:10-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "ano": {
+     "hash": "a91b2ee6e16204bd",
+     "desde": "2026-12-28T13:10-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "tipo_lancamento": {
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-12-28T13:10-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "cinema_brasil": {
+     "hash": "9996961ec316c819",
+     "desde": "2026-12-28T13:10-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "aluguel_compra": {
+     "hash": "11ded836a3164ed4",
+     "desde": "2026-12-28T13:10-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "streaming": {
+     "hash": "c25a47c149d8f98d",
+     "desde": "2026-12-28T13:10-03:00",
+     "assinatura": "novidade-filme-v1"
+    }
+   },
+   "assinatura": "novidade-filme-v1"
   }
  }
 }
