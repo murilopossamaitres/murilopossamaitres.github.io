@@ -2741,8 +2741,8 @@
    "assinatura": "novidade-filme-v1"
   },
   "ativas_atrasadas|Harry Potter e a Pedra Filosofal": {
-   "hash": "e1fc5a3bd3c4d7e1",
-   "desde": "2026-12-26T05:46-03:00",
+   "hash": "0c0669af7c069598",
+   "desde": "2026-12-28T19:24-03:00",
    "campos": {
     "nome": {
      "hash": "a68432e67000c646",
@@ -2757,8 +2757,8 @@
      "desde": "2026-12-26T05:46-03:00"
     },
     "proximo": {
-     "hash": "dbea878c71f1daff",
-     "desde": "2026-12-26T05:46-03:00"
+     "hash": "d9048f61b41e8cec",
+     "desde": "2026-12-28T19:24-03:00"
     },
     "brasil": {
      "hash": "75c5cc678d122654",
@@ -2768,9 +2768,9 @@
      "hash": "874caf48c213cbe1",
      "desde": "2026-12-26T05:46-03:00"
     },
-    "notas:Título oficial no Brasil: \"Harry Potter e a Pedra Filosofal\" (HBO Max Brasil). Os episódios 1 e 2 estrearam juntos na sexta-feira, 25 de dezembro de 2026, às 5h. Nomes oficiais em português no Canal Max do Prime Video Brasil (conferido em 25/12/2026): 1x01 \"O Menino Que Sobreviveu\" e 1x02 \"O Chapéu Seletor\". Passou para Atrasadas em 26/12/2026, ainda sem nenhum episódio visto (0/2). O Bingers registra os dois como pendentes.": {
+    "notas:Título oficial no Brasil: \"Harry Potter e a Pedra Filosofal\" (HBO Max Brasil). Os episódios 1 e 2 estrearam juntos na sexta-feira, 25 de dezembro de 2026, às 5h. Nomes oficiais em português no Canal Max do Prime Video Brasil (conferido em 25/12/2026): 1x01 \"O Menino Que Sobreviveu\" e 1x02 \"O Chapéu Seletor\". 1x01 marcado como visto em 28/12/2026 (1/2); falta 1x02.": {
      "hash": "1",
-     "desde": "2026-12-26T05:46-03:00"
+     "desde": "2026-12-28T19:24-03:00"
     }
    }
   },

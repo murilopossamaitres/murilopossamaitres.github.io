@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — domingo, 20 de dezembro de 2026",
-  "atualizado_em": "2026-12-28T13:10-03:00",
+  "atualizado_em": "2026-12-28T19:24-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -548,20 +548,20 @@
           "nome_original": "Harry Potter and the Philosopher's Stone",
           "status": "🔴",
           "progresso": {
-            "texto": "0/2",
-            "vistos": 0,
+            "texto": "1/2",
+            "vistos": 1,
             "total": 2
           },
           "proximo": {
-            "texto": "1x01 - The Boy Who Lived / O Menino Que Sobreviveu",
-            "codigo": "1x01",
-            "titulo_en": "The Boy Who Lived",
-            "titulo_pt": "O Menino Que Sobreviveu",
+            "texto": "1x02 - The Sorting Hat / O Chapéu Seletor",
+            "codigo": "1x02",
+            "titulo_en": "The Sorting Hat",
+            "titulo_pt": "O Chapéu Seletor",
             "rotulo": "próximo"
           },
           "brasil": "HBO Max (1x01 e 1x02 no ar desde sexta-feira, 25 de dezembro de 2026, às 5h; os demais episódios saem aos domingos às 22h, de 3 de janeiro a 7 de fevereiro de 2027)",
           "notas": [
-            "Título oficial no Brasil: \"Harry Potter e a Pedra Filosofal\" (HBO Max Brasil). Os episódios 1 e 2 estrearam juntos na sexta-feira, 25 de dezembro de 2026, às 5h. Nomes oficiais em português no Canal Max do Prime Video Brasil (conferido em 25/12/2026): 1x01 \"O Menino Que Sobreviveu\" e 1x02 \"O Chapéu Seletor\". Passou para Atrasadas em 26/12/2026, ainda sem nenhum episódio visto (0/2). O Bingers registra os dois como pendentes."
+            "Título oficial no Brasil: \"Harry Potter e a Pedra Filosofal\" (HBO Max Brasil). Os episódios 1 e 2 estrearam juntos na sexta-feira, 25 de dezembro de 2026, às 5h. Nomes oficiais em português no Canal Max do Prime Video Brasil (conferido em 25/12/2026): 1x01 \"O Menino Que Sobreviveu\" e 1x02 \"O Chapéu Seletor\". 1x01 marcado como visto em 28/12/2026 (1/2); falta 1x02."
           ],
           "ep_titulos": {
             "1x01": {
