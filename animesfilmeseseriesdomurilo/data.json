@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — domingo, 20 de dezembro de 2026",
-  "atualizado_em": "2026-12-28T05:09-03:00",
+  "atualizado_em": "2026-12-28T05:57-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -777,10 +777,10 @@
             "total": 72
           },
           "proximo": {
-            "texto": "3x05 - Child Care / Paternidade",
+            "texto": "3x05 - Child Care / Cuidado à Criança",
             "codigo": "3x05",
             "titulo_en": "Child Care",
-            "titulo_pt": "Paternidade",
+            "titulo_pt": "Cuidado à Criança",
             "rotulo": "próximo",
             "duracao": "60 min"
           },

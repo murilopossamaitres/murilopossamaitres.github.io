@@ -326,8 +326,8 @@
    }
   },
   "finalizadas_atrasadas|9-1-1: Lone Star": {
-   "hash": "15c1cb5932b62d7c",
-   "desde": "2026-11-07T05:44-03:00",
+   "hash": "3d05436b83704d82",
+   "desde": "2026-12-28T05:57-03:00",
    "campos": {
     "nome": {
      "hash": "319fd17cab257709",
@@ -342,8 +342,8 @@
      "desde": "2026-10-22T08:00-03:00"
     },
     "proximo": {
-     "hash": "fb9e6bdf2fdd4f13",
-     "desde": "2026-11-07T05:44-03:00"
+     "hash": "c9408eb7ed2f82bd",
+     "desde": "2026-12-28T05:57-03:00"
     },
     "brasil": {
      "hash": "b368b8efa4a31f73",
