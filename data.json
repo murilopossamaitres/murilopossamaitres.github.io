@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — terça-feira, 29 de dezembro de 2026",
-  "atualizado_em": "2026-12-29T05:43-03:00",
+  "atualizado_em": "2026-12-29T05:45-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -1653,7 +1653,7 @@
             "rotulo": "Aluguel e compra",
             "valor": "disponível no Brasil",
             "notas": [
-              "A home da Claro tv+ também mostra o filme (tipo de oferta e preço não informados na página)"
+              "Claro tv+: está em «Lançamentos Para Alugar» (29/12/2026); preço não informado"
             ],
             "linhas": [
               {
@@ -1691,11 +1691,19 @@
                 "data_brasil": null,
                 "url": "https://www.primevideo.com/-/pt/detail/0KBTTMWWNXHS7FKF19BMXEMCNC",
                 "fonte": "Prime Video Brasil (29/12/2026): já disponível, «Alugar em UHD por R$ 18,90»; data exata da liberação no Brasil não divulgada"
+              },
+              {
+                "loja": "Claro tv+",
+                "tipo": "aluguel",
+                "preco": null,
+                "data_brasil": null,
+                "url": "https://www.clarotvmais.com.br/",
+                "fonte": "Claro tv+ (home, 29/12/2026): o filme «Batman - A Queda do Morcego Parte 2: A Missão» está na categoria «Lançamentos Para Alugar»; preço não informado"
               }
             ],
             "fonte_url": "https://www.primevideo.com/-/pt/detail/0KBTTMWWNXHS7FKF19BMXEMCNC",
             "fonte_nome": "Prime Video Brasil",
-            "obs": "29/12/2026: Prime Video Brasil liberou compra UHD (R$ 49,90) e aluguel UHD (R$ 18,90); em 15/12/2026 ainda estava indisponível. A data exata da liberação no Brasil não foi divulgada. A home da Claro tv+ também mostra o filme em 29/12/2026, sem informar tipo de oferta ou preço.",
+            "obs": "29/12/2026: Prime Video Brasil liberou compra UHD (R$ 49,90) e aluguel UHD (R$ 18,90); em 15/12/2026 ainda estava indisponível. A data exata da liberação no Brasil não foi divulgada. Na Claro tv+, o filme está na categoria «Lançamentos Para Alugar» da home em 29/12/2026, sem preço informado.",
             "verificado_em": "2026-12-29T05:42-03:00"
           },
           "campos_novos": [
