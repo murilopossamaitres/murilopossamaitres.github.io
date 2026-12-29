@@ -1,6 +1,6 @@
 {
-  "titulo": "📺 Séries — segunda-feira, 28 de dezembro de 2026",
-  "atualizado_em": "2026-12-28T21:59-03:00",
+  "titulo": "📺 Séries — terça-feira, 29 de dezembro de 2026",
+  "atualizado_em": "2026-12-29T05:43-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -665,7 +665,7 @@
           },
           "brasil": "Globoplay (1x05 no ar desde sexta-feira, 27 de novembro de 2026, segundo o Maratonr); no Canal Brasil saiu na sexta-feira, 27/11, às 22h, com reprises no sábado, 28/11, às 19h, e no domingo, 29/11, às 20h (O Universo da TV e meuguia.tv)",
           "notas": [
-            "Título oficial (série brasileira). O 1x04 \"Velhos Amigos\" foi visto em 24/11/2026. O 1x06 (\"Tempo que Corre, Verdade que Foge\") sai na sexta-feira, 4 de dezembro de 2026, e o final da temporada (1x07, \"Cair pra Cima\") na sexta-feira, 11 de dezembro de 2026. Não é final de temporada nem de série"
+            "Título oficial (série brasileira). O 1x04 \"Velhos Amigos\" foi visto em 24/11/2026. O 1x06 (\"Tempo Que Corre, Verdade Que Foge\") sai na sexta-feira, 4 de dezembro de 2026, e o final da temporada (1x07, \"Cair Pra Cima\") na sexta-feira, 11 de dezembro de 2026. Não é final de temporada nem de série"
           ]
         },
         {
@@ -1267,18 +1267,7 @@
               "Plataforma e data de streaming no Brasil ainda não anunciadas (por ser da 20th Century Studios / Disney, o mais provável é o Disney+ depois da janela de cinema)"
             ],
             "linhas": []
-          },
-          "campos_novos": [
-            "titulo",
-            "titulo_original",
-            "ano",
-            "tipo_lancamento",
-            "cinema_brasil",
-            "aluguel_compra",
-            "streaming"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-29T00:00-03:00"
+          }
         },
         {
           "titulo": "Nárnia: O Sobrinho do Mago",
@@ -1642,7 +1631,7 @@
           }
         },
         {
-          "titulo": "Batman: Knightfall Part 2: Knightquest",
+          "titulo": "Batman - A Queda do Morcego Parte 2: A Missão",
           "titulo_original": "Batman: Knightfall Part 2: Knightquest",
           "ano": "2026",
           "tipo_lancamento": {
@@ -1650,7 +1639,7 @@
             "rotulo": "Tipo de lançamento",
             "valor": "direto no digital (aluguel/compra), depois streaming",
             "notas": [
-              "Sem título oficial em português no Brasil até 10/12/2026: a Apple TV Brasil só tem a Parte 1 («Batman: A Queda do Morcego - Parte 1»); a Parte 2 não está nas lojas brasileiras. O nome em português do TMDB não é oficial e saiu do site; fica o título original"
+              "Título oficial no Brasil: «Batman - A Queda do Morcego Parte 2: A Missão» na Claro tv+; o Prime Video Brasil usa «Batman: A Queda Do Morcego Parte 2: A Missao»"
             ]
           },
           "cinema_brasil": {
@@ -1662,18 +1651,14 @@
           "aluguel_compra": {
             "emoji": "🛒",
             "rotulo": "Aluguel e compra",
-            "valor": null,
+            "valor": "disponível no Brasil",
             "notas": [
-              "EUA: terça-feira, 8 de dezembro de 2026 (data de fora, só referência; pré-venda aberta na Movies Anywhere com essa data, mas o site da Warner ainda fala em \"fim de 2026\")"
+              "A home da Claro tv+ também mostra o filme (tipo de oferta e preço não informados na página)"
             ],
             "linhas": [
               {
-                "loja": "Apple TV",
-                "texto": "sem data (estimativa no Brasil, não anunciada: junto com os EUA ou poucas semanas depois)"
-              },
-              {
                 "loja": "Prime Video (loja)",
-                "texto": "sem data (estimativa no Brasil, não anunciada: junto com os EUA ou poucas semanas depois)"
+                "texto": "disponível: compra UHD R$ 49,90 e aluguel UHD R$ 18,90"
               }
             ]
           },
@@ -1690,12 +1675,36 @@
             ]
           },
           "encomenda": {
-            "ofertas": [],
-            "fonte_url": "https://itunes.apple.com/lookup?id=6811235064&country=br",
-            "fonte_nome": "Apple TV Brasil",
-            "obs": "Pré-venda na Apple TV só nos EUA (lançamento digital lá em terça-feira, 15 de dezembro de 2026); o título não existe na loja brasileira | 15/12/2026: Prime Video BR (primevideo.com/-/pt/detail/0KBTTMWWNXHS7FKF19BMXEMCNC, território BR) tem a página do filme (data 14 de dez. de 2026), mas sem oferta: \"Este vídeo está indisponível no momento\"; Apple TV BR (API UTS e iTunes Search) sem resultado. Ainda sem pré-venda, compra ou aluguel no Brasil.",
-            "verificado_em": "2026-12-15T05:50-03:00"
-          }
+            "ofertas": [
+              {
+                "loja": "Prime Video",
+                "tipo": "compra",
+                "preco": "R$ 49,90 (UHD)",
+                "data_brasil": null,
+                "url": "https://www.primevideo.com/-/pt/detail/0KBTTMWWNXHS7FKF19BMXEMCNC",
+                "fonte": "Prime Video Brasil (29/12/2026): já disponível, «Comprar em UHD por R$ 49,90»; data exata da liberação no Brasil não divulgada"
+              },
+              {
+                "loja": "Prime Video",
+                "tipo": "aluguel",
+                "preco": "R$ 18,90 (UHD)",
+                "data_brasil": null,
+                "url": "https://www.primevideo.com/-/pt/detail/0KBTTMWWNXHS7FKF19BMXEMCNC",
+                "fonte": "Prime Video Brasil (29/12/2026): já disponível, «Alugar em UHD por R$ 18,90»; data exata da liberação no Brasil não divulgada"
+              }
+            ],
+            "fonte_url": "https://www.primevideo.com/-/pt/detail/0KBTTMWWNXHS7FKF19BMXEMCNC",
+            "fonte_nome": "Prime Video Brasil",
+            "obs": "29/12/2026: Prime Video Brasil liberou compra UHD (R$ 49,90) e aluguel UHD (R$ 18,90); em 15/12/2026 ainda estava indisponível. A data exata da liberação no Brasil não foi divulgada. A home da Claro tv+ também mostra o filme em 29/12/2026, sem informar tipo de oferta ou preço.",
+            "verificado_em": "2026-12-29T05:42-03:00"
+          },
+          "campos_novos": [
+            "titulo",
+            "aluguel_compra",
+            "encomenda"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-30T00:00-03:00"
         },
         {
           "titulo": "Batman: Knightfall Part 3: KnightsEnd",

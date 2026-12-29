@@ -850,8 +850,14 @@
      "pt": "Sangue de Marmota"
     },
     "1x06": {
-     "pt": "Tempo que Corre, Verdade que Foge",
-     "fonte": "Globoplay: título em português exibido no Por data do site em 17/12 e 18/12/2026. Série brasileira: o título original já é em português. Registrado em 19/12/2026 para o 1x06 voltar com o mesmo nome depois de sair da janela de 14 dias."
+     "pt": "Tempo Que Corre, Verdade Que Foge",
+     "fonte": "Globoplay (https://globoplay.globo.com/v/15294984/), conferido em 29/12/2026: Tempo Que Corre, Verdade Que Foge. Série brasileira: o título original já é em português; o mesmo nome original fica em EN e PT, como no 1x05.",
+     "en": "Tempo Que Corre, Verdade Que Foge"
+    },
+    "1x07": {
+     "en": "Cair Pra Cima",
+     "pt": "Cair Pra Cima",
+     "fonte": "Globoplay (https://globoplay.globo.com/v/15318319/), conferido em 29/12/2026: Cair Pra Cima. Série brasileira: o título original já é em português; o mesmo nome original fica em EN e PT, como no 1x05."
     }
    },
    "nota": "Série brasileira: o título original já é em português.",
@@ -1189,8 +1195,8 @@
     },
     "6x06": {
      "en": "London Bridges",
-     "pt": null,
-     "fonte": "EN: TVmaze (15/12/2026); Disney+ BR ainda lista só até o 6x4."
+     "pt": "As Pontes de Londres",
+     "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-ef31c7e1-cd0f-4e07-848d-1cbfedb50ddf, página da T6, pt-br), conferido em 29/12/2026: \"T6:E6 As Pontes de Londres\"; página en-gb: \"S6:E6 London Bridges\"."
     }
    },
    "datas": {
