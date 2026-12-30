@@ -1,1507 +1,1512 @@
 {
- "_leia": "Títulos de cada episódio da tabela 'Atrasados por data' (build.py). en = nome original; pt = nome OFICIAL no catálogo do streaming que exibe a série no Brasil (null = o catálogo não publica: aparece 'sem título em português'; nunca traduzir por conta própria). nota = linha pequena embaixo dos episódios da série. lotes = datas de lançamento no Brasil que não estão no campo 'brasil' do data.json. Base: página de referência salva em 28/11/2026 12h44. Episódio novo que entrar na tabela sem título aqui: o build usa o título em inglês do data.json/Bingers e marca o português como 'sem título em português' até alguém conferir no streaming e acrescentar aqui.",
- "series": {
-  "Carrie, a Estranha": {
-   "eps": {
-    "1x05": {
-     "en": "Physical Education",
-     "pt": "Educação Física",
-     "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0QHLPZ8O1W9VTEDNG03QCGAPI2; lá em maiúsculas), conferido em 29/11/2026"
+  "_leia": "Títulos de cada episódio da tabela 'Atrasados por data' (build.py). en = nome original; pt = nome OFICIAL no catálogo do streaming que exibe a série no Brasil (null = o catálogo não publica: aparece 'sem título em português'; nunca traduzir por conta própria). nota = linha pequena embaixo dos episódios da série. lotes = datas de lançamento no Brasil que não estão no campo 'brasil' do data.json. Base: página de referência salva em 28/11/2026 12h44. Episódio novo que entrar na tabela sem título aqui: o build usa o título em inglês do data.json/Bingers e marca o português como 'sem título em português' até alguém conferir no streaming e acrescentar aqui.",
+  "series": {
+    "Carrie, a Estranha": {
+      "eps": {
+        "1x05": {
+          "en": "Physical Education",
+          "pt": "Educação Física",
+          "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0QHLPZ8O1W9VTEDNG03QCGAPI2; lá em maiúsculas), conferido em 29/11/2026"
+        },
+        "1x06": {
+          "en": "Home Economics",
+          "pt": "Economia Básica",
+          "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0QHLPZ8O1W9VTEDNG03QCGAPI2; lá em maiúsculas), conferido em 29/11/2026"
+        },
+        "1x07": {
+          "en": "Romantic Literature",
+          "pt": "Literatura Romântica",
+          "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0QHLPZ8O1W9VTEDNG03QCGAPI2; lá em maiúsculas), conferido em 29/11/2026"
+        },
+        "1x08": {
+          "en": "AP Physics",
+          "pt": "Física Avançada",
+          "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0QHLPZ8O1W9VTEDNG03QCGAPI2; lá em maiúsculas), conferido em 29/11/2026"
+        }
+      }
     },
-    "1x06": {
-     "en": "Home Economics",
-     "pt": "Economia Básica",
-     "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0QHLPZ8O1W9VTEDNG03QCGAPI2; lá em maiúsculas), conferido em 29/11/2026"
+    "Grey's Anatomy": {
+      "eps": {
+        "22x09": {
+          "en": "Fortunate Son",
+          "pt": "Filho Sortudo",
+          "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-bfd6ba83-5fff-46f8-abae-76f1796c1c8e), conferido em 06/12/2026 (horário de Brasília): a página pt-br lista a T22 inteira com nomes em português. Na página en-br da mesma entidade estão os nomes em inglês."
+        },
+        "22x10": {
+          "en": "Strip That Down",
+          "pt": "Tira Tudo",
+          "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-bfd6ba83-5fff-46f8-abae-76f1796c1c8e), conferido em 06/12/2026 (horário de Brasília): a página pt-br lista a T22 inteira com nomes em português. Na página en-br da mesma entidade estão os nomes em inglês."
+        },
+        "22x11": {
+          "en": "(If You Want It) Do It Yourself",
+          "pt": "Se Quiser, Faça Você Mesmo",
+          "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-bfd6ba83-5fff-46f8-abae-76f1796c1c8e), conferido em 06/12/2026 (horário de Brasília): a página pt-br lista a T22 inteira com nomes em português. Na página en-br da mesma entidade estão os nomes em inglês."
+        },
+        "22x12": {
+          "en": "Get Lucky",
+          "pt": "Se Dando Bem",
+          "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-bfd6ba83-5fff-46f8-abae-76f1796c1c8e), conferido em 06/12/2026 (horário de Brasília): a página pt-br lista a T22 inteira com nomes em português. Na página en-br da mesma entidade estão os nomes em inglês."
+        },
+        "22x13": {
+          "en": "Love the Way You Lie",
+          "pt": "Adoro o Jeito Que Você Mente",
+          "fonte": "Disney+ BR (disneyplus.com/pt-br/browse/entity-bfd6ba83-5fff-46f8-abae-76f1796c1c8e), conferido em 02/12/2026 (horário de Brasília)"
+        },
+        "22x14": {
+          "en": "Wrecking Ball",
+          "pt": "Bola de Demolição",
+          "fonte": "Disney+ BR (disneyplus.com/pt-br/browse/entity-bfd6ba83-5fff-46f8-abae-76f1796c1c8e), conferido em 02/12/2026 (horário de Brasília)"
+        },
+        "22x15": {
+          "en": "Take Me to the River",
+          "pt": "Leve-me para o Rio",
+          "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-bfd6ba83-5fff-46f8-abae-76f1796c1c8e), conferido de novo em 03/12/2026 (horário de Brasília): T22:E15 «Leve-me para o Rio», T22:E16 «Ainda Sinto». A T22 inteira está listada no catálogo (18 episódios). Data de lançamento no Brasil: 07/10/2026 (Guia Disney+ Brasil, lote da T22)."
+        },
+        "22x16": {
+          "en": "Feel It Still",
+          "pt": "Ainda Sinto",
+          "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-bfd6ba83-5fff-46f8-abae-76f1796c1c8e), conferido de novo em 03/12/2026 (horário de Brasília): T22:E15 «Leve-me para o Rio», T22:E16 «Ainda Sinto». A T22 inteira está listada no catálogo (18 episódios). Data de lançamento no Brasil: 07/10/2026 (Guia Disney+ Brasil, lote da T22)."
+        },
+        "22x17": {
+          "en": "Through the Fire",
+          "pt": "Através do Fogo",
+          "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-bfd6ba83-5fff-46f8-abae-76f1796c1c8e), conferido de novo em 03/12/2026 (horário de Brasília): T22:E17 «Através do Fogo». Na página en-br da mesma entidade: S22:E17 «Through the Fire». Data de lançamento no Brasil: 07/10/2026 (Guia Disney+ Brasil, lote da T22)."
+        },
+        "22x18": {
+          "en": "Bridge Over Troubled Water",
+          "pt": "Ponte Sobre Água Turbulentas",
+          "fonte": "Disney+ BR (disneyplus.com/pt-br/browse/entity-bfd6ba83-5fff-46f8-abae-76f1796c1c8e), conferido em 02/12/2026 (horário de Brasília); conferido de novo em 06/12/2026 (horário de Brasília) na mesma página do Disney+ BR."
+        },
+        "22x08": {
+          "en": "Heavy on Me",
+          "pt": "Pesado em Mim",
+          "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-bfd6ba83-5fff-46f8-abae-76f1796c1c8e), conferido em 06/12/2026 (horário de Brasília): a página pt-br lista a T22 inteira com nomes em português. Na página en-br da mesma entidade estão os nomes em inglês."
+        }
+      },
+      "lotes": [
+        {
+          "de": "22x01",
+          "ate": "22x18",
+          "data": "2026-10-07",
+          "fonte": "Guia Disney+ Brasil (outubro): T22 inteira no Disney+ em 07/10/2026; resumo de 07/10"
+        }
+      ]
     },
-    "1x07": {
-     "en": "Romantic Literature",
-     "pt": "Literatura Romântica",
-     "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0QHLPZ8O1W9VTEDNG03QCGAPI2; lá em maiúsculas), conferido em 29/11/2026"
+    "Avatar: Os Sete Refúgios": {
+      "eps": {
+        "1x01": {
+          "en": "On the Horizon",
+          "pt": "No horizonte",
+          "fonte": "Apple TV BR (API UTS storefront Brasil, canal Paramount+; página tv.apple.com/br/show/avatar-os-sete-refugios), conferido em 08/12/2026; mesmo nome na Wikipédia pt e no Catálogo TV; página do Paramount+ BR não acessível sem navegador"
+        },
+        "1x02": {
+          "en": "Into the Storm",
+          "pt": "Na tempestade",
+          "fonte": "Apple TV BR (API UTS storefront Brasil, canal Paramount+; página tv.apple.com/br/show/avatar-os-sete-refugios), conferido em 08/12/2026; mesmo nome na Wikipédia pt e no Catálogo TV; página do Paramount+ BR não acessível sem navegador"
+        },
+        "1x03": {
+          "en": "The Order",
+          "pt": "A ordem",
+          "fonte": "Apple TV BR (API UTS storefront Brasil, canal Paramount+; página tv.apple.com/br/show/avatar-os-sete-refugios), conferido em 08/12/2026; mesmo nome na Wikipédia pt e no Catálogo TV; página do Paramount+ BR não acessível sem navegador"
+        },
+        "1x04": {
+          "en": "The Faceless",
+          "pt": "Os sem-rosto",
+          "fonte": "PT oficial: Apple TV BR, canal Paramount+ (API UTS, storefront Brasil sf=143503, locale pt-BR), conferido em 08/12/2026 (horário de Brasília): 1x04 «Os sem-rosto». EN: «The Faceless» (mesma API, locale en-US; Bingers). Antes: não conferido no streaming oficial BR em 29/11/2026 (tradução própria/fonte secundária removida; regra do Murilo) (eram TMDB/Séries em Cena; Paramount+ BR não conferido)"
+        },
+        "1x05": {
+          "en": "The One Left Behind",
+          "pt": "Aquele deixado para trás",
+          "fonte": "PT oficial: Apple TV BR, canal Paramount+ (API UTS, storefront Brasil sf=143503, locale pt-BR), conferido em 08/12/2026 (horário de Brasília): 1x05 «Aquele deixado para trás». EN: «The One Left Behind» (mesma API, locale en-US; Bingers). Antes: não conferido no streaming oficial BR em 29/11/2026 (tradução própria/fonte secundária removida; regra do Murilo) (eram TMDB/Séries em Cena; Paramount+ BR não conferido)"
+        },
+        "1x06": {
+          "en": "Night of the Afflicted",
+          "pt": "A noite dos afligidos",
+          "fonte": "PT oficial: Apple TV BR, canal Paramount+ (API UTS, storefront Brasil sf=143503, locale pt-BR), conferido em 08/12/2026 (horário de Brasília): 1x06 «A noite dos afligidos». EN: «Night of the Afflicted» (mesma API, locale en-US; Bingers). Antes: não conferido no streaming oficial BR em 29/11/2026 (tradução própria/fonte secundária removida; regra do Murilo) (eram TMDB/Séries em Cena; Paramount+ BR não conferido)"
+        },
+        "1x07": {
+          "en": "What Lies Beneath",
+          "pt": "O que está por baixo",
+          "fonte": "PT oficial: Apple TV BR, canal Paramount+ (API UTS, storefront Brasil sf=143503, locale pt-BR), conferido em 08/12/2026 (horário de Brasília): 1x07 «O que está por baixo». EN: «What Lies Beneath» (mesma API, locale en-US; Bingers). Antes: não conferido no streaming oficial BR em 29/11/2026 (tradução própria/fonte secundária removida; regra do Murilo) (eram TMDB/Séries em Cena; Paramount+ BR não conferido)"
+        },
+        "1x08": {
+          "en": "The Envoys: Part One",
+          "pt": "Os emissários: parte um",
+          "fonte": "PT oficial: Apple TV BR, canal Paramount+ (API UTS, storefront Brasil sf=143503, locale pt-BR), conferido em 08/12/2026 (horário de Brasília): 1x08 «Os emissários: parte um». EN: «The Envoys: Part One» (mesma API, locale en-US; Bingers). Antes: não conferido no streaming oficial BR em 29/11/2026 (tradução própria/fonte secundária removida; regra do Murilo) (eram TMDB/Séries em Cena; Paramount+ BR não conferido)"
+        },
+        "1x09": {
+          "en": "The Envoys: Part Two",
+          "pt": "Os emissários: parte dois",
+          "fonte": "PT oficial: Apple TV BR, canal Paramount+ (API UTS, storefront Brasil sf=143503, locale pt-BR), conferido em 08/12/2026 (horário de Brasília): 1x09 «Os emissários: parte dois». EN: «The Envoys: Part Two» (mesma API, locale en-US; Bingers). Antes: não conferido no streaming oficial BR em 29/11/2026 (tradução própria/fonte secundária removida; regra do Murilo) (eram TMDB/Séries em Cena; Paramount+ BR não conferido)"
+        },
+        "1x10": {
+          "en": "Ghosts and Spirits",
+          "pt": "Fantasmas e espíritos",
+          "fonte": "PT oficial: Apple TV BR, canal Paramount+ (API UTS, storefront Brasil sf=143503, locale pt-BR), conferido em 08/12/2026 (horário de Brasília): 1x10 «Fantasmas e espíritos». EN: «Ghosts and Spirits» (mesma API, locale en-US; Bingers). Antes: não conferido no streaming oficial BR em 29/11/2026 (tradução própria/fonte secundária removida; regra do Murilo) (eram TMDB/Séries em Cena; Paramount+ BR não conferido)"
+        },
+        "1x11": {
+          "en": "Battle of the Ruins",
+          "pt": "Batalha pelas ruínas",
+          "fonte": "PT oficial: Apple TV BR, canal Paramount+ (API UTS, storefront Brasil sf=143503, locale pt-BR), conferido em 08/12/2026 (horário de Brasília): 1x11 «Batalha pelas ruínas». EN: «Battle of the Ruins» (mesma API, locale en-US; Bingers). Antes: não conferido no streaming oficial BR em 29/11/2026 (tradução própria/fonte secundária removida; regra do Murilo) (eram TMDB/Séries em Cena; Paramount+ BR não conferido)"
+        },
+        "1x12": {
+          "en": "The Dome",
+          "pt": "O domo",
+          "fonte": "PT oficial: Apple TV BR, canal Paramount+ (API UTS, storefront Brasil sf=143503, locale pt-BR), conferido em 08/12/2026 (horário de Brasília): 1x12 «O domo». EN: «The Dome» (mesma API, locale en-US; Bingers). Antes: não conferido no streaming oficial BR em 29/11/2026 (tradução própria/fonte secundária removida; regra do Murilo) (eram TMDB/Séries em Cena; Paramount+ BR não conferido)"
+        },
+        "1x13": {
+          "en": "The Root Chakra",
+          "pt": "O chacra raíz",
+          "fonte": "PT oficial: Apple TV BR, canal Paramount+ (API UTS, storefront Brasil sf=143503, locale pt-BR), conferido em 08/12/2026 (horário de Brasília): 1x13 «O chacra raíz». EN: «The Root Chakra» (mesma API, locale en-US; Bingers). Antes: não conferido no streaming oficial BR em 29/11/2026 (tradução própria/fonte secundária removida; regra do Murilo) (eram TMDB/Séries em Cena; Paramount+ BR não conferido)"
+        }
+      },
+      "nome_en": "Avatar: Seven Havens",
+      "nome_pt": "Avatar: Os Sete Refúgios",
+      "nome_fonte": "Apple TV BR (canal Paramount+)"
     },
-    "1x08": {
-     "en": "AP Physics",
-     "pt": "Física Avançada",
-     "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0QHLPZ8O1W9VTEDNG03QCGAPI2; lá em maiúsculas), conferido em 29/11/2026"
+    "Kill Jackie": {
+      "eps": {
+        "1x01": {
+          "en": "Burning Down the House",
+          "pt": "Episódio 1",
+          "generico": true,
+          "fonte": "Globoplay lista os 8 episódios só como \"Episódio 1\" a \"Episódio 8\" (nome genérico do streaming)"
+        },
+        "1x02": {
+          "en": "Invaders Must Die",
+          "pt": "Episódio 2",
+          "generico": true,
+          "fonte": "Globoplay lista os 8 episódios só como \"Episódio 1\" a \"Episódio 8\" (nome genérico do streaming)"
+        },
+        "1x03": {
+          "en": "She's Gone",
+          "pt": "Episódio 3",
+          "generico": true,
+          "fonte": "Globoplay lista os 8 episódios só como \"Episódio 1\" a \"Episódio 8\" (nome genérico do streaming)"
+        },
+        "1x04": {
+          "en": "Cocaine Blues",
+          "pt": "Episódio 4",
+          "generico": true,
+          "fonte": "Globoplay lista os 8 episódios só como \"Episódio 1\" a \"Episódio 8\" (nome genérico do streaming)"
+        },
+        "1x05": {
+          "en": "Here She Comes",
+          "pt": "Episódio 5",
+          "generico": true,
+          "fonte": "Globoplay lista os 8 episódios só como \"Episódio 1\" a \"Episódio 8\" (nome genérico do streaming)"
+        },
+        "1x06": {
+          "en": "Me and the Devil",
+          "pt": "Episódio 6",
+          "generico": true,
+          "fonte": "Globoplay lista os 8 episódios só como \"Episódio 1\" a \"Episódio 8\" (nome genérico do streaming)"
+        },
+        "1x07": {
+          "en": "The Mamas & the Papas",
+          "pt": "Episódio 7",
+          "generico": true,
+          "fonte": "Globoplay lista os 8 episódios só como \"Episódio 1\" a \"Episódio 8\" (nome genérico do streaming)"
+        },
+        "1x08": {
+          "en": "Wind of Change",
+          "pt": "Episódio 8",
+          "generico": true,
+          "fonte": "Globoplay lista os 8 episódios só como \"Episódio 1\" a \"Episódio 8\" (nome genérico do streaming)"
+        }
+      },
+      "nota": "O Globoplay lista os 8 episódios apenas como Episódio 1 a Episódio 8, sem título em português.",
+      "nome_en": "Kill Jackie",
+      "nome_pt": "Kill Jackie: Acerto de Contas",
+      "nome_fonte": "Gshow (Globo), 15/10/2026"
+    },
+    "Cyberpunk: Mercenários": {
+      "eps": {
+        "2x01": {
+          "en": "Last Chance for a Slow Dance",
+          "pt": "Última chance para uma dança",
+          "fonte": "Netflix Brasil (lista da 2ª temporada, citada por Telaverso/Mundo dos Heróis), conferido em 29/11/2026"
+        },
+        "2x02": {
+          "en": "Give Me Another Day",
+          "pt": "Me dá mais um dia",
+          "fonte": "Netflix Brasil (lista da 2ª temporada, citada por Telaverso/Mundo dos Heróis), conferido em 29/11/2026"
+        },
+        "2x03": {
+          "en": "0+2=1",
+          "pt": "0+2=1",
+          "fonte": "Netflix Brasil (lista da 2ª temporada, citada por Telaverso/Mundo dos Heróis), conferido em 29/11/2026"
+        },
+        "2x04": {
+          "en": "Someone That I Used to Know",
+          "pt": "Alguém que eu conhecia",
+          "fonte": "Netflix Brasil (lista da 2ª temporada, citada por Telaverso/Mundo dos Heróis), conferido em 29/11/2026"
+        },
+        "2x05": {
+          "en": "Fades (Pass the Distance)",
+          "pt": "Além da Distância",
+          "fonte": "Netflix Brasil (lista da 2ª temporada, citada por Telaverso/Mundo dos Heróis), conferido em 29/11/2026"
+        },
+        "2x06": {
+          "en": "Everything Hate",
+          "pt": "Ódio Total",
+          "fonte": "Netflix Brasil (lista da 2ª temporada, citada por Telaverso/Mundo dos Heróis), conferido em 29/11/2026"
+        },
+        "2x07": {
+          "en": "To the Depths With You",
+          "pt": "Para as profundezas com você",
+          "fonte": "Netflix Brasil (lista da 2ª temporada, citada por Telaverso/Mundo dos Heróis), conferido em 29/11/2026 | 13/12/2026: EN conferido direto na página da Netflix Brasil (br-en/title/81054853): \"To the Depths With You\" (maiúscula em \"With\"); PT \"Para as profundezas com você\" confirmado."
+        },
+        "2x08": {
+          "en": "Serce",
+          "pt": "Coração",
+          "fonte": "Netflix Brasil (lista da 2ª temporada, citada por Telaverso/Mundo dos Heróis), conferido em 29/11/2026"
+        },
+        "2x09": {
+          "en": "Strictly Reserved For You",
+          "pt": "Reservado só para você",
+          "fonte": "Netflix Brasil (lista da 2ª temporada, citada por Telaverso/Mundo dos Heróis), conferido em 29/11/2026 | 13/12/2026: EN conferido direto na página da Netflix Brasil (br-en/title/81054853): \"Strictly Reserved For You\" (maiúscula em \"For\"); PT \"Reservado só para você\" confirmado."
+        },
+        "2x10": {
+          "en": "Then Everyone Went Home",
+          "pt": "Então todos foram para casa",
+          "fonte": "Netflix Brasil (lista da 2ª temporada, citada por Telaverso/Mundo dos Heróis), conferido em 29/11/2026"
+        }
+      },
+      "nome_en": "Cyberpunk: Edgerunners",
+      "nome_pt": "Cyberpunk: Mercenários",
+      "nome_fonte": "Netflix Tudum pt-BR"
+    },
+    "De Mal a Pior": {
+      "eps": {
+        "1x01": {
+          "en": "Ethan",
+          "pt": "Ethan"
+        },
+        "1x02": {
+          "en": "Abi",
+          "pt": "Abi"
+        },
+        "1x03": {
+          "en": "Sam",
+          "pt": "Sam"
+        },
+        "1x04": {
+          "en": "Abi / Ethan / Sam",
+          "pt": "Abi / Ethan / Sam",
+          "fonte": "Apple TV BR, API UTS (storefront 143503, pt-BR; canal Paramount+), conferido em 10/12/2026 (horário de Brasília): E4 «Abi / Ethan / Sam». O mesmo nome aparece no catálogo en-US da Apple TV (antes o EN estava como «Everyone Else is Taken», vindo de fonte secundária)."
+        },
+        "1x05": {
+          "en": "Stop All The Cocks",
+          "pt": "Parem Todos os Paus",
+          "fonte": "Apple TV BR, API UTS (storefront 143503, pt-BR; canal Paramount+), conferido em 10/12/2026 (horário de Brasília): E5 «Parem Todos os Paus». EN: catálogo en-US da Apple TV, «Stop All The Cocks». Reconferido em 15/12/2026 (horário de Brasília) na Apple TV BR (pt-BR e en-US) e no JustWatch BR: sem mudança."
+        },
+        "1x06": {
+          "en": "People Team",
+          "pt": "Time de Gente",
+          "fonte": "Apple TV BR, API UTS (storefront 143503, pt-BR; canal Paramount+), conferido em 10/12/2026 (horário de Brasília): E6 «Time de Gente». EN: catálogo en-US da Apple TV, «People Team». Reconferido em 15/12/2026 (horário de Brasília) na Apple TV BR (pt-BR e en-US) e no JustWatch BR: sem mudança."
+        }
+      },
+      "nome_en": "It Gets Worse",
+      "nome_pt": "De Mal a Pior",
+      "nome_fonte": "Apple TV BR (canal Paramount+)"
+    },
+    "O Senhor dos Anéis: Os Anéis de Poder": {
+      "eps": {
+        "3x01": {
+          "en": "Marnûkh",
+          "pt": "Marnûkh"
+        },
+        "3x02": {
+          "en": "The Gift of Men",
+          "pt": "A Dádiva dos Homens"
+        },
+        "3x03": {
+          "en": "The Secret Fire",
+          "pt": "O Fogo Secreto"
+        },
+        "3x04": {
+          "en": "Gundabad",
+          "pt": "Gundabad"
+        },
+        "3x05": {
+          "en": "The Lady of Lórien",
+          "pt": "A Senhora de Lórien",
+          "fonte": "Prime Video, página da 3ª temporada em pt-BR"
+        },
+        "3x06": {
+          "en": "From Valinor",
+          "pt": "De Valinor",
+          "fonte": "Prime Video, página da 3ª temporada em pt-BR"
+        },
+        "3x07": {
+          "en": "Orodruin",
+          "pt": "Orodruin",
+          "fonte": "Prime Video, página da 3ª temporada em pt-BR"
+        },
+        "3x08": {
+          "en": "The Doom of Men",
+          "pt": "A Ruína dos Homens",
+          "fonte": "Prime Video, página da 3ª temporada em pt-BR"
+        }
+      },
+      "nome_en": "The Lord of the Rings: The Rings of Power",
+      "nome_pt": "O Senhor dos Anéis: Os Anéis de Poder",
+      "nome_fonte": "Prime Video BR"
+    },
+    "Dragon Ball Super: Beerus": {
+      "eps": {
+        "1x07": {
+          "en": "Resurrection 'F'",
+          "pt": "Ressurreição \"F\"",
+          "fonte": "Crunchyroll Brasil (https://www.crunchyroll.com/pt-br/series/GT00389311/dragon-ball-super-beerus), conferido no navegador em 08/12/2026. Titulo pt-BR exibido: Ressurreição \"F\".",
+          "generico": false
+        },
+        "1x08": {
+          "en": "Revenge 'F'",
+          "pt": "Vingança \"F\"",
+          "fonte": "Crunchyroll Brasil (https://www.crunchyroll.com/pt-br/series/GT00389311/dragon-ball-super-beerus), conferido no navegador em 08/12/2026. Titulo pt-BR exibido: Vingança \"F\".",
+          "generico": false
+        },
+        "1x09": {
+          "en": "Clash 'F'",
+          "pt": "Confronto \"F\"",
+          "fonte": "Crunchyroll Brasil (https://www.crunchyroll.com/pt-br/series/GT00389311/dragon-ball-super-beerus), conferido no navegador em 08/12/2026. Titulo pt-BR exibido: Confronto \"F\".",
+          "generico": false
+        },
+        "1x10": {
+          "en": "Gold 'F'",
+          "pt": "O Dourado \"F\"",
+          "fonte": "Crunchyroll Brasil (https://www.crunchyroll.com/pt-br/watch/GE00389322JAJP/gold-f), conferido em 14/12/2026: E10 - O Dourado \"F\" (13/12/2026, legendado). EN: Gold 'F' (TVmaze/Crunchyroll). Em 13/12 a lista pt-BR só ia até o E9.",
+          "generico": false
+        },
+        "1x11": {
+          "en": "Climax 'F'",
+          "pt": "Clímax \"F\"",
+          "fonte": "PT oficial: canal Crunchyroll no Prime Video Brasil (https://www.primevideo.com/-/pt/detail/0QK5MA42AVA9Y63U1WWTNWKIEZ, página pt-BR), conferido em 21/12/2026 (horário de Brasília): 11. «Clímax \"F\"» (EN: Climax 'F'). Página salva em ../avisos-series/raw-2026-12-21/pv-dbbeerus-pt.html. Antes: PT ainda não lançado (17/12/2026).",
+          "generico": false
+        },
+        "1x12": {
+          "en": "Universe 6's God of Destruction",
+          "pt": "O Deus da Destruição do 6º Universo",
+          "fonte": "PT oficial: canal Crunchyroll no Prime Video Brasil (https://www.primevideo.com/-/pt/detail/0QK5MA42AVA9Y63U1WWTNWKIEZ, página pt-BR), conferido em 28/12/2026 às 05h08 (horário de Brasília), e atualização recebida do Banco Jota.ai às 05h07: «O Deus da Destruição do 6º Universo» (EN: Universe 6's God of Destruction, TVmaze).",
+          "generico": false
+        }
+      },
+      "horario": {
+        "hora": "13h",
+        "fonte": "Crunchyroll BR, domingos às 13h (Geekdama, 28/11/2026)"
+      },
+      "datas": {
+        "1x09": {
+          "data": "2026-12-06",
+          "hora": "13h",
+          "fonte": "Crunchyroll BR, domingos às 13h (1x07 em 22/11 e 1x08 em 29/11 conferidos); o 1x09 segue a regra semanal, ainda sem conferir na página da Crunchyroll"
+        },
+        "1x10": {
+          "data": "2026-12-13",
+          "hora": "13h",
+          "fonte": "Crunchyroll BR, domingo 13/12/2026 às 13h (Critical Hits 10/12 e Observatório do Cinema 12/12); Fuji TV 23h15 JST = 11h15 em Brasília"
+        },
+        "1x11": {
+          "data": "2026-12-20",
+          "hora": "13h",
+          "fonte": "Crunchyroll BR, domingos às 13h (AdoroCinema: episódio 11 em 20/12/2026; Geekdama 16/12/2026: episódio 11 em 20/12); TVmaze 1x11 «Climax 'F'» 20/12."
+        },
+        "1x12": {
+          "data": "2026-12-27",
+          "hora": "13h",
+          "fonte": "Crunchyroll BR, domingos às 13h (AdoroCinema: episódio 12 em 27/12/2026; Geekdama 16/12/2026: episódio 12 em 27/12, pausa em 03/01/2027); TVmaze 1x12 «Episode 12» 27/12."
+        },
+        "1x13": {
+          "data": "2027-01-10",
+          "hora": "13h",
+          "fonte": "Crunchyroll BR, domingo 10/01/2027 às 13h (pausa em 03/01/2027 já registrada pela Geekdama e confirmada na atualização do Banco Jota.ai em 28/12/2026 às 05h07)."
+        }
+      }
+    },
+    "O Instituto": {
+      "eps": {
+        "2x03": {
+          "en": "Double Cross",
+          "pt": "Traição",
+          "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0J8LDPABXVU54GXLP5LIHKWXKG, Temporada 2), conferido em 29/11/2026"
+        },
+        "2x04": {
+          "en": "Truth and Consequences",
+          "pt": "Verdade e Consequência",
+          "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0J8LDPABXVU54GXLP5LIHKWXKG, Temporada 2), conferido em 29/11/2026"
+        },
+        "2x01": {
+          "en": "The Reckoning",
+          "pt": "Acerto de Contas",
+          "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0J8LDPABXVU54GXLP5LIHKWXKG, Temporada 2), conferido em 29/11/2026 | EN: Prime Video BR página en (https://www.primevideo.com/-/en/detail/0J8LDPABXVU54GXLP5LIHKWXKG), conferido em 30/12/2026: episódio 1 «The Reckoning». PT já conferido: «Acerto de Contas»."
+        },
+        "2x02": {
+          "en": "The Sanctuary",
+          "pt": "Santuário",
+          "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0J8LDPABXVU54GXLP5LIHKWXKG, Temporada 2), conferido em 29/11/2026"
+        },
+        "2x05": {
+          "en": "The Scraper",
+          "pt": "O Raspador",
+          "fonte": "Prime Video BR / MGM+ (https://www.primevideo.com/-/pt/detail/0J8LDPABXVU54GXLP5LIHKWXKG, Temporada 2), conferido em 06/12/2026 (horário de Brasília): a lista oficial exibe «5. O Raspador». O catálogo lista 2x01 a 2x05; 2x06 a 2x08 ainda não aparecem."
+        },
+        "2x08": {
+          "en": "The Other Side",
+          "pt": "O Outro Lado",
+          "fonte": "Prime Video BR / MGM+ (https://www.primevideo.com/-/pt/detail/0J8LDPABXVU54GXLP5LIHKWXKG, Temporada 2), conferido em 14/12/2026: «8. O Outro Lado». EN: The Other Side (MGM+)."
+        },
+        "2x06": {
+          "en": "Hinge",
+          "pt": "Dobradiça",
+          "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0J8LDPABXVU54GXLP5LIHKWXKG, Temporada 2), conferido em 13/12/2026: «6. Dobradiça»"
+        },
+        "2x07": {
+          "en": "Break On Through",
+          "pt": "Rompa as Barreiras",
+          "fonte": "EN: MGM+ (títulos oficiais divulgados em 08/11/2026, Ben Barnes Fan/Series em Cena). Prime Video BR ainda não lista o 2x07 em português (14/12/2026). | PT: Prime Video BR / MGM+ (https://www.primevideo.com/-/pt/detail/0J8LDPABXVU54GXLP5LIHKWXKG, Temporada 2), conferido em 20/12/2026 (horário de Brasília): «7. Rompa as Barreiras». EN: Break On Through."
+        }
+      },
+      "datas": {
+        "2x04": {
+          "data": "2026-11-29",
+          "fonte": "MGM+ BR (canal no Prime Video): domingo, 29 de novembro de 2026 (confirmado pela @mgmplus no X em 25/11 e em 29/11, segundo as notas do card); o releaseDate do Prime Video BR vem um dia antes (2x04 28/11). Consta na aba Por data publicada até 13/12/2026. | REPOSTO 20/12/2026: o 2x04 tinha sumido da aba Por data a partir de 14/12/2026, quando a data 29/11 saiu da janela de 14 dias do calendário (ele só vinha do Bingers/notas, sem data conferida registrada aqui)."
+        },
+        "2x05": {
+          "data": "2026-12-06",
+          "fonte": "MGM+ BR (canal no Prime Video), semanal aos domingos (2x04 em 29/11 e o final 2x08 em 27/12 conferidos nas notas); intermediários pela regra semanal"
+        },
+        "2x06": {
+          "data": "2026-12-13",
+          "fonte": "Prime Video BR / MGM+ (primevideo.com/-/pt/detail/0J8LDPABXVU54GXLP5LIHKWXKG, Temporada 2), conferido em 13/12/2026: 2x06 «Dobradiça» com data 12 de dez. de 2026 (a página já lista 6 episódios) | CORREÇÃO 13/12/2026: o releaseDate do Prime Video BR vem sempre um dia antes (Segurança Nacional 1x01 21/11, 1x02 28/11, 1x03 05/12; O Instituto 2x03 21/11, 2x04 28/11, 2x05 05/12), mas no Brasil esses episódios saíram no domingo seguinte (22/11, 29/11, 06/12). Logo, 12/12 no Prime Video = domingo, 13/12/2026, no ritmo semanal de domingos; o Murilo apontou em 13/12 que faltavam em Novidades duas séries que lançam episódios hoje."
+        },
+        "2x07": {
+          "data": "2026-12-20",
+          "hora": "2h",
+          "fonte": "Prime Video BR (página da temporada 2), conferido em 14/12/2026: 2x08 «Disponível em domingo, 20 de dezembro 02:00 BRT» (o 2x07 e o 2x08 juntos; MGM+ divulgou os dois episódios em 20/12). Antes: 27/12."
+        },
+        "2x08": {
+          "data": "2026-12-20",
+          "hora": "2h",
+          "final": true,
+          "fonte": "Prime Video BR (página da temporada 2), conferido em 14/12/2026: 2x08 «Disponível em domingo, 20 de dezembro 02:00 BRT» (o 2x07 e o 2x08 juntos; MGM+ divulgou os dois episódios em 20/12). Antes: 27/12."
+        }
+      },
+      "nome_en": "The Institute",
+      "nome_pt": "O Instituto",
+      "nome_fonte": "Apple TV BR (canal MGM+)"
+    },
+    "Segurança Nacional": {
+      "eps": {
+        "1x01": {
+          "en": "Episode 01",
+          "pt": "Episode 01",
+          "generico": true,
+          "fonte": "Prime Video BR / MGM+ (https://www.primevideo.com/-/pt/detail/0LU8EFMOJSGGZO3HUWF8434LN7), conferido em 06/12/2026 (horário de Brasília): o catálogo lista «1. Episode 01», «2. Episode 02» e «3. Episode 03» (nome genérico oficial em inglês, sem título próprio)."
+        },
+        "1x02": {
+          "en": "Episode 02",
+          "pt": "Episode 02",
+          "generico": true,
+          "fonte": "Prime Video BR / MGM+ (https://www.primevideo.com/-/pt/detail/0LU8EFMOJSGGZO3HUWF8434LN7), conferido em 06/12/2026 (horário de Brasília): o catálogo lista «1. Episode 01», «2. Episode 02» e «3. Episode 03» (nome genérico oficial em inglês, sem título próprio)."
+        },
+        "1x03": {
+          "en": "Episode 03",
+          "pt": "Episode 03",
+          "generico": true,
+          "fonte": "Prime Video BR / MGM+ (https://www.primevideo.com/-/pt/detail/0LU8EFMOJSGGZO3HUWF8434LN7), conferido em 06/12/2026 (horário de Brasília): o catálogo lista «1. Episode 01», «2. Episode 02» e «3. Episode 03» (nome genérico oficial em inglês, sem título próprio)."
+        },
+        "1x04": {
+          "en": "Episode 04",
+          "pt": "Episode 04",
+          "generico": true,
+          "fonte": "Prime Video BR / MGM+ (https://www.primevideo.com/-/pt/detail/0LU8EFMOJSGGZO3HUWF8434LN7), conferido em 13/12/2026 (horário de Brasília): o catálogo passou a listar «4. Episode 04», com data 12 de dez. de 2026 (nome genérico oficial em inglês, sem título próprio)."
+        },
+        "1x05": {
+          "en": "Episode 05",
+          "pt": "Episode 05",
+          "generico": true,
+          "fonte": "Prime Video BR / MGM+ (https://www.primevideo.com/-/pt/detail/0LU8EFMOJSGGZO3HUWF8434LN7), conferido em 16/12/2026 (horário de Brasília): o catálogo passou a listar «5. Episode 05» (páginas pt e en), com data 19 de dez. de 2026 e «Disponível em domingo, 20 de dezembro 02:00 BRT» (nome genérico oficial em inglês, sem título próprio)."
+        }
+      },
+      "nota": "O MGM+ (Prime Video BR) lista o 1x01, o 1x02, o 1x03, o 1x04 e o 1x05 só como Episode 01, Episode 02, Episode 03, Episode 04 e Episode 05, sem título próprio (1x01 a 1x03 conferidos em 06/12/2026; 1x04 conferido em 13/12/2026; 1x05 conferido em 16/12/2026).",
+      "datas": {
+        "1x02": {
+          "data": "2026-11-29",
+          "fonte": "MGM+ BR (canal no Prime Video): domingo, 29 de novembro de 2026, no ritmo semanal de domingos (1x01 em 22/11, 1x03 em 06/12); o releaseDate do Prime Video BR vem um dia antes (1x02 28/11). Consta nas notas do card e na aba Por data publicada até 13/12/2026. | REPOSTO 20/12/2026: o 1x02 tinha sumido da aba Por data a partir de 14/12/2026, quando a data 29/11 saiu da janela de 14 dias do calendário (ele só vinha do Bingers/notas, sem data conferida registrada aqui)."
+        },
+        "1x03": {
+          "data": "2026-12-06",
+          "fonte": "Prime Video BR / MGM+ (https://www.primevideo.com/-/pt/detail/0LU8EFMOJSGGZO3HUWF8434LN7), conferido em 06/12/2026 (horário de Brasília): o 1x03 já está no catálogo, no mesmo ritmo semanal de domingos do 1x01 (22/11) e do 1x02 (29/11)."
+        },
+        "1x04": {
+          "data": "2026-12-13",
+          "fonte": "Prime Video BR / MGM+ (https://www.primevideo.com/-/pt/detail/0LU8EFMOJSGGZO3HUWF8434LN7), conferido em 13/12/2026 (horário de Brasília): o 1x04 já está no catálogo, com data 12 de dez. de 2026, no mesmo ritmo semanal de domingos do 1x01 (22/11), do 1x02 (29/11) e do 1x03 (06/12). | CORREÇÃO 13/12/2026: o releaseDate do Prime Video BR vem sempre um dia antes (Segurança Nacional 1x01 21/11, 1x02 28/11, 1x03 05/12; O Instituto 2x03 21/11, 2x04 28/11, 2x05 05/12), mas no Brasil esses episódios saíram no domingo seguinte (22/11, 29/11, 06/12). Logo, 12/12 no Prime Video = domingo, 13/12/2026, no ritmo semanal de domingos; o Murilo apontou em 13/12 que faltavam em Novidades duas séries que lançam episódios hoje."
+        },
+        "1x05": {
+          "data": "2026-12-20",
+          "hora": "2h",
+          "final": true,
+          "fonte": "Prime Video BR / MGM+ (página da temporada 1), conferido em 16/12/2026: 1x05 «Episode 05» «Disponível em domingo, 20 de dezembro 02:00 BRT» (final da minissérie)."
+        }
+      },
+      "nome_en": "Secret Service",
+      "nome_pt": "Segurança Nacional",
+      "nome_fonte": "Prime Video BR (canal MGM+)"
+    },
+    "12 12 12": {
+      "eps": {
+        "1x04": {
+          "en": "That's How You Make a Boy Baby",
+          "pt": "É assim que se faz um menino.",
+          "fonte": "Apple TV BR (tv.apple.com/br, API pública do catálogo, storefront Brasil sf=143503)"
+        },
+        "1x05": {
+          "en": "One for the Money, Two for the Show",
+          "pt": "Um pelo dinheiro, dois pelo espetáculo.",
+          "fonte": "Apple TV BR (tv.apple.com/br, API pública do catálogo, storefront Brasil sf=143503)"
+        },
+        "1x06": {
+          "en": "I Know Who You Are",
+          "pt": "Eu sei quem você é",
+          "fonte": "Apple TV BR (tv.apple.com/br, API pública do catálogo, storefront Brasil sf=143503), conferido em 06/12/2026 (horário de Brasília): 1x06 «Eu sei quem você é» / «I Know Who You Are»."
+        },
+        "1x07": {
+          "en": "You’re One of Us, Maybe You Always Were",
+          "pt": "Você é um de nós, talvez sempre tenha sido.",
+          "fonte": "Apple TV BR (API UTS, storefront Brasil sf=143503), conferido em 11/12/2026 (horário de Brasília): pt-BR «Você é um de nós, talvez sempre tenha sido.»; en-US «You’re One of Us, Maybe You Always Were»."
+        },
+        "1x08": {
+          "en": "The Banks Must Pay",
+          "pt": "Os Bancos Devem Pagar",
+          "fonte": "Apple TV BR (API UTS, storefront Brasil sf=143503), conferido em 18/12/2026 (horário de Brasília): pt-BR «Os bancos devem pagar»; en-US «The Banks Must Pay». Antes o site usava «Os Bancos Têm Que Pagar»."
+        }
+      },
+      "datas": {
+        "1x04": {
+          "data": "2026-11-25",
+          "fonte": "antecipado de sexta 27/11 para quarta 25/11 pelo feriado de Ação de Graças nos EUA: @PortalAppleTV no X, 20/11/2026 (https://x.com/PortalAppleTV/status/2123770730366271562), Diário da Mídia 24/11/2026 e @AppleTV no X 24/11 ('premieres in 12 hours'); confirmado pelo Murilo. O catálogo do tv.apple.com/br ainda marca a data nominal 27/11"
+        },
+        "1x06": {
+          "data": "2026-12-11",
+          "fonte": "Apple TV BR (API UTS sf=143503, conferido em 17/12/2026): 1x06 «Eu sei quem você é» com releaseDate 10/12/2026 21h BRT (= sexta 11/12 no Brasil, padrão Apple TV de sexta). Reincluído em 17/12/2026: tinha sumido do Por data em 15/12 quando saiu da janela da agenda do Bingers."
+        },
+        "1x07": {
+          "data": "2026-12-18",
+          "fonte": "Apple TV BR (API UTS, storefront Brasil sf=143503), conferido em 18/12/2026 (horário de Brasília): 1x07 com releaseDate quinta 17/12/2026 21h BRT (= sexta 18/12 no Brasil, padrão Apple TV). TVmaze 18/12."
+        },
+        "1x08": {
+          "data": "2026-12-23",
+          "final": true,
+          "fonte": "Apple TV BR (API UTS, storefront Brasil sf=143503), conferido em 18/12/2026 (horário de Brasília): final 1x08 com releaseDate terça 22/12/2026 21h BRT (= quarta 23/12 no Brasil) e comingSoonDate 2026-12-23. TVmaze 23/12. Antes o site mostrava 25/12. | RECONFERIDO 21/12/2026 (horário de Brasília): a página oficial do episódio na Apple TV BR (tv.apple.com/br) mostra «23 de dez. de 2026» e a página da série mostra «Novo episódio: quarta»; a API UTS (sf=143503, pt-BR) traz releaseDate terça 22/12/2026 21h BRT, mas comingSoonDate 2026-12-23. Mantido 23/12 (quarta). Páginas salvas em ../avisos-series/raw-2026-12-21/uts/."
+        },
+        "1x05": {
+          "data": "2026-12-04",
+          "fonte": "Apple TV BR: 1x05 no ar desde sexta-feira, 4 de dezembro de 2026 (linha 04/12 do Por data do site em 18/12/2026; título oficial «Um pelo Dinheiro, Dois pelo Espetáculo»). Reincluído em 19/12/2026: tinha sumido do Por data na virada para 19/12, quando 04/12 saiu da janela de 14 dias do calendário."
+        }
+      },
+      "bingers": {
+        "deslocamento": 0
+      }
+    },
+    "Blade Runner 2099": {
+      "eps": {
+        "1x01": {
+          "en": "Hades",
+          "pt": "Hades",
+          "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0LB7N1ZYZ2AFOEXO5IJ1YUWQVF), conferido em 29/11/2026"
+        },
+        "1x02": {
+          "en": "Birther of Worlds",
+          "pt": "Geradora de Mundos",
+          "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0LB7N1ZYZ2AFOEXO5IJ1YUWQVF), conferido em 29/11/2026"
+        },
+        "1x03": {
+          "en": "Ho, Ho, Folks",
+          "pt": "Ho, Ho, Amigos",
+          "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0LB7N1ZYZ2AFOEXO5IJ1YUWQVF), conferido em 29/11/2026"
+        },
+        "1x04": {
+          "en": "Memory, Hither Come",
+          "pt": "Memória, Vem Cá",
+          "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0LB7N1ZYZ2AFOEXO5IJ1YUWQVF), conferido em 29/11/2026"
+        },
+        "1x05": {
+          "en": "My Lord",
+          "pt": "Meu Senhor",
+          "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0LB7N1ZYZ2AFOEXO5IJ1YUWQVF), conferido em 29/11/2026"
+        },
+        "1x06": {
+          "en": "Kill the Killers",
+          "pt": "Mate os Matadores",
+          "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0LB7N1ZYZ2AFOEXO5IJ1YUWQVF), conferido em 29/11/2026"
+        },
+        "1x07": {
+          "en": "One More Kiss, Dear",
+          "pt": "Mais um Beijo, Meu Bem",
+          "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0LB7N1ZYZ2AFOEXO5IJ1YUWQVF), conferido em 29/11/2026"
+        },
+        "1x08": {
+          "en": "Share the Fantasy",
+          "pt": "Compartilhe a Fantasia",
+          "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0LB7N1ZYZ2AFOEXO5IJ1YUWQVF), conferido em 29/11/2026"
+        }
+      }
+    },
+    "Awkwafina - A Cozinheira Improvável": {
+      "eps": {
+        "1x05": {
+          "en": "Nora Learns to Serve",
+          "pt": "Nora aprende a servir",
+          "fonte": "Apple TV BR (tv.apple.com/br, API pública do catálogo, storefront Brasil sf=143503)"
+        },
+        "1x06": {
+          "en": "Nora Designs Her Menu",
+          "pt": "Nora define o cardápio",
+          "fonte": "Apple TV BR (tv.apple.com/br, API pública do catálogo, storefront Brasil sf=143503)"
+        },
+        "1x07": {
+          "en": "The Run-Through",
+          "pt": "O ensaio",
+          "fonte": "Apple TV BR (tv.apple.com/br, API pública do catálogo, storefront Brasil sf=143503), conferido em 06/12/2026 (horário de Brasília): 1x07 «O ensaio» / «The Run-Through». O 1x08 ainda não consta no catálogo."
+        },
+        "1x08": {
+          "en": "Opening Night",
+          "pt": "Inauguração",
+          "fonte": "Apple TV BR (API UTS, storefront Brasil sf=143503), conferido em 11/12/2026 (horário de Brasília): pt-BR «Inauguração»; en-US «Opening Night»."
+        }
+      },
+      "datas": {
+        "1x05": {
+          "data": "2026-11-25",
+          "fonte": "antecipado de sexta 27/11 para quarta 25/11 pelo feriado de Ação de Graças nos EUA: @PortalAppleTV no X, 20/11/2026 (https://x.com/PortalAppleTV/status/2123770730366271562) e StreamFix (app Apple TV); confirmado pelo Murilo. O catálogo do tv.apple.com/br ainda marca a data nominal 27/11"
+        },
+        "1x07": {
+          "data": "2026-12-11",
+          "fonte": "Apple TV BR (API UTS sf=143503, 08/12/2026): 1x07 O ensaio com releaseDate quinta 10/12/2026 21h BRT, mesmo padrao dos episodios anteriores cuja data no Brasil no site e a sexta (1x06: catalogo quinta 03/12 21h, no site 04/12). TVmaze 1x07 em 2026-12-11. Portal Apple TV no X em 07/12/2026 lista Awkwafina episodio 7 nesta semana."
+        },
+        "1x08": {
+          "data": "2026-12-18",
+          "final": true,
+          "fonte": "Apple TV BR (API UTS, storefront Brasil sf=143503), conferido em 18/12/2026 (horário de Brasília): final 1x08 com releaseDate quinta 17/12/2026 21h BRT (= sexta 18/12 no Brasil). TVmaze 18/12."
+        },
+        "1x06": {
+          "data": "2026-12-04",
+          "fonte": "Apple TV BR: 1x06 no ar desde sexta-feira, 4 de dezembro de 2026 (catálogo quinta 03/12 21h BRT = sexta 04/12 no Brasil; linha 04/12 do Por data do site em 18/12/2026). Reincluído em 19/12/2026: tinha sumido do Por data na virada para 19/12, quando 04/12 saiu da janela de 14 dias do calendário."
+        }
+      },
+      "nome_en": "Awkwafina: The Unlikely Cook",
+      "nome_pt": "Awkwafina - A Cozinheira Improvável",
+      "nome_fonte": "Apple TV BR / Apple TV Press BR"
+    },
+    "Noturno": {
+      "eps": {
+        "1x06": {
+          "en": "Only Connect",
+          "pt": "Conexões",
+          "fonte": "Apple TV BR (tv.apple.com/br, API pública do catálogo, storefront Brasil sf=143503)"
+        },
+        "1x07": {
+          "en": "Grey Skies",
+          "pt": "Céus cinzentos",
+          "fonte": "Apple TV BR (tv.apple.com/br, API pública do catálogo, storefront Brasil sf=143503)"
+        },
+        "1x08": {
+          "en": "Under and Alone",
+          "pt": "Infiltrada e só",
+          "fonte": "Apple TV BR (tv.apple.com/br, API pública do catálogo, storefront Brasil sf=143503), conferido em 06/12/2026 (horário de Brasília): 1x08 «Infiltrada e só» / «Under and Alone». 1x09 e 1x10 ainda não constam no catálogo."
+        },
+        "1x09": {
+          "en": "Reunion",
+          "pt": "Reencontro",
+          "fonte": "Apple TV BR (API UTS, storefront Brasil sf=143503), conferido em 11/12/2026 (horário de Brasília): pt-BR «Reencontro»; en-US «Reunion»."
+        },
+        "1x10": {
+          "en": "No Good Deed",
+          "pt": "Sem Boa Intenção",
+          "fonte": "Apple TV BR (API UTS, storefront Brasil sf=143503), conferido em 18/12/2026 (horário de Brasília): pt-BR «Sem boa intenção»; en-US «No Good Deed». Antes o site dizia sem título."
+        }
+      },
+      "datas": {
+        "1x06": {
+          "data": "2026-11-25",
+          "fonte": "antecipado de sexta 27/11 para quarta 25/11 pelo feriado de Ação de Graças nos EUA: tv.apple.com/br (catálogo já marca 25/11), @PortalAppleTV no X 20/11/2026, Diário da Mídia 24/11/2026"
+        },
+        "1x08": {
+          "data": "2026-12-11",
+          "fonte": "Apple TV BR (API UTS sf=143503, conferido em 17/12/2026): 1x08 «Infiltrada e só» com releaseDate 10/12/2026 21h BRT (= sexta 11/12 no Brasil, padrão Apple TV de sexta). Reincluído em 17/12/2026: tinha sumido do Por data em 15/12 quando saiu da janela da agenda do Bingers."
+        },
+        "1x09": {
+          "data": "2026-12-18",
+          "fonte": "Apple TV BR (API UTS, storefront Brasil sf=143503), conferido em 18/12/2026 (horário de Brasília): 1x09 com releaseDate quinta 17/12/2026 21h BRT (= sexta 18/12 no Brasil). TVmaze 18/12."
+        },
+        "1x10": {
+          "data": "2026-12-23",
+          "final": true,
+          "fonte": "Apple TV BR (API UTS, storefront Brasil sf=143503), conferido em 18/12/2026 (horário de Brasília): final 1x10 com releaseDate terça 22/12/2026 21h BRT (= quarta 23/12 no Brasil) e comingSoonDate 2026-12-23. TVmaze 23/12. Antes o site mostrava 25/12. | RECONFERIDO 21/12/2026 (horário de Brasília): a página oficial do episódio na Apple TV BR (tv.apple.com/br) mostra «23 de dez. de 2026» e a página da série mostra «Novo episódio: quarta»; a API UTS (sf=143503, pt-BR) traz releaseDate terça 22/12/2026 21h BRT, mas comingSoonDate 2026-12-23. Mantido 23/12 (quarta). Páginas salvas em ../avisos-series/raw-2026-12-21/uts/."
+        },
+        "1x07": {
+          "data": "2026-12-04",
+          "fonte": "Apple TV BR: 1x07 no ar desde sexta-feira, 4 de dezembro de 2026 (linha 04/12 do Por data do site em 18/12/2026; título oficial «Céus Cinzentos»). Reincluído em 19/12/2026: tinha sumido do Por data na virada para 19/12, quando 04/12 saiu da janela de 14 dias do calendário."
+        }
+      },
+      "bingers": {
+        "deslocamento": 0
+      },
+      "nome_en": "Nocturne",
+      "nome_pt": "Noturno",
+      "nome_fonte": "Apple TV BR / Apple TV Press BR"
+    },
+    "Tudo É Justo": {
+      "eps": {
+        "2x06": {
+          "en": "Queens",
+          "pt": "Rainhas",
+          "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-65e808bd-2703-452d-bf62-d941d9d799fd), conferido em 11/12/2026 (horário de Brasília): T2:E6 «Rainhas» (antes o catálogo pt-br usava «Queens»). Página en-br: S2:E6 «Queens»."
+        },
+        "2x07": {
+          "en": "Frenemies",
+          "pt": "Aminimigo",
+          "fonte": "Disney+ BR, confirmado pelo Murilo em 02/12/2026 (16h12, horário de Brasília)"
+        },
+        "2x08": {
+          "en": "Carr Crash",
+          "pt": "Batida de Carr",
+          "fonte": "Disney+ BR, confirmado pelo Murilo em 02/12/2026 (16h12, horário de Brasília)"
+        }
+      },
+      "datas": {
+        "2x07": {
+          "data": "2026-12-02",
+          "fonte": "Disney+ BR (artigo oficial \"Explore o Disney+\": novos episódios às quartas, final em 02/12) e imprensa BR em 02/12/2026 (Exame e Largão do Controle dão o 2x07 e o 2x08 juntos hoje)"
+        },
+        "2x08": {
+          "data": "2026-12-02",
+          "fonte": "Disney+ BR (artigo oficial \"Explore o Disney+\": novos episódios às quartas, final em 02/12) e imprensa BR em 02/12/2026",
+          "final": true
+        }
+      },
+      "bingers": {
+        "deslocamento": 0
+      },
+      "nome_en": "All's Fair",
+      "nome_pt": "Tudo É Justo",
+      "nome_fonte": "Disney+ BR"
+    },
+    "Line of Fire": {
+      "eps": {
+        "1x04": {
+          "en": "Paper Trail",
+          "pt": "Paper Trail",
+          "fonte": "HBO Max BR lista o episódio só pelo título em inglês (é o nome oficial no Brasil)"
+        },
+        "1x09": {
+          "en": null,
+          "pt": null,
+          "fonte": "não conferido no streaming oficial BR em 29/11/2026 (tradução própria/fonte secundária removida; regra do Murilo)"
+        },
+        "1x10": {
+          "en": null,
+          "pt": null,
+          "fonte": "não conferido no streaming oficial BR em 29/11/2026 (tradução própria/fonte secundária removida; regra do Murilo)"
+        },
+        "1x05": {
+          "en": "Cul-De-Sac",
+          "pt": "Cul-De-Sac",
+          "fonte": "HBO Max BR (https://www.hbomax.com/br/pt/show/0d470b01-f156-402c-b54f-f9f1fc7352d6), conferido em 16/12/2026 (horário de Brasília): a HBO Max BR lista 6 episódios, o 1x05 como «Cul-De-Sac», disponível desde 03/12/2026 03h (startDate 2026-12-03T06:00Z); só pelo título em inglês."
+        },
+        "1x06": {
+          "en": "Cabin Pressure",
+          "pt": "Cabin Pressure",
+          "fonte": "HBO Max BR (https://www.hbomax.com/br/pt/show/0d470b01-f156-402c-b54f-f9f1fc7352d6), conferido em 16/12/2026 (horário de Brasília): o 1x06 «Cabin Pressure», disponível desde 10/12/2026 03h (startDate 2026-12-10T06:00Z); só pelo título em inglês."
+        },
+        "1x07": {
+          "en": "Guest List",
+          "pt": "Guest List",
+          "fonte": "HBO Max BR (https://www.hbomax.com/br/pt/show/0d470b01-f156-402c-b54f-f9f1fc7352d6), conferido em 24/12/2026 (horário de Brasília): o 1x07 «Guest List» disponível desde 24/12/2026 03h (startDate 2026-12-24T06:00Z); só pelo título em inglês (é o nome oficial no Brasil), como 1x04–1x06."
+        }
+      },
+      "nota": "A HBO Max lista o episódio só pelo título em inglês.",
+      "datas": {
+        "1x05": {
+          "data": "2026-12-03",
+          "fonte": "HBO Max BR (página da série), conferido em 16/12/2026: 1x05 «Cul-De-Sac» disponível desde 03/12/2026 (quintas, 03h)."
+        },
+        "1x06": {
+          "data": "2026-12-10",
+          "fonte": "HBO Max BR (página da série), conferido em 16/12/2026: 1x06 «Cabin Pressure» disponível desde 10/12/2026 (quintas, 03h)."
+        },
+        "1x07": {
+          "data": "2026-12-24",
+          "fonte": "HBO Max BR (página da série), conferido em 24/12/2026: 1x07 «Guest List» disponível desde 24/12/2026 03h (Horário de Brasília; startDate 2026-12-24T06:00Z). Antes constava 17/12/2026 por fonte secundária (Olhar Digital/The Insider)."
+        }
+      }
+    },
+    "Delegado": {
+      "eps": {
+        "1x05": {
+          "en": "Sangue de Marmota",
+          "pt": "Sangue de Marmota"
+        },
+        "1x06": {
+          "pt": "Tempo Que Corre, Verdade Que Foge",
+          "fonte": "Globoplay (https://globoplay.globo.com/v/15294984/), conferido em 29/12/2026: Tempo Que Corre, Verdade Que Foge. Série brasileira: o título original já é em português; o mesmo nome original fica em EN e PT, como no 1x05.",
+          "en": "Tempo Que Corre, Verdade Que Foge"
+        },
+        "1x07": {
+          "en": "Cair Pra Cima",
+          "pt": "Cair Pra Cima",
+          "fonte": "Globoplay (https://globoplay.globo.com/v/15318319/), conferido em 29/12/2026: Cair Pra Cima. Série brasileira: o título original já é em português; o mesmo nome original fica em EN e PT, como no 1x05."
+        }
+      },
+      "nota": "Série brasileira: o título original já é em português.",
+      "servico": "Globoplay (confirmado pelo Murilo em 28/11/2026; o Canal Brasil é TV linear)",
+      "bingers": {
+        "deslocamento": 0
+      },
+      "datas": {
+        "1x06": {
+          "data": "2026-12-04",
+          "fonte": "Globoplay: 1x06 no ar desde sexta-feira, 4 de dezembro de 2026 (linha 04/12 do Por data do site em 18/12/2026). Reincluído em 19/12/2026: tinha sumido do Por data na virada para 19/12, quando 04/12 saiu da janela de 14 dias do calendário."
+        }
+      }
+    },
+    "Percy Jackson e os Olimpianos": {
+      "eps": {
+        "3x03": {
+          "en": "I Learn How to Grow Zombies",
+          "pt": "Aprendo a Cultivar Zumbis",
+          "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-f1c31566-ec05-4d30-b23f-3177442233f4), conferido em 06/12/2026 (horário de Brasília): T3:E3 «Aprendo a Cultivar Zumbis». Na página en-br: S3:E3 «I Learn How to Grow Zombies»."
+        },
+        "3x04": {
+          "en": "We Visit the Junkyard of the Gods",
+          "pt": "Visitamos o Ferro-Velho dos Deuses",
+          "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-f1c31566-ec05-4d30-b23f-3177442233f4), conferido em 06/12/2026 (horário de Brasília): T3:E4 «Visitamos o Ferro-Velho dos Deuses». Na página en-br: S3:E4 «We Visit the Junkyard of the Gods»."
+        },
+        "3x05": {
+          "en": "I Have a Dam Problem",
+          "pt": "Tenho um Problema de Barragem",
+          "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-f1c31566-ec05-4d30-b23f-3177442233f4), conferido em 06/12/2026 (horário de Brasília): T3:E5 «Tenho um Problema de Barragem». Na página en-br: S3:E5 «I Have a Dam Problem»."
+        },
+        "3x06": {
+          "en": "I Wrestle Santa's Evil Twin",
+          "pt": "Luto Contra o Gêmeo Malvado do Papai Noel",
+          "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-f1c31566-ec05-4d30-b23f-3177442233f4), conferido em 06/12/2026 (horário de Brasília): T3:E6 «Luto Contra o Gêmeo Malvado do Papai Noel». Na página en-br: S3:E6 «I Wrestle Santa's Evil Twin». O 3x07 e o 3x08 ainda não constam no catálogo."
+        },
+        "3x07": {
+          "en": "I Put on a Few Million Extra Pounds",
+          "pt": "Levanto Alguns Milhões de Quilos",
+          "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-f1c31566-ec05-4d30-b23f-3177442233f4), conferido em 11/12/2026 (horário de Brasília): T3:E7 «Levanto Alguns Milhões de Quilos». Página en-br: S3:E7 «I Put on a Few Million Extra Pounds»."
+        },
+        "3x08": {
+          "en": "The Gods Vote How to Kill Us",
+          "pt": "Os Deuses Votam em Como Nos Matar",
+          "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-f1c31566-ec05-4d30-b23f-3177442233f4), conferido em 11/12/2026 (horário de Brasília): T3:E8 «Os Deuses Votam em Como Nos Matar». Página en-br: S3:E8 «The Gods Vote How to Kill Us»."
+        }
+      },
+      "datas": {
+        "3x05": {
+          "data": "2026-12-04",
+          "fonte": "Disney+ BR: 3x05 e 3x06 no ar desde sexta-feira, 4 de dezembro de 2026 (já constavam no calendário do site; títulos oficiais conferidos na página do Disney+ BR em 06/12/2026)"
+        },
+        "3x06": {
+          "data": "2026-12-04",
+          "fonte": "Disney+ BR: 3x05 e 3x06 no ar desde sexta-feira, 4 de dezembro de 2026 (já constavam no calendário do site; títulos oficiais conferidos na página do Disney+ BR em 06/12/2026)"
+        }
+      },
+      "nome_en": "Percy Jackson and the Olympians",
+      "nome_pt": "Percy Jackson e os Olimpianos",
+      "nome_fonte": "Disney+ BR"
+    },
+    "Dance in the Vampire Bund": {
+      "eps": {
+        "1x01": {
+          "en": "Prom Night",
+          "pt": "A Morte Convida Para Dançar",
+          "fonte": "Prime Video BR, canal Crunchyroll (https://www.primevideo.com/-/pt/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), página pt-BR, copiado literalmente em 10/12/2026. Também na Crunchyroll Brasil: https://www.crunchyroll.com/pt-br/series/G6QWGNN76/dance-in-the-vampire-bund Episódio 1: «A Morte Convida Para Dançar». EN: Prime Video BR, canal Crunchyroll, página en (https://www.primevideo.com/-/en/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), conferido em 11/12/2026 (horário de Brasília): «Prom Night»."
+        },
+        "1x02": {
+          "en": "Howling",
+          "pt": "Grito de Horror",
+          "fonte": "Prime Video BR, canal Crunchyroll (https://www.primevideo.com/-/pt/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), página pt-BR, copiado literalmente em 10/12/2026. Também na Crunchyroll Brasil: https://www.crunchyroll.com/pt-br/series/G6QWGNN76/dance-in-the-vampire-bund Episódio 2: «Grito de Horror»."
+        },
+        "1x03": {
+          "en": "Teen Wolf",
+          "pt": "Lobo Adolescente",
+          "fonte": "Prime Video BR, canal Crunchyroll (https://www.primevideo.com/-/pt/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), página pt-BR, copiado literalmente em 10/12/2026. Também na Crunchyroll Brasil: https://www.crunchyroll.com/pt-br/series/G6QWGNN76/dance-in-the-vampire-bund Episódio 3: «Lobo Adolescente»."
+        },
+        "1x04": {
+          "en": "Interview with the Vampire",
+          "pt": "Entrevista Com o Vampiro",
+          "fonte": "Prime Video BR, canal Crunchyroll (https://www.primevideo.com/-/pt/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), página pt-BR, copiado literalmente em 10/12/2026. Também na Crunchyroll Brasil: https://www.crunchyroll.com/pt-br/series/G6QWGNN76/dance-in-the-vampire-bund Episódio 4: «Entrevista Com o Vampiro». EN: Prime Video BR, canal Crunchyroll, página en (https://www.primevideo.com/-/en/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), conferido em 11/12/2026 (horário de Brasília): «Interview with the Vampire»."
+        },
+        "1x05": {
+          "en": "Shadow of the Vampire",
+          "pt": "A Sombra do Vampiro",
+          "fonte": "Prime Video BR, canal Crunchyroll (https://www.primevideo.com/-/pt/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), página pt-BR, copiado literalmente em 10/12/2026. Também na Crunchyroll Brasil: https://www.crunchyroll.com/pt-br/series/G6QWGNN76/dance-in-the-vampire-bund Episódio 5: «A Sombra do Vampiro». EN: Prime Video BR, canal Crunchyroll, página en (https://www.primevideo.com/-/en/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), conferido em 11/12/2026 (horário de Brasília): «Shadow of the Vampire»."
+        },
+        "1x06": {
+          "en": "From Dusk Till Dawn",
+          "pt": "Um Drink No Inferno",
+          "fonte": "Prime Video BR, canal Crunchyroll (https://www.primevideo.com/-/pt/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), página pt-BR, copiado literalmente em 10/12/2026. Também na Crunchyroll Brasil: https://www.crunchyroll.com/pt-br/series/G6QWGNN76/dance-in-the-vampire-bund Episódio 6: «Um Drink No Inferno». EN: Prime Video BR, canal Crunchyroll, página en (https://www.primevideo.com/-/en/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), conferido em 11/12/2026 (horário de Brasília): «From Dusk Till Dawn»."
+        },
+        "1x07": {
+          "en": "Innocent Blood",
+          "pt": "Inocente Mordida",
+          "fonte": "Prime Video BR, canal Crunchyroll (https://www.primevideo.com/-/pt/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), página pt-BR, copiado literalmente em 10/12/2026. Também na Crunchyroll Brasil: https://www.crunchyroll.com/pt-br/series/G6QWGNN76/dance-in-the-vampire-bund Episódio 7: «Inocente Mordida». EN: Prime Video BR, canal Crunchyroll, página en (https://www.primevideo.com/-/en/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), conferido em 11/12/2026 (horário de Brasília): «Innocent Blood»."
+        },
+        "1x08": {
+          "en": "Near Dark",
+          "pt": "Quando Chega a Escuridão",
+          "fonte": "Prime Video BR, canal Crunchyroll (https://www.primevideo.com/-/pt/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), página pt-BR, copiado literalmente em 10/12/2026. Também na Crunchyroll Brasil: https://www.crunchyroll.com/pt-br/series/G6QWGNN76/dance-in-the-vampire-bund Episódio 8: «Quando Chega a Escuridão». EN: Prime Video BR, canal Crunchyroll, página en (https://www.primevideo.com/-/en/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), conferido em 11/12/2026 (horário de Brasília): «Near Dark»."
+        },
+        "1x09": {
+          "en": "The Lost Boys",
+          "pt": "Os Garotos Perdidos",
+          "fonte": "Prime Video BR, canal Crunchyroll (https://www.primevideo.com/-/pt/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), página pt-BR, copiado literalmente em 10/12/2026. Também na Crunchyroll Brasil: https://www.crunchyroll.com/pt-br/series/G6QWGNN76/dance-in-the-vampire-bund Episódio 9: «Os Garotos Perdidos». EN: Prime Video BR, canal Crunchyroll, página en (https://www.primevideo.com/-/en/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), conferido em 11/12/2026 (horário de Brasília): «The Lost Boys»."
+        },
+        "1x10": {
+          "en": "Walpurgis Night",
+          "pt": "Noite de Walpurgis",
+          "fonte": "Prime Video BR, canal Crunchyroll (https://www.primevideo.com/-/pt/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), página pt-BR, copiado literalmente em 10/12/2026. Também na Crunchyroll Brasil: https://www.crunchyroll.com/pt-br/series/G6QWGNN76/dance-in-the-vampire-bund Episódio 10: «Noite de Walpurgis». EN: Prime Video BR, canal Crunchyroll, página en (https://www.primevideo.com/-/en/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), conferido em 11/12/2026 (horário de Brasília): «Walpurgis Night»."
+        },
+        "1x11": {
+          "en": "Underworld",
+          "pt": "Anjos da Noite",
+          "fonte": "Prime Video BR, canal Crunchyroll (https://www.primevideo.com/-/pt/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), página pt-BR, copiado literalmente em 10/12/2026. Também na Crunchyroll Brasil: https://www.crunchyroll.com/pt-br/series/G6QWGNN76/dance-in-the-vampire-bund Episódio 11: «Anjos da Noite». EN: Prime Video BR, canal Crunchyroll, página en (https://www.primevideo.com/-/en/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), conferido em 11/12/2026 (horário de Brasília): «Underworld»."
+        },
+        "1x12": {
+          "en": "Dance In The Vampire Bund",
+          "pt": "Dança no Reino dos Vampiros",
+          "fonte": "Prime Video BR, canal Crunchyroll (https://www.primevideo.com/-/pt/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), página pt-BR, copiado literalmente em 10/12/2026. Também na Crunchyroll Brasil: https://www.crunchyroll.com/pt-br/series/G6QWGNN76/dance-in-the-vampire-bund Episódio 12: «Dança no Reino dos Vampiros». EN: Prime Video BR, canal Crunchyroll, página en (https://www.primevideo.com/-/en/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), conferido em 11/12/2026 (horário de Brasília): «Dance In The Vampire Bund»."
+        }
+      }
+    },
+    "St. Denis Medical": {
+      "eps": {
+        "3x05": {
+          "en": "Hand of Gold",
+          "pt": null,
+          "fonte": "não conferido no streaming oficial BR em 29/11/2026 (tradução própria/fonte secundária removida; regra do Murilo)"
+        },
+        "3x01": {
+          "en": "He Ain't Noah Wyle",
+          "pt": null,
+          "fonte": "T3 sem streaming no Brasil em 29/11/2026; nome em português não oficial removido"
+        }
+      }
+    },
+    "Red River": {
+      "eps": {
+        "1x22": {
+          "en": "The Flames of War Erupt",
+          "pt": "As chamas da guerra se acendem",
+          "fonte": "Crunchyroll Brasil (https://www.crunchyroll.com/pt-br/series/GT00378099/red-river), conferido no navegador em 08/12/2026: E22 - As chamas da guerra se acendem, 01/12/2026 (legendado). EN: The Flames of War Erupt (TVmaze; slug the-flames-of-war-erupt)."
+        },
+        "1x23": {
+          "en": "The Dancer of Arzawa",
+          "pt": "A Dançarina de Arzaua",
+          "fonte": "Crunchyroll Brasil (https://www.crunchyroll.com/pt-br/series/GT00378099/red-river), conferido no navegador em 10/12/2026: E23 - A Dançarina de Arzaua. EN: The Dancer of Arzawa (TVmaze, show 92069). O E24 ainda não está na lista."
+        },
+        "1x24": {
+          "en": "The Destined Skies",
+          "pt": "O Céu do Destino",
+          "fonte": "EN: TVmaze/Wikipedia/AniList (15/12/2026). Crunchyroll BR (pt-br, via busca) lista até o E23; o E24 ainda não tem título em português. | PT oficial: Crunchyroll Brasil (https://www.crunchyroll.com/pt-br/series/GT00378099/red-river e página do episódio https://www.crunchyroll.com/pt-br/watch/GE00379397JAJP/the-destined-skies), conferido em 16/12/2026 (horário de Brasília): «E24 - O Céu do Destino», lançado originalmente em 15 dez 2026."
+        }
+      },
+      "servico": "Crunchyroll",
+      "datas": {
+        "1x22": {
+          "data": "2026-12-01",
+          "fonte": "Crunchyroll BR, conferido nas notas do Murilo em 26/11/2026 (Red River sai às terças; o Bingers usa a data do Japão, um dia depois)"
+        },
+        "1x23": {
+          "data": "2026-12-08",
+          "fonte": "Crunchyroll BR, conferido nas notas do Murilo em 26/11/2026 (Red River sai às terças; o Bingers usa a data do Japão, um dia depois)"
+        },
+        "1x24": {
+          "data": "2026-12-15",
+          "fonte": "Crunchyroll BR, conferido nas notas do Murilo em 26/11/2026 (Red River sai às terças; o Bingers usa a data do Japão, um dia depois)",
+          "final": true
+        }
+      },
+      "bingers": {
+        "deslocamento": -1,
+        "nota": "Bingers usa a data do Japão (quarta); no Brasil a Crunchyroll solta na terça"
+      }
+    },
+    "Scrubs": {
+      "eps": {
+        "2x09": {
+          "en": "My Worthless Peon",
+          "pt": "Meu Peão Inútil",
+          "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-6ac12491-8b68-4764-9cbf-91f6f1fec18a), conferido em 06/12/2026 (horário de Brasília): T2:E9 «My Worthless Peon» (o catálogo pt-br mantém o nome em inglês). Na página en-br: S2:E9 «My Worthless Peon». O 2x10 ainda não consta no catálogo. | 12/12/2026 (horário de Brasília): a página pt-br do Disney+ BR passou a listar T2:E9 «Meu Peão Inútil» (en-gb: S2:E9 «My Worthless Peon»)."
+        },
+        "2x10": {
+          "en": "My Wonderful Life",
+          "pt": "Minha Vida Maravilhosa",
+          "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-6ac12491-8b68-4764-9cbf-91f6f1fec18a), conferido em 10/12/2026 (horário de Brasília): T2:E10 «My Wonderful Life» (o catálogo pt-br mantém o nome em inglês, como no 2x09). EN: TVmaze e Bingers. | 18/12/2026 (horário de Brasília): a página pt-br do Disney+ BR passou a listar T2:E10 «Minha Vida Maravilhosa»."
+        }
+      },
+      "servico": "Disney+",
+      "datas": {
+        "2x09": {
+          "data": "2026-12-03",
+          "fonte": "Disney+ BR (artigo oficial \"Explore o Disney+\", https://www.disneyplus.com/pt-br/explore/articles/scrubs-season-2-2026: «Os novos episódios de Scrubs vão ao ar toda quinta-feira»), conferido em 16/12/2026 (horário de Brasília); guia de dezembro do Disney+ BR lista Scrubs 2ª temporada em 03/12. CORREÇÃO 16/12/2026: antes 02/12 às 22h (quarta), vindo do Estreou/data da ABC nos EUA."
+        },
+        "2x10": {
+          "data": "2026-12-10",
+          "fonte": "Disney+ BR (artigo oficial \"Explore o Disney+\", https://www.disneyplus.com/pt-br/explore/articles/scrubs-season-2-2026: «Os novos episódios de Scrubs vão ao ar toda quinta-feira»), conferido em 16/12/2026 (horário de Brasília); final da T2. CORREÇÃO 16/12/2026: antes 09/12 (quarta), vindo do Bingers/Estreou.",
+          "final": true
+        }
+      },
+      "bingers": {
+        "deslocamento": 0
+      }
+    },
+    "Overgeared": {
+      "datas": {
+        "1x10": {
+          "data": "2026-11-29",
+          "fonte": "Crunchyroll BR: 1x10 no CMS com premium_available_date 2026-11-29T14:30:00Z (domingo 29/11/2026 às 11h30 em Brasília), citado nas fontes de 1x11/1x12.",
+          "hora": "11h30"
+        },
+        "1x11": {
+          "data": "2026-12-06",
+          "fonte": "Padrão Crunchyroll BR conferido de novo em 04/12/2026 (horário de Brasília): o 1x10 no CMS tem premium_available_date 2026-11-29T14:30:00Z (domingo 29/11 às 11h30 em Brasília). O 1x11 ainda não estava no catálogo CMS; TVmaze (show 92844) lista 1x11 em 2026-12-06T14:30:00+00:00 (domingo 06/12 às 11h30 em Brasília), no mesmo horário semanal. Vale o streaming, não o Banco/Bingers (ambos dão sexta 11/12/2026).",
+          "hora": "11h30"
+        },
+        "1x12": {
+          "data": "2026-12-13",
+          "fonte": "Mesmo padrão semanal da Crunchyroll BR (1x10 em 29/11 às 11h30 Brasília; TVmaze 1x12 em 2026-12-13T14:30:00+00:00 = domingo 13/12 às 11h30). Conferido o padrão em 04/12/2026. Vale o streaming, não o Banco/Bingers (1x12 no Banco: 18/12/2026).",
+          "hora": "11h30",
+          "final": true
+        }
+      },
+      "bingers": {
+        "deslocamento": -5,
+        "nota": "só rede de segurança; as datas conferidas ficam em datas"
+      },
+      "servico": "Crunchyroll",
+      "eps": {
+        "1x10": {
+          "en": "Perfect Metal",
+          "pt": "Episódio 10",
+          "fonte": "Crunchyroll CMS (https://www.crunchyroll.com/pt-br/series/GT00384004/overgeared), conferido em 04/12/2026 (horário de Brasília): no catálogo pt-BR o 1x10 chama-se só «Episódio 10» (nome genérico oficial; não usar tradução). No catálogo en-US da mesma série: «Perfect Metal». Recheck em 06/12/2026: a API pública da Crunchyroll não respondeu (401 sem credencial anônima; páginas HTML com desafio), então se mantém o nome oficial já conferido em 04/12.",
+          "generico": true
+        },
+        "1x11": {
+          "en": "Cursed Pope",
+          "pt": "Episódio 11",
+          "fonte": "Crunchyroll Brasil (https://www.crunchyroll.com/pt-br/series/GT00384004/overgeared), conferido no navegador em 08/12/2026: E11 - Episódio 11, datado 06/12/2026 (nome genérico oficial do catálogo pt-BR). O endereço do episódio é cursed-pope. EN: Cursed Pope (TVmaze show 92844).",
+          "generico": true
+        },
+        "1x12": {
+          "en": "Satisfy",
+          "pt": "Episódio 12",
+          "fonte": "Crunchyroll Brasil (https://www.crunchyroll.com/pt-br/series/GT00384004/overgeared), conferido no navegador em 13/12/2026: E12 - Episódio 12, datado 13/12/2026 (nome genérico oficial do catálogo pt-BR). Endereço do episódio: satisfy. EN: Satisfy (catálogo en-US da Crunchyroll, conferido em 13/12/2026).",
+          "generico": true
+        }
+      }
+    },
+    "The Exiled Heavy Knight Knows How to Game the System": {
+      "datas": {
+        "1x23": {
+          "data": "2026-12-03",
+          "fonte": "Crunchyroll BR: quintas (1x23 em 03/12 e o final 1x26 em 24/12 conferidos em 26/11/2026; o Bingers dá sexta). Intermediários pela regra semanal | CORREÇÃO 16/12/2026: horário 12h26 trocado por 13h (Crunchyroll BR, CMS pt-BR: premium_available_date quinta 03/12/2026 13h00, horário de Brasília).",
+          "hora": "13h"
+        },
+        "1x24": {
+          "data": "2026-12-10",
+          "fonte": "Crunchyroll BR: quintas (1x23 em 03/12 e o final 1x26 em 24/12 conferidos em 26/11/2026; o Bingers dá sexta). Intermediários pela regra semanal"
+        },
+        "1x25": {
+          "data": "2026-12-17",
+          "fonte": "Crunchyroll BR: quintas (1x23 em 03/12 e o final 1x26 em 24/12 conferidos em 26/11/2026; o Bingers dá sexta). Intermediários pela regra semanal"
+        },
+        "1x26": {
+          "data": "2026-12-24",
+          "fonte": "Crunchyroll BR: quintas (1x23 em 03/12 e o final 1x26 em 24/12 conferidos em 26/11/2026; o Bingers dá sexta). Intermediários pela regra semanal",
+          "final": true
+        }
+      },
+      "bingers": {
+        "deslocamento": -1,
+        "nota": "Bingers dá a sexta; a Crunchyroll BR solta na quinta"
+      },
+      "servico": "Crunchyroll",
+      "eps": {
+        "1x23": {
+          "en": "Three-armed God of Death",
+          "pt": "Deus da Morte de três braços",
+          "fonte": "Crunchyroll Brasil (https://www.crunchyroll.com/pt-br/series/GT00378018/the-exiled-heavy-knight-knows-how-to-game-the-system), conferido no navegador em 08/12/2026 e de novo em 10/12/2026: E23 - Deus da Morte de três braços, 03/12/2026."
+        },
+        "1x24": {
+          "en": "Crystal of Evil Purpose",
+          "pt": "Cristal de Propósito Maligno",
+          "fonte": "Crunchyroll Brasil (https://www.crunchyroll.com/pt-br/series/GT00378018/the-exiled-heavy-knight-knows-how-to-game-the-system), conferido no navegador em 10/12/2026: E24 - Cristal de Propósito Maligno, 10/12/2026. EN: Crystal of Evil Purpose (TVmaze, show 83670). O E25 ainda não está na lista."
+        },
+        "1x25": {
+          "en": "Nightmare",
+          "pt": "Monstro Cavalo do Pesadelo",
+          "fonte": "Canal Crunchyroll no Prime Video Brasil (https://www.primevideo.com/-/pt/detail/0MAU5HGOMUFGUNVGJPT5KV943V, página 2 'Episódios 25–25', conferido no navegador em 18/12/2026 às 07h27): 'Monstro Cavalo do Pesadelo'. Na Crunchyroll BR ainda aparece 'Episode 25'. EN: 'Nightmare' (TVmaze)."
+        },
+        "1x26": {
+          "en": "Elymas the Reincarnated Heavy Knight",
+          "pt": "Elma, o Cavaleiro Pesado Reencarnado",
+          "fonte": "EN: TVmaze (show 83670), 1x26 'Elymas the Reincarnated Heavy Knight'. PT oficial no Canal Crunchyroll do Prime Video Brasil, aba Episódios 25–26 (https://www.primevideo.com/-/pt/detail/0MAU5HGOMUFGUNVGJPT5KV943V), conferido no navegador em 25/12/2026: «Elma, o Cavaleiro Pesado Reencarnado»."
+        }
+      }
+    },
+    "Pokémon": {
+      "bingers": false
+    },
+    "A Série Pokémon: Horizontes": {
+      "bingers": false
+    },
+    "Only Murders in the Building": {
+      "servico": "Disney+",
+      "eps": {
+        "6x01": {
+          "en": "The Changing of the Guard",
+          "pt": "A Troca da Guarda",
+          "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-ef31c7e1-cd0f-4e07-848d-1cbfedb50ddf), 08/12/2026: T6:E1 A Troca da Guarda. Pagina en-br: S6:E1 The Changing of the Guard."
+        },
+        "6x02": {
+          "en": "The Girls with the Curls",
+          "pt": "As Garotas Cacheadas",
+          "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-ef31c7e1-cd0f-4e07-848d-1cbfedb50ddf), conferido em 15/12/2026: T6:E2 As Garotas Cacheadas. Página en-br: S6:E2 The Girls with the Curls."
+        },
+        "6x03": {
+          "en": "The Hothouse Flower",
+          "pt": "A Flor da Estufa",
+          "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-ef31c7e1-cd0f-4e07-848d-1cbfedb50ddf), conferido em 15/12/2026: T6:E3 A Flor da Estufa. Página en-br: S6:E3 The Hothouse Flower."
+        },
+        "6x04": {
+          "en": "Doubles",
+          "pt": "Duplas",
+          "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-ef31c7e1-cd0f-4e07-848d-1cbfedb50ddf), conferido em 15/12/2026: T6:E4 Duplas. Página en-br: S6:E4 Doubles."
+        },
+        "6x05": {
+          "en": "Forced Perspective",
+          "pt": "Perspectiva Forçada",
+          "fonte": "Disney+ BR (página da T6, pt-br), conferido em 22/12/2026: \"T6:E5 Perspectiva Forçada\"; página en-br: \"S6:E5 Forced Perspective\"."
+        },
+        "6x06": {
+          "en": "London Bridges",
+          "pt": "As Pontes de Londres",
+          "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-ef31c7e1-cd0f-4e07-848d-1cbfedb50ddf, página da T6, pt-br), conferido em 29/12/2026: \"T6:E6 As Pontes de Londres\"; página en-gb: \"S6:E6 London Bridges\"."
+        }
+      },
+      "datas": {
+        "6x01": {
+          "data": "2026-12-08",
+          "hora": "5h",
+          "fonte": "Disney+ Brasil: estreia da T6 em 8 de dezembro de 2026, episodios 1 e 2 juntos (Info Disney Hulu no X em 07/12/2026; Band, 08/12/2026, as 5h horario de Brasilia)."
+        },
+        "6x02": {
+          "data": "2026-12-08",
+          "hora": "5h",
+          "fonte": "Disney+ Brasil: estreia da T6 em 8 de dezembro de 2026, episodios 1 e 2 juntos (Info Disney Hulu no X em 07/12/2026; Band, 08/12/2026, as 5h horario de Brasilia)."
+        },
+        "6x03": {
+          "data": "2026-12-15",
+          "fonte": "Info Disney Hulu no X em 07/12/2026 (Disney+ oficializou o cronograma da T6): episodios 3 e 4 em 15/12, episodio 5 em 22/12, episodio 6 em 29/12.",
+          "duracao": "37 min"
+        },
+        "6x04": {
+          "data": "2026-12-15",
+          "fonte": "Info Disney Hulu no X em 07/12/2026 (Disney+ oficializou o cronograma da T6): episodios 3 e 4 em 15/12, episodio 5 em 22/12, episodio 6 em 29/12.",
+          "duracao": "33 min"
+        },
+        "6x05": {
+          "data": "2026-12-22",
+          "fonte": "Info Disney Hulu no X em 07/12/2026 (Disney+ oficializou o cronograma da T6): episodios 3 e 4 em 15/12, episodio 5 em 22/12, episodio 6 em 29/12."
+        },
+        "6x06": {
+          "data": "2026-12-29",
+          "fonte": "Info Disney Hulu no X em 07/12/2026 (Disney+ oficializou o cronograma da T6): episodios 3 e 4 em 15/12, episodio 5 em 22/12, episodio 6 em 29/12."
+        }
+      }
+    },
+    "Harry Potter e a Pedra Filosofal": {
+      "servico": "HBO Max",
+      "horario": {
+        "hora": "5h",
+        "fonte": "Estreia 25/12/2026 às 5h (Horário de Brasília), episódios 1 e 2 juntos (Deadline, 01/12/2026)."
+      },
+      "datas": {
+        "1x01": {
+          "data": "2026-12-25",
+          "hora": "5h",
+          "fonte": "HBO Max Brasil (https://www.hbomax.com/br/pt/show/9d3f89d6-da94-4780-88d1-d12a36887992): título oficial BR «Harry Potter e a Pedra Filosofal», Temporada 1, «ESTREIA NO NATAL DE 2026». Data e hora: HBO anunciou estreia global com os episódios 1 e 2 juntos na sexta-feira, 25 de dezembro de 2026, às 5h em São Paulo (Deadline, 01/12/2026, https://deadline.com/2026/12/harry-potter-and-the-philosophers-stone-series-premiere-1237236642/); confirmado pelo Murilo em 08/12/2026."
+        },
+        "1x02": {
+          "data": "2026-12-25",
+          "hora": "5h",
+          "fonte": "HBO Max Brasil (https://www.hbomax.com/br/pt/show/9d3f89d6-da94-4780-88d1-d12a36887992): título oficial BR «Harry Potter e a Pedra Filosofal», Temporada 1, «ESTREIA NO NATAL DE 2026». Data e hora: HBO anunciou estreia global com os episódios 1 e 2 juntos na sexta-feira, 25 de dezembro de 2026, às 5h em São Paulo (Deadline, 01/12/2026, https://deadline.com/2026/12/harry-potter-and-the-philosophers-stone-series-premiere-1237236642/); confirmado pelo Murilo em 08/12/2026."
+        },
+        "1x03": {
+          "data": "2027-01-03",
+          "hora": "22h",
+          "fonte": "Episódio 3 no domingo, 3 de janeiro de 2027, às 22h (Horário de Brasília), na HBO Max; os demais episódios saem aos domingos às 22h, até o final em 7 de fevereiro de 2027 (Oficina da Net, 26/12/2026, citando a grade da HBO Max; Zigg, 01/12/2026). O card do site já registrava essa cadência."
+        }
+      },
+      "eps": {
+        "1x01": {
+          "en": "The Boy Who Lived",
+          "pt": "O Menino Que Sobreviveu",
+          "pendente_conferencia": false,
+          "fonte": "PT oficial no Canal Max do Prime Video Brasil (https://www.primevideo.com/-/pt/detail/0MRMP0ACQY8RABYJRJZ5E5DWVV), conferido em 25/12/2026: episódio 1 «O Menino Que Sobreviveu», episódio 2 «O Chapéu Seletor». A página pública da HBO Max Brasil não lista os episódios sem login."
+        },
+        "1x02": {
+          "en": "The Sorting Hat",
+          "pt": "O Chapéu Seletor",
+          "pendente_conferencia": false,
+          "fonte": "PT oficial no Canal Max do Prime Video Brasil (https://www.primevideo.com/-/pt/detail/0MRMP0ACQY8RABYJRJZ5E5DWVV), conferido em 25/12/2026: episódio 1 «O Menino Que Sobreviveu», episódio 2 «O Chapéu Seletor». A página pública da HBO Max Brasil não lista os episódios sem login."
+        },
+        "1x03": {
+          "en": null,
+          "pt": null,
+          "fonte": "Sem título oficial divulgado para o 1x03 em 28/12/2026 (Oficina da Net: não há títulos divulgados para os episódios 3 a 8)."
+        }
+      },
+      "nome_site_anterior": "Harry Potter: A Série (nome usado em Estreias até 08/12/2026; trocado pelo oficial do HBO Max BR)",
+      "nome_en": "Harry Potter and the Philosopher's Stone",
+      "nome_pt": "Harry Potter e a Pedra Filosofal",
+      "nome_fonte": "HBO Max BR; EN: press releases HBO/WBD"
+    },
+    "Diários de Armário: Coven Academy": {
+      "nome_en": "Locker Diaries: Coven Academy",
+      "nome_pt": "Diários de Armário: Coven Academy",
+      "nome_fonte": "Disney+ BR"
+    },
+    "A Lenda de Korra": {
+      "nome_en": "The Legend of Korra",
+      "nome_pt": "A Lenda de Korra",
+      "nome_fonte": "Apple TV BR (canal Paramount+)"
+    },
+    "Uma Mente Excepcional": {
+      "nome_en": "High Potential",
+      "nome_pt": "Uma Mente Excepcional",
+      "nome_fonte": "Disney+ BR"
+    },
+    "Seu Amigão da Vizinhança: Homem-Aranha": {
+      "nome_en": "Your Friendly Neighborhood Spider-Man",
+      "nome_pt": "Seu Amigão da Vizinhança: Homem-Aranha",
+      "nome_fonte": "Disney+ BR"
+    },
+    "Disney Twisted-Wonderland: A Série": {
+      "nome_en": "Disney Twisted-Wonderland: The Series",
+      "nome_pt": "Disney Twisted-Wonderland: A Série",
+      "nome_fonte": "Disney+ BR",
+      "servico": "Disney+",
+      "eps": {
+        "2x01": {
+          "en": "A Thrilling Pursuit",
+          "pt": "Busca Emocionante",
+          "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5, página \"Disney Twisted-Wonderland: A Série - O Episódio de Savanaclaw\", onde o Disney+ numera a T2 como T1), conferido em 23/12/2026 (horário de Brasília): T1:E1 Busca Emocionante. Página en-br: S1:E1 A Thrilling Pursuit. No site, numeração do Bingers/Banco: 2x01."
+        },
+        "2x02": {
+          "en": "Housewarden Meeting",
+          "pt": "Reunião de Monitores",
+          "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5, página \"Disney Twisted-Wonderland: A Série - O Episódio de Savanaclaw\", onde o Disney+ numera a T2 como T1), conferido em 30/12/2026 (horário de Brasília): T1:E2 Reunião de Monitores. Página en-gb: S1:E2 Housewarden Meeting. No site, numeração do Bingers/Banco: 2x02, lançamento em 30/12/2026."
+        }
+      },
+      "datas": {
+        "2x01": {
+          "data": "2026-12-23",
+          "fonte": "Calendário do Bingers: T2 com 8 episódios semanais às quartas-feiras, de 23/12/2026 (2x01) a 10/02/2027 (2x08); estreia da T2 no Disney+ em 23/12/2026 (Estreias do site)."
+        },
+        "2x02": {
+          "data": "2026-12-30",
+          "fonte": "Calendário do Bingers: T2 com 8 episódios semanais às quartas-feiras, de 23/12/2026 (2x01) a 10/02/2027 (2x08); estreia da T2 no Disney+ em 23/12/2026 (Estreias do site)."
+        },
+        "2x03": {
+          "data": "2027-01-06",
+          "fonte": "Calendário do Bingers: T2 com 8 episódios semanais às quartas-feiras, de 23/12/2026 (2x01) a 10/02/2027 (2x08); estreia da T2 no Disney+ em 23/12/2026 (Estreias do site)."
+        },
+        "2x04": {
+          "data": "2027-01-13",
+          "fonte": "Calendário do Bingers: T2 com 8 episódios semanais às quartas-feiras, de 23/12/2026 (2x01) a 10/02/2027 (2x08); estreia da T2 no Disney+ em 23/12/2026 (Estreias do site)."
+        },
+        "2x05": {
+          "data": "2027-01-20",
+          "fonte": "Calendário do Bingers: T2 com 8 episódios semanais às quartas-feiras, de 23/12/2026 (2x01) a 10/02/2027 (2x08); estreia da T2 no Disney+ em 23/12/2026 (Estreias do site)."
+        },
+        "2x06": {
+          "data": "2027-01-27",
+          "fonte": "Calendário do Bingers: T2 com 8 episódios semanais às quartas-feiras, de 23/12/2026 (2x01) a 10/02/2027 (2x08); estreia da T2 no Disney+ em 23/12/2026 (Estreias do site)."
+        },
+        "2x07": {
+          "data": "2027-02-03",
+          "fonte": "Calendário do Bingers: T2 com 8 episódios semanais às quartas-feiras, de 23/12/2026 (2x01) a 10/02/2027 (2x08); estreia da T2 no Disney+ em 23/12/2026 (Estreias do site)."
+        },
+        "2x08": {
+          "data": "2027-02-10",
+          "fonte": "Calendário do Bingers: T2 com 8 episódios semanais às quartas-feiras, de 23/12/2026 (2x01) a 10/02/2027 (2x08); estreia da T2 no Disney+ em 23/12/2026 (Estreias do site)."
+        }
+      }
+    },
+    "As Bruxas Mayfair": {
+      "nome_en": "Anne Rice's Mayfair Witches",
+      "nome_pt": "As Bruxas Mayfair de Anne Rice",
+      "nome_fonte": "Prime Video BR (nome oficial vence; decisão Murilo 09/12/2026)"
+    },
+    "The Assassin": {
+      "nome_en": "The Assassin",
+      "nome_pt": "The Assassin",
+      "nome_fonte": "Universal+ Brasil (universalplus.com.br/series/titulo/the-assassin) e Prime Video Brasil (canal Universal+), conferido em 17/12/2026: sem nome em português",
+      "lotes": [
+        {
+          "de": "2x01",
+          "ate": "2x06",
+          "data": "2027-01-29",
+          "fonte": "Universal+ Brasil, exclusividade ao Omelete em 17/12/2026 (https://www.omelete.com.br/series-tv/the-assassin-2-temporada-freddie-highmore-data): T2 chega em 29 de janeiro de 2027 ao catálogo brasileiro do Universal+, com todos os seis episódios juntos; horário não divulgado"
+        }
+      ],
+      "eps": {
+        "2x01": {
+          "en": "Episode 1",
+          "pt": "Episódio 1"
+        },
+        "2x02": {
+          "en": "Episode 2",
+          "pt": "Episódio 2"
+        },
+        "2x03": {
+          "en": "Episode 3",
+          "pt": "Episódio 3"
+        },
+        "2x04": {
+          "en": "Episode 4",
+          "pt": "Episódio 4"
+        },
+        "2x05": {
+          "en": "Episode 5",
+          "pt": "Episódio 5"
+        },
+        "2x06": {
+          "en": "Episode 6",
+          "pt": "Episódio 6"
+        }
+      }
+    },
+    "Ted: A Série Animada": {
+      "nome_en": "Ted: The Animated Series",
+      "nome_pt": "Ted: A Série Animada",
+      "nome_fonte": "Universal+ Brasil (universalplus.com.br)",
+      "servico": "Universal+",
+      "eps": {
+        "1x01": {
+          "en": "You Say You Want a Revolution",
+          "pt": "Você Diz Que Quer uma Revolução",
+          "fonte": "PT oficial: canal Universal+ no Prime Video BR (primevideo.com/-/pt/detail/0OFG9ZLII3E7PBFRXDZAGG19MG, página pt-BR), conferido em 19/12/2026 (horário de Brasília): 1 «Você Diz Que Quer uma Revolução». EN: página en do mesmo canal. Antes: EN: TVmaze/Bingers. PT: sem nome oficial em português encontrado (Universal+ Brasil sem lista de episódios; canal Universal+ no Prime Video BR sem a série animada), conferido em 18/12/2026."
+        },
+        "1x02": {
+          "en": "The Jerk",
+          "pt": "O Idiota",
+          "fonte": "PT oficial: canal Universal+ no Prime Video BR (primevideo.com/-/pt/detail/0OFG9ZLII3E7PBFRXDZAGG19MG, página pt-BR), conferido em 19/12/2026 (horário de Brasília): 2 «O Idiota». EN: página en do mesmo canal. Antes: EN: TVmaze/Bingers. PT: sem nome oficial em português encontrado (Universal+ Brasil sem lista de episódios; canal Universal+ no Prime Video BR sem a série animada), conferido em 18/12/2026."
+        },
+        "1x03": {
+          "en": "A Star Is Burped",
+          "pt": "Nasce um Arroto",
+          "fonte": "PT oficial: canal Universal+ no Prime Video BR (primevideo.com/-/pt/detail/0OFG9ZLII3E7PBFRXDZAGG19MG, página pt-BR), conferido em 19/12/2026 (horário de Brasília): 3 «Nasce um Arroto». EN: página en do mesmo canal. Antes: EN: TVmaze/Bingers. PT: sem nome oficial em português encontrado (Universal+ Brasil sem lista de episódios; canal Universal+ no Prime Video BR sem a série animada), conferido em 18/12/2026."
+        },
+        "1x04": {
+          "en": "Dad Weed",
+          "pt": "Maconha de Pai",
+          "fonte": "PT oficial: canal Universal+ no Prime Video BR (primevideo.com/-/pt/detail/0OFG9ZLII3E7PBFRXDZAGG19MG, página pt-BR), conferido em 19/12/2026 (horário de Brasília): 4 «Maconha de Pai». EN: página en do mesmo canal. Antes: EN: TVmaze/Bingers. PT: sem nome oficial em português encontrado (Universal+ Brasil sem lista de episódios; canal Universal+ no Prime Video BR sem a série animada), conferido em 18/12/2026."
+        },
+        "1x05": {
+          "en": "Bearenheit 451",
+          "pt": "Fahrenheit 451: O Urso",
+          "fonte": "PT oficial: canal Universal+ no Prime Video BR (primevideo.com/-/pt/detail/0OFG9ZLII3E7PBFRXDZAGG19MG, página pt-BR), conferido em 19/12/2026 (horário de Brasília): 5 «Fahrenheit 451: O Urso». EN: página en do mesmo canal. Antes: EN: TVmaze/Bingers. PT: sem nome oficial em português encontrado (Universal+ Brasil sem lista de episódios; canal Universal+ no Prime Video BR sem a série animada), conferido em 18/12/2026."
+        },
+        "1x06": {
+          "en": "A Very Bennett Thanksgiving",
+          "pt": "Um Dia de Ação de Graças à Moda dos Bennett",
+          "fonte": "PT oficial: canal Universal+ no Prime Video BR (primevideo.com/-/pt/detail/0OFG9ZLII3E7PBFRXDZAGG19MG, página pt-BR), conferido em 19/12/2026 (horário de Brasília): 6 «Um Dia de Ação de Graças à Moda dos Bennett». EN: página en do mesmo canal. Antes: EN: TVmaze/Bingers. PT: sem nome oficial em português encontrado (Universal+ Brasil sem lista de episódios; canal Universal+ no Prime Video BR sem a série animada), conferido em 18/12/2026."
+        },
+        "1x07": {
+          "en": "Cookie Monsters",
+          "pt": "Monstros dos Biscoitos",
+          "fonte": "PT oficial: canal Universal+ no Prime Video BR (primevideo.com/-/pt/detail/0OFG9ZLII3E7PBFRXDZAGG19MG, página pt-BR), conferido em 19/12/2026 (horário de Brasília): 7 «Monstros dos Biscoitos». EN: página en do mesmo canal. Antes: EN: TVmaze/Bingers. PT: sem nome oficial em português encontrado (Universal+ Brasil sem lista de episódios; canal Universal+ no Prime Video BR sem a série animada), conferido em 18/12/2026."
+        },
+        "1x08": {
+          "en": "Beary Christmas",
+          "pt": "Um Natal de Urso",
+          "fonte": "PT oficial: canal Universal+ no Prime Video BR (primevideo.com/-/pt/detail/0OFG9ZLII3E7PBFRXDZAGG19MG, página pt-BR), conferido em 19/12/2026 (horário de Brasília): 8 «Um Natal de Urso». EN: página en do mesmo canal. Antes: EN: TVmaze/Bingers. PT: sem nome oficial em português encontrado (Universal+ Brasil sem lista de episódios; canal Universal+ no Prime Video BR sem a série animada), conferido em 18/12/2026."
+        }
+      },
+      "datas": {
+        "1x01": {
+          "data": "2026-12-18",
+          "duracao": "22 min",
+          "fonte": "Estreia no Brasil na sexta-feira, 18/12/2026, no Universal+, 8 episódios na estreia (aba Estreias do site)."
+        },
+        "1x02": {
+          "data": "2026-12-18",
+          "duracao": "21 min",
+          "fonte": "Estreia no Brasil na sexta-feira, 18/12/2026, no Universal+, 8 episódios na estreia (aba Estreias do site)."
+        },
+        "1x03": {
+          "data": "2026-12-18",
+          "duracao": "24 min",
+          "fonte": "Estreia no Brasil na sexta-feira, 18/12/2026, no Universal+, 8 episódios na estreia (aba Estreias do site)."
+        },
+        "1x04": {
+          "data": "2026-12-18",
+          "duracao": "24 min",
+          "fonte": "Estreia no Brasil na sexta-feira, 18/12/2026, no Universal+, 8 episódios na estreia (aba Estreias do site)."
+        },
+        "1x05": {
+          "data": "2026-12-18",
+          "duracao": "22 min",
+          "fonte": "Estreia no Brasil na sexta-feira, 18/12/2026, no Universal+, 8 episódios na estreia (aba Estreias do site)."
+        },
+        "1x06": {
+          "data": "2026-12-18",
+          "duracao": "23 min",
+          "fonte": "Estreia no Brasil na sexta-feira, 18/12/2026, no Universal+, 8 episódios na estreia (aba Estreias do site)."
+        },
+        "1x07": {
+          "data": "2026-12-18",
+          "duracao": "24 min",
+          "fonte": "Estreia no Brasil na sexta-feira, 18/12/2026, no Universal+, 8 episódios na estreia (aba Estreias do site)."
+        },
+        "1x08": {
+          "data": "2026-12-18",
+          "duracao": "25 min",
+          "fonte": "Estreia no Brasil na sexta-feira, 18/12/2026, no Universal+, 8 episódios na estreia (aba Estreias do site).",
+          "final": false
+        }
+      }
+    },
+    "The Pitt": {
+      "nome_en": "The Pitt",
+      "nome_pt": "The Pitt",
+      "nome_fonte": "HBO Max Brasil (https://www.hbomax.com/br/pt/show/e6e7bad9-d48d-4434-b334-7c651ffc4bdf): título oficial BR «The Pitt», sem nome em português; conferido em 18/12/2026",
+      "servico": "HBO Max",
+      "datas": {
+        "3x01": {
+          "data": "2027-01-07",
+          "fonte": "HBO Max Brasil (@HBOMaxBrasil no X, 25/11/2026 às 14h22 e de novo em 18/12/2026 às 13h01, Horário de Brasília, com o pôster da T3): «A 3ª temporada de #ThePitt estreia em 7 de janeiro na HBO Max»; horário no Brasil não divulgado pela HBO Max Brasil; o Bingers também aponta o 3x01 nesta data"
+        }
+      }
+    },
+    "9-1-1": {
+      "servico": "Disney+",
+      "eps": {
+        "5x05": {
+          "en": "Peer Pressure",
+          "pt": "Pressão dos Colegas",
+          "fonte": "Disney+ BR (página da T5, pt-br), conferido em 22/12/2026: \"T5:E5 Pressão dos Colegas\"; página en-br: \"S5:E5 Peer Pressure\". Antes o site mostrava \"Pressão do Grupo\"."
+        }
+      }
     }
-   }
   },
-  "Grey's Anatomy": {
-   "eps": {
-    "22x09": {
-     "en": "Fortunate Son",
-     "pt": "Filho Sortudo",
-     "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-bfd6ba83-5fff-46f8-abae-76f1796c1c8e), conferido em 06/12/2026 (horário de Brasília): a página pt-br lista a T22 inteira com nomes em português. Na página en-br da mesma entidade estão os nomes em inglês."
-    },
-    "22x10": {
-     "en": "Strip That Down",
-     "pt": "Tira Tudo",
-     "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-bfd6ba83-5fff-46f8-abae-76f1796c1c8e), conferido em 06/12/2026 (horário de Brasília): a página pt-br lista a T22 inteira com nomes em português. Na página en-br da mesma entidade estão os nomes em inglês."
-    },
-    "22x11": {
-     "en": "(If You Want It) Do It Yourself",
-     "pt": "Se Quiser, Faça Você Mesmo",
-     "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-bfd6ba83-5fff-46f8-abae-76f1796c1c8e), conferido em 06/12/2026 (horário de Brasília): a página pt-br lista a T22 inteira com nomes em português. Na página en-br da mesma entidade estão os nomes em inglês."
-    },
-    "22x12": {
-     "en": "Get Lucky",
-     "pt": "Se Dando Bem",
-     "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-bfd6ba83-5fff-46f8-abae-76f1796c1c8e), conferido em 06/12/2026 (horário de Brasília): a página pt-br lista a T22 inteira com nomes em português. Na página en-br da mesma entidade estão os nomes em inglês."
-    },
-    "22x13": {
-     "en": "Love the Way You Lie",
-     "pt": "Adoro o Jeito Que Você Mente",
-     "fonte": "Disney+ BR (disneyplus.com/pt-br/browse/entity-bfd6ba83-5fff-46f8-abae-76f1796c1c8e), conferido em 02/12/2026 (horário de Brasília)"
-    },
-    "22x14": {
-     "en": "Wrecking Ball",
-     "pt": "Bola de Demolição",
-     "fonte": "Disney+ BR (disneyplus.com/pt-br/browse/entity-bfd6ba83-5fff-46f8-abae-76f1796c1c8e), conferido em 02/12/2026 (horário de Brasília)"
-    },
-    "22x15": {
-     "en": "Take Me to the River",
-     "pt": "Leve-me para o Rio",
-     "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-bfd6ba83-5fff-46f8-abae-76f1796c1c8e), conferido de novo em 03/12/2026 (horário de Brasília): T22:E15 «Leve-me para o Rio», T22:E16 «Ainda Sinto». A T22 inteira está listada no catálogo (18 episódios). Data de lançamento no Brasil: 07/10/2026 (Guia Disney+ Brasil, lote da T22)."
-    },
-    "22x16": {
-     "en": "Feel It Still",
-     "pt": "Ainda Sinto",
-     "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-bfd6ba83-5fff-46f8-abae-76f1796c1c8e), conferido de novo em 03/12/2026 (horário de Brasília): T22:E15 «Leve-me para o Rio», T22:E16 «Ainda Sinto». A T22 inteira está listada no catálogo (18 episódios). Data de lançamento no Brasil: 07/10/2026 (Guia Disney+ Brasil, lote da T22)."
-    },
-    "22x17": {
-     "en": "Through the Fire",
-     "pt": "Através do Fogo",
-     "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-bfd6ba83-5fff-46f8-abae-76f1796c1c8e), conferido de novo em 03/12/2026 (horário de Brasília): T22:E17 «Através do Fogo». Na página en-br da mesma entidade: S22:E17 «Through the Fire». Data de lançamento no Brasil: 07/10/2026 (Guia Disney+ Brasil, lote da T22)."
-    },
-    "22x18": {
-     "en": "Bridge Over Troubled Water",
-     "pt": "Ponte Sobre Água Turbulentas",
-     "fonte": "Disney+ BR (disneyplus.com/pt-br/browse/entity-bfd6ba83-5fff-46f8-abae-76f1796c1c8e), conferido em 02/12/2026 (horário de Brasília); conferido de novo em 06/12/2026 (horário de Brasília) na mesma página do Disney+ BR."
-    },
-    "22x08": {
-     "en": "Heavy on Me",
-     "pt": "Pesado em Mim",
-     "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-bfd6ba83-5fff-46f8-abae-76f1796c1c8e), conferido em 06/12/2026 (horário de Brasília): a página pt-br lista a T22 inteira com nomes em português. Na página en-br da mesma entidade estão os nomes em inglês."
-    }
-   },
-   "lotes": [
-    {
-     "de": "22x01",
-     "ate": "22x18",
-     "data": "2026-10-07",
-     "fonte": "Guia Disney+ Brasil (outubro): T22 inteira no Disney+ em 07/10/2026; resumo de 07/10"
-    }
-   ]
-  },
-  "Avatar: Os Sete Refúgios": {
-   "eps": {
-    "1x01": {
-     "en": "On the Horizon",
-     "pt": "No horizonte",
-     "fonte": "Apple TV BR (API UTS storefront Brasil, canal Paramount+; página tv.apple.com/br/show/avatar-os-sete-refugios), conferido em 08/12/2026; mesmo nome na Wikipédia pt e no Catálogo TV; página do Paramount+ BR não acessível sem navegador"
-    },
-    "1x02": {
-     "en": "Into the Storm",
-     "pt": "Na tempestade",
-     "fonte": "Apple TV BR (API UTS storefront Brasil, canal Paramount+; página tv.apple.com/br/show/avatar-os-sete-refugios), conferido em 08/12/2026; mesmo nome na Wikipédia pt e no Catálogo TV; página do Paramount+ BR não acessível sem navegador"
-    },
-    "1x03": {
-     "en": "The Order",
-     "pt": "A ordem",
-     "fonte": "Apple TV BR (API UTS storefront Brasil, canal Paramount+; página tv.apple.com/br/show/avatar-os-sete-refugios), conferido em 08/12/2026; mesmo nome na Wikipédia pt e no Catálogo TV; página do Paramount+ BR não acessível sem navegador"
-    },
-    "1x04": {
-     "en": "The Faceless",
-     "pt": "Os sem-rosto",
-     "fonte": "PT oficial: Apple TV BR, canal Paramount+ (API UTS, storefront Brasil sf=143503, locale pt-BR), conferido em 08/12/2026 (horário de Brasília): 1x04 «Os sem-rosto». EN: «The Faceless» (mesma API, locale en-US; Bingers). Antes: não conferido no streaming oficial BR em 29/11/2026 (tradução própria/fonte secundária removida; regra do Murilo) (eram TMDB/Séries em Cena; Paramount+ BR não conferido)"
-    },
-    "1x05": {
-     "en": "The One Left Behind",
-     "pt": "Aquele deixado para trás",
-     "fonte": "PT oficial: Apple TV BR, canal Paramount+ (API UTS, storefront Brasil sf=143503, locale pt-BR), conferido em 08/12/2026 (horário de Brasília): 1x05 «Aquele deixado para trás». EN: «The One Left Behind» (mesma API, locale en-US; Bingers). Antes: não conferido no streaming oficial BR em 29/11/2026 (tradução própria/fonte secundária removida; regra do Murilo) (eram TMDB/Séries em Cena; Paramount+ BR não conferido)"
-    },
-    "1x06": {
-     "en": "Night of the Afflicted",
-     "pt": "A noite dos afligidos",
-     "fonte": "PT oficial: Apple TV BR, canal Paramount+ (API UTS, storefront Brasil sf=143503, locale pt-BR), conferido em 08/12/2026 (horário de Brasília): 1x06 «A noite dos afligidos». EN: «Night of the Afflicted» (mesma API, locale en-US; Bingers). Antes: não conferido no streaming oficial BR em 29/11/2026 (tradução própria/fonte secundária removida; regra do Murilo) (eram TMDB/Séries em Cena; Paramount+ BR não conferido)"
-    },
-    "1x07": {
-     "en": "What Lies Beneath",
-     "pt": "O que está por baixo",
-     "fonte": "PT oficial: Apple TV BR, canal Paramount+ (API UTS, storefront Brasil sf=143503, locale pt-BR), conferido em 08/12/2026 (horário de Brasília): 1x07 «O que está por baixo». EN: «What Lies Beneath» (mesma API, locale en-US; Bingers). Antes: não conferido no streaming oficial BR em 29/11/2026 (tradução própria/fonte secundária removida; regra do Murilo) (eram TMDB/Séries em Cena; Paramount+ BR não conferido)"
-    },
-    "1x08": {
-     "en": "The Envoys: Part One",
-     "pt": "Os emissários: parte um",
-     "fonte": "PT oficial: Apple TV BR, canal Paramount+ (API UTS, storefront Brasil sf=143503, locale pt-BR), conferido em 08/12/2026 (horário de Brasília): 1x08 «Os emissários: parte um». EN: «The Envoys: Part One» (mesma API, locale en-US; Bingers). Antes: não conferido no streaming oficial BR em 29/11/2026 (tradução própria/fonte secundária removida; regra do Murilo) (eram TMDB/Séries em Cena; Paramount+ BR não conferido)"
-    },
-    "1x09": {
-     "en": "The Envoys: Part Two",
-     "pt": "Os emissários: parte dois",
-     "fonte": "PT oficial: Apple TV BR, canal Paramount+ (API UTS, storefront Brasil sf=143503, locale pt-BR), conferido em 08/12/2026 (horário de Brasília): 1x09 «Os emissários: parte dois». EN: «The Envoys: Part Two» (mesma API, locale en-US; Bingers). Antes: não conferido no streaming oficial BR em 29/11/2026 (tradução própria/fonte secundária removida; regra do Murilo) (eram TMDB/Séries em Cena; Paramount+ BR não conferido)"
-    },
-    "1x10": {
-     "en": "Ghosts and Spirits",
-     "pt": "Fantasmas e espíritos",
-     "fonte": "PT oficial: Apple TV BR, canal Paramount+ (API UTS, storefront Brasil sf=143503, locale pt-BR), conferido em 08/12/2026 (horário de Brasília): 1x10 «Fantasmas e espíritos». EN: «Ghosts and Spirits» (mesma API, locale en-US; Bingers). Antes: não conferido no streaming oficial BR em 29/11/2026 (tradução própria/fonte secundária removida; regra do Murilo) (eram TMDB/Séries em Cena; Paramount+ BR não conferido)"
-    },
-    "1x11": {
-     "en": "Battle of the Ruins",
-     "pt": "Batalha pelas ruínas",
-     "fonte": "PT oficial: Apple TV BR, canal Paramount+ (API UTS, storefront Brasil sf=143503, locale pt-BR), conferido em 08/12/2026 (horário de Brasília): 1x11 «Batalha pelas ruínas». EN: «Battle of the Ruins» (mesma API, locale en-US; Bingers). Antes: não conferido no streaming oficial BR em 29/11/2026 (tradução própria/fonte secundária removida; regra do Murilo) (eram TMDB/Séries em Cena; Paramount+ BR não conferido)"
-    },
-    "1x12": {
-     "en": "The Dome",
-     "pt": "O domo",
-     "fonte": "PT oficial: Apple TV BR, canal Paramount+ (API UTS, storefront Brasil sf=143503, locale pt-BR), conferido em 08/12/2026 (horário de Brasília): 1x12 «O domo». EN: «The Dome» (mesma API, locale en-US; Bingers). Antes: não conferido no streaming oficial BR em 29/11/2026 (tradução própria/fonte secundária removida; regra do Murilo) (eram TMDB/Séries em Cena; Paramount+ BR não conferido)"
-    },
-    "1x13": {
-     "en": "The Root Chakra",
-     "pt": "O chacra raíz",
-     "fonte": "PT oficial: Apple TV BR, canal Paramount+ (API UTS, storefront Brasil sf=143503, locale pt-BR), conferido em 08/12/2026 (horário de Brasília): 1x13 «O chacra raíz». EN: «The Root Chakra» (mesma API, locale en-US; Bingers). Antes: não conferido no streaming oficial BR em 29/11/2026 (tradução própria/fonte secundária removida; regra do Murilo) (eram TMDB/Séries em Cena; Paramount+ BR não conferido)"
-    }
-   },
-   "nome_en": "Avatar: Seven Havens",
-   "nome_pt": "Avatar: Os Sete Refúgios",
-   "nome_fonte": "Apple TV BR (canal Paramount+)"
-  },
-  "Kill Jackie": {
-   "eps": {
-    "1x01": {
-     "en": "Burning Down the House",
-     "pt": "Episódio 1",
-     "generico": true,
-     "fonte": "Globoplay lista os 8 episódios só como \"Episódio 1\" a \"Episódio 8\" (nome genérico do streaming)"
-    },
-    "1x02": {
-     "en": "Invaders Must Die",
-     "pt": "Episódio 2",
-     "generico": true,
-     "fonte": "Globoplay lista os 8 episódios só como \"Episódio 1\" a \"Episódio 8\" (nome genérico do streaming)"
-    },
-    "1x03": {
-     "en": "She's Gone",
-     "pt": "Episódio 3",
-     "generico": true,
-     "fonte": "Globoplay lista os 8 episódios só como \"Episódio 1\" a \"Episódio 8\" (nome genérico do streaming)"
-    },
-    "1x04": {
-     "en": "Cocaine Blues",
-     "pt": "Episódio 4",
-     "generico": true,
-     "fonte": "Globoplay lista os 8 episódios só como \"Episódio 1\" a \"Episódio 8\" (nome genérico do streaming)"
-    },
-    "1x05": {
-     "en": "Here She Comes",
-     "pt": "Episódio 5",
-     "generico": true,
-     "fonte": "Globoplay lista os 8 episódios só como \"Episódio 1\" a \"Episódio 8\" (nome genérico do streaming)"
-    },
-    "1x06": {
-     "en": "Me and the Devil",
-     "pt": "Episódio 6",
-     "generico": true,
-     "fonte": "Globoplay lista os 8 episódios só como \"Episódio 1\" a \"Episódio 8\" (nome genérico do streaming)"
-    },
-    "1x07": {
-     "en": "The Mamas & the Papas",
-     "pt": "Episódio 7",
-     "generico": true,
-     "fonte": "Globoplay lista os 8 episódios só como \"Episódio 1\" a \"Episódio 8\" (nome genérico do streaming)"
-    },
-    "1x08": {
-     "en": "Wind of Change",
-     "pt": "Episódio 8",
-     "generico": true,
-     "fonte": "Globoplay lista os 8 episódios só como \"Episódio 1\" a \"Episódio 8\" (nome genérico do streaming)"
-    }
-   },
-   "nota": "O Globoplay lista os 8 episódios apenas como Episódio 1 a Episódio 8, sem título em português.",
-   "nome_en": "Kill Jackie",
-   "nome_pt": "Kill Jackie: Acerto de Contas",
-   "nome_fonte": "Gshow (Globo), 15/10/2026"
-  },
-  "Cyberpunk: Mercenários": {
-   "eps": {
-    "2x01": {
-     "en": "Last Chance for a Slow Dance",
-     "pt": "Última chance para uma dança",
-     "fonte": "Netflix Brasil (lista da 2ª temporada, citada por Telaverso/Mundo dos Heróis), conferido em 29/11/2026"
-    },
-    "2x02": {
-     "en": "Give Me Another Day",
-     "pt": "Me dá mais um dia",
-     "fonte": "Netflix Brasil (lista da 2ª temporada, citada por Telaverso/Mundo dos Heróis), conferido em 29/11/2026"
-    },
-    "2x03": {
-     "en": "0+2=1",
-     "pt": "0+2=1",
-     "fonte": "Netflix Brasil (lista da 2ª temporada, citada por Telaverso/Mundo dos Heróis), conferido em 29/11/2026"
-    },
-    "2x04": {
-     "en": "Someone That I Used to Know",
-     "pt": "Alguém que eu conhecia",
-     "fonte": "Netflix Brasil (lista da 2ª temporada, citada por Telaverso/Mundo dos Heróis), conferido em 29/11/2026"
-    },
-    "2x05": {
-     "en": "Fades (Pass the Distance)",
-     "pt": "Além da Distância",
-     "fonte": "Netflix Brasil (lista da 2ª temporada, citada por Telaverso/Mundo dos Heróis), conferido em 29/11/2026"
-    },
-    "2x06": {
-     "en": "Everything Hate",
-     "pt": "Ódio Total",
-     "fonte": "Netflix Brasil (lista da 2ª temporada, citada por Telaverso/Mundo dos Heróis), conferido em 29/11/2026"
-    },
-    "2x07": {
-     "en": "To the Depths With You",
-     "pt": "Para as profundezas com você",
-     "fonte": "Netflix Brasil (lista da 2ª temporada, citada por Telaverso/Mundo dos Heróis), conferido em 29/11/2026 | 13/12/2026: EN conferido direto na página da Netflix Brasil (br-en/title/81054853): \"To the Depths With You\" (maiúscula em \"With\"); PT \"Para as profundezas com você\" confirmado."
-    },
-    "2x08": {
-     "en": "Serce",
-     "pt": "Coração",
-     "fonte": "Netflix Brasil (lista da 2ª temporada, citada por Telaverso/Mundo dos Heróis), conferido em 29/11/2026"
-    },
-    "2x09": {
-     "en": "Strictly Reserved For You",
-     "pt": "Reservado só para você",
-     "fonte": "Netflix Brasil (lista da 2ª temporada, citada por Telaverso/Mundo dos Heróis), conferido em 29/11/2026 | 13/12/2026: EN conferido direto na página da Netflix Brasil (br-en/title/81054853): \"Strictly Reserved For You\" (maiúscula em \"For\"); PT \"Reservado só para você\" confirmado."
-    },
-    "2x10": {
-     "en": "Then Everyone Went Home",
-     "pt": "Então todos foram para casa",
-     "fonte": "Netflix Brasil (lista da 2ª temporada, citada por Telaverso/Mundo dos Heróis), conferido em 29/11/2026"
-    }
-   },
-   "nome_en": "Cyberpunk: Edgerunners",
-   "nome_pt": "Cyberpunk: Mercenários",
-   "nome_fonte": "Netflix Tudum pt-BR"
-  },
-  "De Mal a Pior": {
-   "eps": {
-    "1x01": {
-     "en": "Ethan",
-     "pt": "Ethan"
-    },
-    "1x02": {
-     "en": "Abi",
-     "pt": "Abi"
-    },
-    "1x03": {
-     "en": "Sam",
-     "pt": "Sam"
-    },
-    "1x04": {
-     "en": "Abi / Ethan / Sam",
-     "pt": "Abi / Ethan / Sam",
-     "fonte": "Apple TV BR, API UTS (storefront 143503, pt-BR; canal Paramount+), conferido em 10/12/2026 (horário de Brasília): E4 «Abi / Ethan / Sam». O mesmo nome aparece no catálogo en-US da Apple TV (antes o EN estava como «Everyone Else is Taken», vindo de fonte secundária)."
-    },
-    "1x05": {
-     "en": "Stop All The Cocks",
-     "pt": "Parem Todos os Paus",
-     "fonte": "Apple TV BR, API UTS (storefront 143503, pt-BR; canal Paramount+), conferido em 10/12/2026 (horário de Brasília): E5 «Parem Todos os Paus». EN: catálogo en-US da Apple TV, «Stop All The Cocks». Reconferido em 15/12/2026 (horário de Brasília) na Apple TV BR (pt-BR e en-US) e no JustWatch BR: sem mudança."
-    },
-    "1x06": {
-     "en": "People Team",
-     "pt": "Time de Gente",
-     "fonte": "Apple TV BR, API UTS (storefront 143503, pt-BR; canal Paramount+), conferido em 10/12/2026 (horário de Brasília): E6 «Time de Gente». EN: catálogo en-US da Apple TV, «People Team». Reconferido em 15/12/2026 (horário de Brasília) na Apple TV BR (pt-BR e en-US) e no JustWatch BR: sem mudança."
-    }
-   },
-   "nome_en": "It Gets Worse",
-   "nome_pt": "De Mal a Pior",
-   "nome_fonte": "Apple TV BR (canal Paramount+)"
-  },
-  "O Senhor dos Anéis: Os Anéis de Poder": {
-   "eps": {
-    "3x01": {
-     "en": "Marnûkh",
-     "pt": "Marnûkh"
-    },
-    "3x02": {
-     "en": "The Gift of Men",
-     "pt": "A Dádiva dos Homens"
-    },
-    "3x03": {
-     "en": "The Secret Fire",
-     "pt": "O Fogo Secreto"
-    },
-    "3x04": {
-     "en": "Gundabad",
-     "pt": "Gundabad"
-    },
-    "3x05": {
-     "en": "The Lady of Lórien",
-     "pt": "A Senhora de Lórien",
-     "fonte": "Prime Video, página da 3ª temporada em pt-BR"
-    },
-    "3x06": {
-     "en": "From Valinor",
-     "pt": "De Valinor",
-     "fonte": "Prime Video, página da 3ª temporada em pt-BR"
-    },
-    "3x07": {
-     "en": "Orodruin",
-     "pt": "Orodruin",
-     "fonte": "Prime Video, página da 3ª temporada em pt-BR"
-    },
-    "3x08": {
-     "en": "The Doom of Men",
-     "pt": "A Ruína dos Homens",
-     "fonte": "Prime Video, página da 3ª temporada em pt-BR"
-    }
-   },
-   "nome_en": "The Lord of the Rings: The Rings of Power",
-   "nome_pt": "O Senhor dos Anéis: Os Anéis de Poder",
-   "nome_fonte": "Prime Video BR"
-  },
-  "Dragon Ball Super: Beerus": {
-   "eps": {
-    "1x07": {
-     "en": "Resurrection 'F'",
-     "pt": "Ressurreição \"F\"",
-     "fonte": "Crunchyroll Brasil (https://www.crunchyroll.com/pt-br/series/GT00389311/dragon-ball-super-beerus), conferido no navegador em 08/12/2026. Titulo pt-BR exibido: Ressurreição \"F\".",
-     "generico": false
-    },
-    "1x08": {
-     "en": "Revenge 'F'",
-     "pt": "Vingança \"F\"",
-     "fonte": "Crunchyroll Brasil (https://www.crunchyroll.com/pt-br/series/GT00389311/dragon-ball-super-beerus), conferido no navegador em 08/12/2026. Titulo pt-BR exibido: Vingança \"F\".",
-     "generico": false
-    },
-    "1x09": {
-     "en": "Clash 'F'",
-     "pt": "Confronto \"F\"",
-     "fonte": "Crunchyroll Brasil (https://www.crunchyroll.com/pt-br/series/GT00389311/dragon-ball-super-beerus), conferido no navegador em 08/12/2026. Titulo pt-BR exibido: Confronto \"F\".",
-     "generico": false
-    },
-    "1x10": {
-     "en": "Gold 'F'",
-     "pt": "O Dourado \"F\"",
-     "fonte": "Crunchyroll Brasil (https://www.crunchyroll.com/pt-br/watch/GE00389322JAJP/gold-f), conferido em 14/12/2026: E10 - O Dourado \"F\" (13/12/2026, legendado). EN: Gold 'F' (TVmaze/Crunchyroll). Em 13/12 a lista pt-BR só ia até o E9.",
-     "generico": false
-    },
-    "1x11": {
-     "en": "Climax 'F'",
-     "pt": "Clímax \"F\"",
-     "fonte": "PT oficial: canal Crunchyroll no Prime Video Brasil (https://www.primevideo.com/-/pt/detail/0QK5MA42AVA9Y63U1WWTNWKIEZ, página pt-BR), conferido em 21/12/2026 (horário de Brasília): 11. «Clímax \"F\"» (EN: Climax 'F'). Página salva em ../avisos-series/raw-2026-12-21/pv-dbbeerus-pt.html. Antes: PT ainda não lançado (17/12/2026).",
-     "generico": false
-    },
-    "1x12": {
-     "en": "Universe 6's God of Destruction",
-     "pt": "O Deus da Destruição do 6º Universo",
-     "fonte": "PT oficial: canal Crunchyroll no Prime Video Brasil (https://www.primevideo.com/-/pt/detail/0QK5MA42AVA9Y63U1WWTNWKIEZ, página pt-BR), conferido em 28/12/2026 às 05h08 (horário de Brasília), e atualização recebida do Banco Jota.ai às 05h07: «O Deus da Destruição do 6º Universo» (EN: Universe 6's God of Destruction, TVmaze).",
-     "generico": false
-    }
-   },
-   "horario": {
-    "hora": "13h",
-    "fonte": "Crunchyroll BR, domingos às 13h (Geekdama, 28/11/2026)"
-   },
-   "datas": {
-    "1x09": {
-     "data": "2026-12-06",
-     "hora": "13h",
-     "fonte": "Crunchyroll BR, domingos às 13h (1x07 em 22/11 e 1x08 em 29/11 conferidos); o 1x09 segue a regra semanal, ainda sem conferir na página da Crunchyroll"
-    },
-    "1x10": {
-     "data": "2026-12-13",
-     "hora": "13h",
-     "fonte": "Crunchyroll BR, domingo 13/12/2026 às 13h (Critical Hits 10/12 e Observatório do Cinema 12/12); Fuji TV 23h15 JST = 11h15 em Brasília"
-    },
-    "1x11": {
-     "data": "2026-12-20",
-     "hora": "13h",
-     "fonte": "Crunchyroll BR, domingos às 13h (AdoroCinema: episódio 11 em 20/12/2026; Geekdama 16/12/2026: episódio 11 em 20/12); TVmaze 1x11 «Climax 'F'» 20/12."
-    },
-    "1x12": {
-     "data": "2026-12-27",
-     "hora": "13h",
-     "fonte": "Crunchyroll BR, domingos às 13h (AdoroCinema: episódio 12 em 27/12/2026; Geekdama 16/12/2026: episódio 12 em 27/12, pausa em 03/01/2027); TVmaze 1x12 «Episode 12» 27/12."
-    },
-    "1x13": {
-     "data": "2027-01-10",
-     "hora": "13h",
-     "fonte": "Crunchyroll BR, domingo 10/01/2027 às 13h (pausa em 03/01/2027 já registrada pela Geekdama e confirmada na atualização do Banco Jota.ai em 28/12/2026 às 05h07)."
-    }
-   }
-  },
-  "O Instituto": {
-   "eps": {
-    "2x03": {
-     "en": "Double Cross",
-     "pt": "Traição",
-     "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0J8LDPABXVU54GXLP5LIHKWXKG, Temporada 2), conferido em 29/11/2026"
-    },
-    "2x04": {
-     "en": "Truth and Consequences",
-     "pt": "Verdade e Consequência",
-     "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0J8LDPABXVU54GXLP5LIHKWXKG, Temporada 2), conferido em 29/11/2026"
-    },
-    "2x01": {
-     "en": null,
-     "pt": "Acerto de Contas",
-     "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0J8LDPABXVU54GXLP5LIHKWXKG, Temporada 2), conferido em 29/11/2026"
-    },
-    "2x02": {
-     "en": "The Sanctuary",
-     "pt": "Santuário",
-     "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0J8LDPABXVU54GXLP5LIHKWXKG, Temporada 2), conferido em 29/11/2026"
-    },
-    "2x05": {
-     "en": "The Scraper",
-     "pt": "O Raspador",
-     "fonte": "Prime Video BR / MGM+ (https://www.primevideo.com/-/pt/detail/0J8LDPABXVU54GXLP5LIHKWXKG, Temporada 2), conferido em 06/12/2026 (horário de Brasília): a lista oficial exibe «5. O Raspador». O catálogo lista 2x01 a 2x05; 2x06 a 2x08 ainda não aparecem."
-    },
-    "2x08": {
-     "en": "The Other Side",
-     "pt": "O Outro Lado",
-     "fonte": "Prime Video BR / MGM+ (https://www.primevideo.com/-/pt/detail/0J8LDPABXVU54GXLP5LIHKWXKG, Temporada 2), conferido em 14/12/2026: «8. O Outro Lado». EN: The Other Side (MGM+)."
-    },
-    "2x06": {
-     "en": "Hinge",
-     "pt": "Dobradiça",
-     "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0J8LDPABXVU54GXLP5LIHKWXKG, Temporada 2), conferido em 13/12/2026: «6. Dobradiça»"
-    },
-    "2x07": {
-     "en": "Break On Through",
-     "pt": "Rompa as Barreiras",
-     "fonte": "EN: MGM+ (títulos oficiais divulgados em 08/11/2026, Ben Barnes Fan/Series em Cena). Prime Video BR ainda não lista o 2x07 em português (14/12/2026). | PT: Prime Video BR / MGM+ (https://www.primevideo.com/-/pt/detail/0J8LDPABXVU54GXLP5LIHKWXKG, Temporada 2), conferido em 20/12/2026 (horário de Brasília): «7. Rompa as Barreiras». EN: Break On Through."
-    }
-   },
-   "datas": {
-    "2x04": {
-     "data": "2026-11-29",
-     "fonte": "MGM+ BR (canal no Prime Video): domingo, 29 de novembro de 2026 (confirmado pela @mgmplus no X em 25/11 e em 29/11, segundo as notas do card); o releaseDate do Prime Video BR vem um dia antes (2x04 28/11). Consta na aba Por data publicada até 13/12/2026. | REPOSTO 20/12/2026: o 2x04 tinha sumido da aba Por data a partir de 14/12/2026, quando a data 29/11 saiu da janela de 14 dias do calendário (ele só vinha do Bingers/notas, sem data conferida registrada aqui)."
-    },
-    "2x05": {
-     "data": "2026-12-06",
-     "fonte": "MGM+ BR (canal no Prime Video), semanal aos domingos (2x04 em 29/11 e o final 2x08 em 27/12 conferidos nas notas); intermediários pela regra semanal"
-    },
-    "2x06": {
-     "data": "2026-12-13",
-     "fonte": "Prime Video BR / MGM+ (primevideo.com/-/pt/detail/0J8LDPABXVU54GXLP5LIHKWXKG, Temporada 2), conferido em 13/12/2026: 2x06 «Dobradiça» com data 12 de dez. de 2026 (a página já lista 6 episódios) | CORREÇÃO 13/12/2026: o releaseDate do Prime Video BR vem sempre um dia antes (Segurança Nacional 1x01 21/11, 1x02 28/11, 1x03 05/12; O Instituto 2x03 21/11, 2x04 28/11, 2x05 05/12), mas no Brasil esses episódios saíram no domingo seguinte (22/11, 29/11, 06/12). Logo, 12/12 no Prime Video = domingo, 13/12/2026, no ritmo semanal de domingos; o Murilo apontou em 13/12 que faltavam em Novidades duas séries que lançam episódios hoje."
-    },
-    "2x07": {
-     "data": "2026-12-20",
-     "hora": "2h",
-     "fonte": "Prime Video BR (página da temporada 2), conferido em 14/12/2026: 2x08 «Disponível em domingo, 20 de dezembro 02:00 BRT» (o 2x07 e o 2x08 juntos; MGM+ divulgou os dois episódios em 20/12). Antes: 27/12."
-    },
-    "2x08": {
-     "data": "2026-12-20",
-     "hora": "2h",
-     "final": true,
-     "fonte": "Prime Video BR (página da temporada 2), conferido em 14/12/2026: 2x08 «Disponível em domingo, 20 de dezembro 02:00 BRT» (o 2x07 e o 2x08 juntos; MGM+ divulgou os dois episódios em 20/12). Antes: 27/12."
-    }
-   },
-   "nome_en": "The Institute",
-   "nome_pt": "O Instituto",
-   "nome_fonte": "Apple TV BR (canal MGM+)"
-  },
-  "Segurança Nacional": {
-   "eps": {
-    "1x01": {
-     "en": "Episode 01",
-     "pt": "Episode 01",
-     "generico": true,
-     "fonte": "Prime Video BR / MGM+ (https://www.primevideo.com/-/pt/detail/0LU8EFMOJSGGZO3HUWF8434LN7), conferido em 06/12/2026 (horário de Brasília): o catálogo lista «1. Episode 01», «2. Episode 02» e «3. Episode 03» (nome genérico oficial em inglês, sem título próprio)."
-    },
-    "1x02": {
-     "en": "Episode 02",
-     "pt": "Episode 02",
-     "generico": true,
-     "fonte": "Prime Video BR / MGM+ (https://www.primevideo.com/-/pt/detail/0LU8EFMOJSGGZO3HUWF8434LN7), conferido em 06/12/2026 (horário de Brasília): o catálogo lista «1. Episode 01», «2. Episode 02» e «3. Episode 03» (nome genérico oficial em inglês, sem título próprio)."
-    },
-    "1x03": {
-     "en": "Episode 03",
-     "pt": "Episode 03",
-     "generico": true,
-     "fonte": "Prime Video BR / MGM+ (https://www.primevideo.com/-/pt/detail/0LU8EFMOJSGGZO3HUWF8434LN7), conferido em 06/12/2026 (horário de Brasília): o catálogo lista «1. Episode 01», «2. Episode 02» e «3. Episode 03» (nome genérico oficial em inglês, sem título próprio)."
-    },
-    "1x04": {
-     "en": "Episode 04",
-     "pt": "Episode 04",
-     "generico": true,
-     "fonte": "Prime Video BR / MGM+ (https://www.primevideo.com/-/pt/detail/0LU8EFMOJSGGZO3HUWF8434LN7), conferido em 13/12/2026 (horário de Brasília): o catálogo passou a listar «4. Episode 04», com data 12 de dez. de 2026 (nome genérico oficial em inglês, sem título próprio)."
-    },
-    "1x05": {
-     "en": "Episode 05",
-     "pt": "Episode 05",
-     "generico": true,
-     "fonte": "Prime Video BR / MGM+ (https://www.primevideo.com/-/pt/detail/0LU8EFMOJSGGZO3HUWF8434LN7), conferido em 16/12/2026 (horário de Brasília): o catálogo passou a listar «5. Episode 05» (páginas pt e en), com data 19 de dez. de 2026 e «Disponível em domingo, 20 de dezembro 02:00 BRT» (nome genérico oficial em inglês, sem título próprio)."
-    }
-   },
-   "nota": "O MGM+ (Prime Video BR) lista o 1x01, o 1x02, o 1x03, o 1x04 e o 1x05 só como Episode 01, Episode 02, Episode 03, Episode 04 e Episode 05, sem título próprio (1x01 a 1x03 conferidos em 06/12/2026; 1x04 conferido em 13/12/2026; 1x05 conferido em 16/12/2026).",
-   "datas": {
-    "1x02": {
-     "data": "2026-11-29",
-     "fonte": "MGM+ BR (canal no Prime Video): domingo, 29 de novembro de 2026, no ritmo semanal de domingos (1x01 em 22/11, 1x03 em 06/12); o releaseDate do Prime Video BR vem um dia antes (1x02 28/11). Consta nas notas do card e na aba Por data publicada até 13/12/2026. | REPOSTO 20/12/2026: o 1x02 tinha sumido da aba Por data a partir de 14/12/2026, quando a data 29/11 saiu da janela de 14 dias do calendário (ele só vinha do Bingers/notas, sem data conferida registrada aqui)."
-    },
-    "1x03": {
-     "data": "2026-12-06",
-     "fonte": "Prime Video BR / MGM+ (https://www.primevideo.com/-/pt/detail/0LU8EFMOJSGGZO3HUWF8434LN7), conferido em 06/12/2026 (horário de Brasília): o 1x03 já está no catálogo, no mesmo ritmo semanal de domingos do 1x01 (22/11) e do 1x02 (29/11)."
-    },
-    "1x04": {
-     "data": "2026-12-13",
-     "fonte": "Prime Video BR / MGM+ (https://www.primevideo.com/-/pt/detail/0LU8EFMOJSGGZO3HUWF8434LN7), conferido em 13/12/2026 (horário de Brasília): o 1x04 já está no catálogo, com data 12 de dez. de 2026, no mesmo ritmo semanal de domingos do 1x01 (22/11), do 1x02 (29/11) e do 1x03 (06/12). | CORREÇÃO 13/12/2026: o releaseDate do Prime Video BR vem sempre um dia antes (Segurança Nacional 1x01 21/11, 1x02 28/11, 1x03 05/12; O Instituto 2x03 21/11, 2x04 28/11, 2x05 05/12), mas no Brasil esses episódios saíram no domingo seguinte (22/11, 29/11, 06/12). Logo, 12/12 no Prime Video = domingo, 13/12/2026, no ritmo semanal de domingos; o Murilo apontou em 13/12 que faltavam em Novidades duas séries que lançam episódios hoje."
-    },
-    "1x05": {
-     "data": "2026-12-20",
-     "hora": "2h",
-     "final": true,
-     "fonte": "Prime Video BR / MGM+ (página da temporada 1), conferido em 16/12/2026: 1x05 «Episode 05» «Disponível em domingo, 20 de dezembro 02:00 BRT» (final da minissérie)."
-    }
-   },
-   "nome_en": "Secret Service",
-   "nome_pt": "Segurança Nacional",
-   "nome_fonte": "Prime Video BR (canal MGM+)"
-  },
-  "12 12 12": {
-   "eps": {
-    "1x04": {
-     "en": "That's How You Make a Boy Baby",
-     "pt": "É assim que se faz um menino.",
-     "fonte": "Apple TV BR (tv.apple.com/br, API pública do catálogo, storefront Brasil sf=143503)"
-    },
-    "1x05": {
-     "en": "One for the Money, Two for the Show",
-     "pt": "Um pelo dinheiro, dois pelo espetáculo.",
-     "fonte": "Apple TV BR (tv.apple.com/br, API pública do catálogo, storefront Brasil sf=143503)"
-    },
-    "1x06": {
-     "en": "I Know Who You Are",
-     "pt": "Eu sei quem você é",
-     "fonte": "Apple TV BR (tv.apple.com/br, API pública do catálogo, storefront Brasil sf=143503), conferido em 06/12/2026 (horário de Brasília): 1x06 «Eu sei quem você é» / «I Know Who You Are»."
-    },
-    "1x07": {
-     "en": "You’re One of Us, Maybe You Always Were",
-     "pt": "Você é um de nós, talvez sempre tenha sido.",
-     "fonte": "Apple TV BR (API UTS, storefront Brasil sf=143503), conferido em 11/12/2026 (horário de Brasília): pt-BR «Você é um de nós, talvez sempre tenha sido.»; en-US «You’re One of Us, Maybe You Always Were»."
-    },
-    "1x08": {
-     "en": "The Banks Must Pay",
-     "pt": "Os Bancos Devem Pagar",
-     "fonte": "Apple TV BR (API UTS, storefront Brasil sf=143503), conferido em 18/12/2026 (horário de Brasília): pt-BR «Os bancos devem pagar»; en-US «The Banks Must Pay». Antes o site usava «Os Bancos Têm Que Pagar»."
-    }
-   },
-   "datas": {
-    "1x04": {
-     "data": "2026-11-25",
-     "fonte": "antecipado de sexta 27/11 para quarta 25/11 pelo feriado de Ação de Graças nos EUA: @PortalAppleTV no X, 20/11/2026 (https://x.com/PortalAppleTV/status/2123770730366271562), Diário da Mídia 24/11/2026 e @AppleTV no X 24/11 ('premieres in 12 hours'); confirmado pelo Murilo. O catálogo do tv.apple.com/br ainda marca a data nominal 27/11"
-    },
-    "1x06": {
-     "data": "2026-12-11",
-     "fonte": "Apple TV BR (API UTS sf=143503, conferido em 17/12/2026): 1x06 «Eu sei quem você é» com releaseDate 10/12/2026 21h BRT (= sexta 11/12 no Brasil, padrão Apple TV de sexta). Reincluído em 17/12/2026: tinha sumido do Por data em 15/12 quando saiu da janela da agenda do Bingers."
-    },
-    "1x07": {
-     "data": "2026-12-18",
-     "fonte": "Apple TV BR (API UTS, storefront Brasil sf=143503), conferido em 18/12/2026 (horário de Brasília): 1x07 com releaseDate quinta 17/12/2026 21h BRT (= sexta 18/12 no Brasil, padrão Apple TV). TVmaze 18/12."
-    },
-    "1x08": {
-     "data": "2026-12-23",
-     "final": true,
-     "fonte": "Apple TV BR (API UTS, storefront Brasil sf=143503), conferido em 18/12/2026 (horário de Brasília): final 1x08 com releaseDate terça 22/12/2026 21h BRT (= quarta 23/12 no Brasil) e comingSoonDate 2026-12-23. TVmaze 23/12. Antes o site mostrava 25/12. | RECONFERIDO 21/12/2026 (horário de Brasília): a página oficial do episódio na Apple TV BR (tv.apple.com/br) mostra «23 de dez. de 2026» e a página da série mostra «Novo episódio: quarta»; a API UTS (sf=143503, pt-BR) traz releaseDate terça 22/12/2026 21h BRT, mas comingSoonDate 2026-12-23. Mantido 23/12 (quarta). Páginas salvas em ../avisos-series/raw-2026-12-21/uts/."
-    },
-    "1x05": {
-     "data": "2026-12-04",
-     "fonte": "Apple TV BR: 1x05 no ar desde sexta-feira, 4 de dezembro de 2026 (linha 04/12 do Por data do site em 18/12/2026; título oficial «Um pelo Dinheiro, Dois pelo Espetáculo»). Reincluído em 19/12/2026: tinha sumido do Por data na virada para 19/12, quando 04/12 saiu da janela de 14 dias do calendário."
-    }
-   },
-   "bingers": {
-    "deslocamento": 0
-   }
-  },
-  "Blade Runner 2099": {
-   "eps": {
-    "1x01": {
-     "en": "Hades",
-     "pt": "Hades",
-     "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0LB7N1ZYZ2AFOEXO5IJ1YUWQVF), conferido em 29/11/2026"
-    },
-    "1x02": {
-     "en": "Birther of Worlds",
-     "pt": "Geradora de Mundos",
-     "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0LB7N1ZYZ2AFOEXO5IJ1YUWQVF), conferido em 29/11/2026"
-    },
-    "1x03": {
-     "en": "Ho, Ho, Folks",
-     "pt": "Ho, Ho, Amigos",
-     "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0LB7N1ZYZ2AFOEXO5IJ1YUWQVF), conferido em 29/11/2026"
-    },
-    "1x04": {
-     "en": "Memory, Hither Come",
-     "pt": "Memória, Vem Cá",
-     "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0LB7N1ZYZ2AFOEXO5IJ1YUWQVF), conferido em 29/11/2026"
-    },
-    "1x05": {
-     "en": "My Lord",
-     "pt": "Meu Senhor",
-     "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0LB7N1ZYZ2AFOEXO5IJ1YUWQVF), conferido em 29/11/2026"
-    },
-    "1x06": {
-     "en": "Kill the Killers",
-     "pt": "Mate os Matadores",
-     "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0LB7N1ZYZ2AFOEXO5IJ1YUWQVF), conferido em 29/11/2026"
-    },
-    "1x07": {
-     "en": "One More Kiss, Dear",
-     "pt": "Mais um Beijo, Meu Bem",
-     "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0LB7N1ZYZ2AFOEXO5IJ1YUWQVF), conferido em 29/11/2026"
-    },
-    "1x08": {
-     "en": "Share the Fantasy",
-     "pt": "Compartilhe a Fantasia",
-     "fonte": "Prime Video BR (primevideo.com/-/pt/detail/0LB7N1ZYZ2AFOEXO5IJ1YUWQVF), conferido em 29/11/2026"
-    }
-   }
-  },
-  "Awkwafina - A Cozinheira Improvável": {
-   "eps": {
-    "1x05": {
-     "en": "Nora Learns to Serve",
-     "pt": "Nora aprende a servir",
-     "fonte": "Apple TV BR (tv.apple.com/br, API pública do catálogo, storefront Brasil sf=143503)"
-    },
-    "1x06": {
-     "en": "Nora Designs Her Menu",
-     "pt": "Nora define o cardápio",
-     "fonte": "Apple TV BR (tv.apple.com/br, API pública do catálogo, storefront Brasil sf=143503)"
-    },
-    "1x07": {
-     "en": "The Run-Through",
-     "pt": "O ensaio",
-     "fonte": "Apple TV BR (tv.apple.com/br, API pública do catálogo, storefront Brasil sf=143503), conferido em 06/12/2026 (horário de Brasília): 1x07 «O ensaio» / «The Run-Through». O 1x08 ainda não consta no catálogo."
-    },
-    "1x08": {
-     "en": "Opening Night",
-     "pt": "Inauguração",
-     "fonte": "Apple TV BR (API UTS, storefront Brasil sf=143503), conferido em 11/12/2026 (horário de Brasília): pt-BR «Inauguração»; en-US «Opening Night»."
-    }
-   },
-   "datas": {
-    "1x05": {
-     "data": "2026-11-25",
-     "fonte": "antecipado de sexta 27/11 para quarta 25/11 pelo feriado de Ação de Graças nos EUA: @PortalAppleTV no X, 20/11/2026 (https://x.com/PortalAppleTV/status/2123770730366271562) e StreamFix (app Apple TV); confirmado pelo Murilo. O catálogo do tv.apple.com/br ainda marca a data nominal 27/11"
-    },
-    "1x07": {
-     "data": "2026-12-11",
-     "fonte": "Apple TV BR (API UTS sf=143503, 08/12/2026): 1x07 O ensaio com releaseDate quinta 10/12/2026 21h BRT, mesmo padrao dos episodios anteriores cuja data no Brasil no site e a sexta (1x06: catalogo quinta 03/12 21h, no site 04/12). TVmaze 1x07 em 2026-12-11. Portal Apple TV no X em 07/12/2026 lista Awkwafina episodio 7 nesta semana."
-    },
-    "1x08": {
-     "data": "2026-12-18",
-     "final": true,
-     "fonte": "Apple TV BR (API UTS, storefront Brasil sf=143503), conferido em 18/12/2026 (horário de Brasília): final 1x08 com releaseDate quinta 17/12/2026 21h BRT (= sexta 18/12 no Brasil). TVmaze 18/12."
-    },
-    "1x06": {
-     "data": "2026-12-04",
-     "fonte": "Apple TV BR: 1x06 no ar desde sexta-feira, 4 de dezembro de 2026 (catálogo quinta 03/12 21h BRT = sexta 04/12 no Brasil; linha 04/12 do Por data do site em 18/12/2026). Reincluído em 19/12/2026: tinha sumido do Por data na virada para 19/12, quando 04/12 saiu da janela de 14 dias do calendário."
-    }
-   },
-   "nome_en": "Awkwafina: The Unlikely Cook",
-   "nome_pt": "Awkwafina - A Cozinheira Improvável",
-   "nome_fonte": "Apple TV BR / Apple TV Press BR"
-  },
-  "Noturno": {
-   "eps": {
-    "1x06": {
-     "en": "Only Connect",
-     "pt": "Conexões",
-     "fonte": "Apple TV BR (tv.apple.com/br, API pública do catálogo, storefront Brasil sf=143503)"
-    },
-    "1x07": {
-     "en": "Grey Skies",
-     "pt": "Céus cinzentos",
-     "fonte": "Apple TV BR (tv.apple.com/br, API pública do catálogo, storefront Brasil sf=143503)"
-    },
-    "1x08": {
-     "en": "Under and Alone",
-     "pt": "Infiltrada e só",
-     "fonte": "Apple TV BR (tv.apple.com/br, API pública do catálogo, storefront Brasil sf=143503), conferido em 06/12/2026 (horário de Brasília): 1x08 «Infiltrada e só» / «Under and Alone». 1x09 e 1x10 ainda não constam no catálogo."
-    },
-    "1x09": {
-     "en": "Reunion",
-     "pt": "Reencontro",
-     "fonte": "Apple TV BR (API UTS, storefront Brasil sf=143503), conferido em 11/12/2026 (horário de Brasília): pt-BR «Reencontro»; en-US «Reunion»."
-    },
-    "1x10": {
-     "en": "No Good Deed",
-     "pt": "Sem Boa Intenção",
-     "fonte": "Apple TV BR (API UTS, storefront Brasil sf=143503), conferido em 18/12/2026 (horário de Brasília): pt-BR «Sem boa intenção»; en-US «No Good Deed». Antes o site dizia sem título."
-    }
-   },
-   "datas": {
-    "1x06": {
-     "data": "2026-11-25",
-     "fonte": "antecipado de sexta 27/11 para quarta 25/11 pelo feriado de Ação de Graças nos EUA: tv.apple.com/br (catálogo já marca 25/11), @PortalAppleTV no X 20/11/2026, Diário da Mídia 24/11/2026"
-    },
-    "1x08": {
-     "data": "2026-12-11",
-     "fonte": "Apple TV BR (API UTS sf=143503, conferido em 17/12/2026): 1x08 «Infiltrada e só» com releaseDate 10/12/2026 21h BRT (= sexta 11/12 no Brasil, padrão Apple TV de sexta). Reincluído em 17/12/2026: tinha sumido do Por data em 15/12 quando saiu da janela da agenda do Bingers."
-    },
-    "1x09": {
-     "data": "2026-12-18",
-     "fonte": "Apple TV BR (API UTS, storefront Brasil sf=143503), conferido em 18/12/2026 (horário de Brasília): 1x09 com releaseDate quinta 17/12/2026 21h BRT (= sexta 18/12 no Brasil). TVmaze 18/12."
-    },
-    "1x10": {
-     "data": "2026-12-23",
-     "final": true,
-     "fonte": "Apple TV BR (API UTS, storefront Brasil sf=143503), conferido em 18/12/2026 (horário de Brasília): final 1x10 com releaseDate terça 22/12/2026 21h BRT (= quarta 23/12 no Brasil) e comingSoonDate 2026-12-23. TVmaze 23/12. Antes o site mostrava 25/12. | RECONFERIDO 21/12/2026 (horário de Brasília): a página oficial do episódio na Apple TV BR (tv.apple.com/br) mostra «23 de dez. de 2026» e a página da série mostra «Novo episódio: quarta»; a API UTS (sf=143503, pt-BR) traz releaseDate terça 22/12/2026 21h BRT, mas comingSoonDate 2026-12-23. Mantido 23/12 (quarta). Páginas salvas em ../avisos-series/raw-2026-12-21/uts/."
-    },
-    "1x07": {
-     "data": "2026-12-04",
-     "fonte": "Apple TV BR: 1x07 no ar desde sexta-feira, 4 de dezembro de 2026 (linha 04/12 do Por data do site em 18/12/2026; título oficial «Céus Cinzentos»). Reincluído em 19/12/2026: tinha sumido do Por data na virada para 19/12, quando 04/12 saiu da janela de 14 dias do calendário."
-    }
-   },
-   "bingers": {
-    "deslocamento": 0
-   },
-   "nome_en": "Nocturne",
-   "nome_pt": "Noturno",
-   "nome_fonte": "Apple TV BR / Apple TV Press BR"
-  },
-  "Tudo É Justo": {
-   "eps": {
-    "2x06": {
-     "en": "Queens",
-     "pt": "Rainhas",
-     "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-65e808bd-2703-452d-bf62-d941d9d799fd), conferido em 11/12/2026 (horário de Brasília): T2:E6 «Rainhas» (antes o catálogo pt-br usava «Queens»). Página en-br: S2:E6 «Queens»."
-    },
-    "2x07": {
-     "en": "Frenemies",
-     "pt": "Aminimigo",
-     "fonte": "Disney+ BR, confirmado pelo Murilo em 02/12/2026 (16h12, horário de Brasília)"
-    },
-    "2x08": {
-     "en": "Carr Crash",
-     "pt": "Batida de Carr",
-     "fonte": "Disney+ BR, confirmado pelo Murilo em 02/12/2026 (16h12, horário de Brasília)"
-    }
-   },
-   "datas": {
-    "2x07": {
-     "data": "2026-12-02",
-     "fonte": "Disney+ BR (artigo oficial \"Explore o Disney+\": novos episódios às quartas, final em 02/12) e imprensa BR em 02/12/2026 (Exame e Largão do Controle dão o 2x07 e o 2x08 juntos hoje)"
-    },
-    "2x08": {
-     "data": "2026-12-02",
-     "fonte": "Disney+ BR (artigo oficial \"Explore o Disney+\": novos episódios às quartas, final em 02/12) e imprensa BR em 02/12/2026",
-     "final": true
-    }
-   },
-   "bingers": {
-    "deslocamento": 0
-   },
-   "nome_en": "All's Fair",
-   "nome_pt": "Tudo É Justo",
-   "nome_fonte": "Disney+ BR"
-  },
-  "Line of Fire": {
-   "eps": {
-    "1x04": {
-     "en": "Paper Trail",
-     "pt": "Paper Trail",
-     "fonte": "HBO Max BR lista o episódio só pelo título em inglês (é o nome oficial no Brasil)"
-    },
-    "1x09": {
-     "en": null,
-     "pt": null,
-     "fonte": "não conferido no streaming oficial BR em 29/11/2026 (tradução própria/fonte secundária removida; regra do Murilo)"
-    },
-    "1x10": {
-     "en": null,
-     "pt": null,
-     "fonte": "não conferido no streaming oficial BR em 29/11/2026 (tradução própria/fonte secundária removida; regra do Murilo)"
-    },
-    "1x05": {
-     "en": "Cul-De-Sac",
-     "pt": "Cul-De-Sac",
-     "fonte": "HBO Max BR (https://www.hbomax.com/br/pt/show/0d470b01-f156-402c-b54f-f9f1fc7352d6), conferido em 16/12/2026 (horário de Brasília): a HBO Max BR lista 6 episódios, o 1x05 como «Cul-De-Sac», disponível desde 03/12/2026 03h (startDate 2026-12-03T06:00Z); só pelo título em inglês."
-    },
-    "1x06": {
-     "en": "Cabin Pressure",
-     "pt": "Cabin Pressure",
-     "fonte": "HBO Max BR (https://www.hbomax.com/br/pt/show/0d470b01-f156-402c-b54f-f9f1fc7352d6), conferido em 16/12/2026 (horário de Brasília): o 1x06 «Cabin Pressure», disponível desde 10/12/2026 03h (startDate 2026-12-10T06:00Z); só pelo título em inglês."
-    },
-    "1x07": {
-     "en": "Guest List",
-     "pt": "Guest List",
-     "fonte": "HBO Max BR (https://www.hbomax.com/br/pt/show/0d470b01-f156-402c-b54f-f9f1fc7352d6), conferido em 24/12/2026 (horário de Brasília): o 1x07 «Guest List» disponível desde 24/12/2026 03h (startDate 2026-12-24T06:00Z); só pelo título em inglês (é o nome oficial no Brasil), como 1x04–1x06."
-    }
-   },
-   "nota": "A HBO Max lista o episódio só pelo título em inglês.",
-   "datas": {
-    "1x05": {
-     "data": "2026-12-03",
-     "fonte": "HBO Max BR (página da série), conferido em 16/12/2026: 1x05 «Cul-De-Sac» disponível desde 03/12/2026 (quintas, 03h)."
-    },
-    "1x06": {
-     "data": "2026-12-10",
-     "fonte": "HBO Max BR (página da série), conferido em 16/12/2026: 1x06 «Cabin Pressure» disponível desde 10/12/2026 (quintas, 03h)."
-    },
-    "1x07": {
-     "data": "2026-12-24",
-     "fonte": "HBO Max BR (página da série), conferido em 24/12/2026: 1x07 «Guest List» disponível desde 24/12/2026 03h (Horário de Brasília; startDate 2026-12-24T06:00Z). Antes constava 17/12/2026 por fonte secundária (Olhar Digital/The Insider)."
-    }
-   }
-  },
-  "Delegado": {
-   "eps": {
-    "1x05": {
-     "en": "Sangue de Marmota",
-     "pt": "Sangue de Marmota"
-    },
-    "1x06": {
-     "pt": "Tempo Que Corre, Verdade Que Foge",
-     "fonte": "Globoplay (https://globoplay.globo.com/v/15294984/), conferido em 29/12/2026: Tempo Que Corre, Verdade Que Foge. Série brasileira: o título original já é em português; o mesmo nome original fica em EN e PT, como no 1x05.",
-     "en": "Tempo Que Corre, Verdade Que Foge"
-    },
-    "1x07": {
-     "en": "Cair Pra Cima",
-     "pt": "Cair Pra Cima",
-     "fonte": "Globoplay (https://globoplay.globo.com/v/15318319/), conferido em 29/12/2026: Cair Pra Cima. Série brasileira: o título original já é em português; o mesmo nome original fica em EN e PT, como no 1x05."
-    }
-   },
-   "nota": "Série brasileira: o título original já é em português.",
-   "servico": "Globoplay (confirmado pelo Murilo em 28/11/2026; o Canal Brasil é TV linear)",
-   "bingers": {
-    "deslocamento": 0
-   },
-   "datas": {
-    "1x06": {
-     "data": "2026-12-04",
-     "fonte": "Globoplay: 1x06 no ar desde sexta-feira, 4 de dezembro de 2026 (linha 04/12 do Por data do site em 18/12/2026). Reincluído em 19/12/2026: tinha sumido do Por data na virada para 19/12, quando 04/12 saiu da janela de 14 dias do calendário."
-    }
-   }
-  },
-  "Percy Jackson e os Olimpianos": {
-   "eps": {
-    "3x03": {
-     "en": "I Learn How to Grow Zombies",
-     "pt": "Aprendo a Cultivar Zumbis",
-     "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-f1c31566-ec05-4d30-b23f-3177442233f4), conferido em 06/12/2026 (horário de Brasília): T3:E3 «Aprendo a Cultivar Zumbis». Na página en-br: S3:E3 «I Learn How to Grow Zombies»."
-    },
-    "3x04": {
-     "en": "We Visit the Junkyard of the Gods",
-     "pt": "Visitamos o Ferro-Velho dos Deuses",
-     "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-f1c31566-ec05-4d30-b23f-3177442233f4), conferido em 06/12/2026 (horário de Brasília): T3:E4 «Visitamos o Ferro-Velho dos Deuses». Na página en-br: S3:E4 «We Visit the Junkyard of the Gods»."
-    },
-    "3x05": {
-     "en": "I Have a Dam Problem",
-     "pt": "Tenho um Problema de Barragem",
-     "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-f1c31566-ec05-4d30-b23f-3177442233f4), conferido em 06/12/2026 (horário de Brasília): T3:E5 «Tenho um Problema de Barragem». Na página en-br: S3:E5 «I Have a Dam Problem»."
-    },
-    "3x06": {
-     "en": "I Wrestle Santa's Evil Twin",
-     "pt": "Luto Contra o Gêmeo Malvado do Papai Noel",
-     "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-f1c31566-ec05-4d30-b23f-3177442233f4), conferido em 06/12/2026 (horário de Brasília): T3:E6 «Luto Contra o Gêmeo Malvado do Papai Noel». Na página en-br: S3:E6 «I Wrestle Santa's Evil Twin». O 3x07 e o 3x08 ainda não constam no catálogo."
-    },
-    "3x07": {
-     "en": "I Put on a Few Million Extra Pounds",
-     "pt": "Levanto Alguns Milhões de Quilos",
-     "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-f1c31566-ec05-4d30-b23f-3177442233f4), conferido em 11/12/2026 (horário de Brasília): T3:E7 «Levanto Alguns Milhões de Quilos». Página en-br: S3:E7 «I Put on a Few Million Extra Pounds»."
-    },
-    "3x08": {
-     "en": "The Gods Vote How to Kill Us",
-     "pt": "Os Deuses Votam em Como Nos Matar",
-     "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-f1c31566-ec05-4d30-b23f-3177442233f4), conferido em 11/12/2026 (horário de Brasília): T3:E8 «Os Deuses Votam em Como Nos Matar». Página en-br: S3:E8 «The Gods Vote How to Kill Us»."
-    }
-   },
-   "datas": {
-    "3x05": {
-     "data": "2026-12-04",
-     "fonte": "Disney+ BR: 3x05 e 3x06 no ar desde sexta-feira, 4 de dezembro de 2026 (já constavam no calendário do site; títulos oficiais conferidos na página do Disney+ BR em 06/12/2026)"
-    },
-    "3x06": {
-     "data": "2026-12-04",
-     "fonte": "Disney+ BR: 3x05 e 3x06 no ar desde sexta-feira, 4 de dezembro de 2026 (já constavam no calendário do site; títulos oficiais conferidos na página do Disney+ BR em 06/12/2026)"
-    }
-   },
-   "nome_en": "Percy Jackson and the Olympians",
-   "nome_pt": "Percy Jackson e os Olimpianos",
-   "nome_fonte": "Disney+ BR"
-  },
-  "Dance in the Vampire Bund": {
-   "eps": {
-    "1x01": {
-     "en": "Prom Night",
-     "pt": "A Morte Convida Para Dançar",
-     "fonte": "Prime Video BR, canal Crunchyroll (https://www.primevideo.com/-/pt/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), página pt-BR, copiado literalmente em 10/12/2026. Também na Crunchyroll Brasil: https://www.crunchyroll.com/pt-br/series/G6QWGNN76/dance-in-the-vampire-bund Episódio 1: «A Morte Convida Para Dançar». EN: Prime Video BR, canal Crunchyroll, página en (https://www.primevideo.com/-/en/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), conferido em 11/12/2026 (horário de Brasília): «Prom Night»."
-    },
-    "1x02": {
-     "en": "Howling",
-     "pt": "Grito de Horror",
-     "fonte": "Prime Video BR, canal Crunchyroll (https://www.primevideo.com/-/pt/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), página pt-BR, copiado literalmente em 10/12/2026. Também na Crunchyroll Brasil: https://www.crunchyroll.com/pt-br/series/G6QWGNN76/dance-in-the-vampire-bund Episódio 2: «Grito de Horror»."
-    },
-    "1x03": {
-     "en": "Teen Wolf",
-     "pt": "Lobo Adolescente",
-     "fonte": "Prime Video BR, canal Crunchyroll (https://www.primevideo.com/-/pt/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), página pt-BR, copiado literalmente em 10/12/2026. Também na Crunchyroll Brasil: https://www.crunchyroll.com/pt-br/series/G6QWGNN76/dance-in-the-vampire-bund Episódio 3: «Lobo Adolescente»."
-    },
-    "1x04": {
-     "en": "Interview with the Vampire",
-     "pt": "Entrevista Com o Vampiro",
-     "fonte": "Prime Video BR, canal Crunchyroll (https://www.primevideo.com/-/pt/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), página pt-BR, copiado literalmente em 10/12/2026. Também na Crunchyroll Brasil: https://www.crunchyroll.com/pt-br/series/G6QWGNN76/dance-in-the-vampire-bund Episódio 4: «Entrevista Com o Vampiro». EN: Prime Video BR, canal Crunchyroll, página en (https://www.primevideo.com/-/en/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), conferido em 11/12/2026 (horário de Brasília): «Interview with the Vampire»."
-    },
-    "1x05": {
-     "en": "Shadow of the Vampire",
-     "pt": "A Sombra do Vampiro",
-     "fonte": "Prime Video BR, canal Crunchyroll (https://www.primevideo.com/-/pt/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), página pt-BR, copiado literalmente em 10/12/2026. Também na Crunchyroll Brasil: https://www.crunchyroll.com/pt-br/series/G6QWGNN76/dance-in-the-vampire-bund Episódio 5: «A Sombra do Vampiro». EN: Prime Video BR, canal Crunchyroll, página en (https://www.primevideo.com/-/en/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), conferido em 11/12/2026 (horário de Brasília): «Shadow of the Vampire»."
-    },
-    "1x06": {
-     "en": "From Dusk Till Dawn",
-     "pt": "Um Drink No Inferno",
-     "fonte": "Prime Video BR, canal Crunchyroll (https://www.primevideo.com/-/pt/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), página pt-BR, copiado literalmente em 10/12/2026. Também na Crunchyroll Brasil: https://www.crunchyroll.com/pt-br/series/G6QWGNN76/dance-in-the-vampire-bund Episódio 6: «Um Drink No Inferno». EN: Prime Video BR, canal Crunchyroll, página en (https://www.primevideo.com/-/en/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), conferido em 11/12/2026 (horário de Brasília): «From Dusk Till Dawn»."
-    },
-    "1x07": {
-     "en": "Innocent Blood",
-     "pt": "Inocente Mordida",
-     "fonte": "Prime Video BR, canal Crunchyroll (https://www.primevideo.com/-/pt/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), página pt-BR, copiado literalmente em 10/12/2026. Também na Crunchyroll Brasil: https://www.crunchyroll.com/pt-br/series/G6QWGNN76/dance-in-the-vampire-bund Episódio 7: «Inocente Mordida». EN: Prime Video BR, canal Crunchyroll, página en (https://www.primevideo.com/-/en/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), conferido em 11/12/2026 (horário de Brasília): «Innocent Blood»."
-    },
-    "1x08": {
-     "en": "Near Dark",
-     "pt": "Quando Chega a Escuridão",
-     "fonte": "Prime Video BR, canal Crunchyroll (https://www.primevideo.com/-/pt/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), página pt-BR, copiado literalmente em 10/12/2026. Também na Crunchyroll Brasil: https://www.crunchyroll.com/pt-br/series/G6QWGNN76/dance-in-the-vampire-bund Episódio 8: «Quando Chega a Escuridão». EN: Prime Video BR, canal Crunchyroll, página en (https://www.primevideo.com/-/en/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), conferido em 11/12/2026 (horário de Brasília): «Near Dark»."
-    },
-    "1x09": {
-     "en": "The Lost Boys",
-     "pt": "Os Garotos Perdidos",
-     "fonte": "Prime Video BR, canal Crunchyroll (https://www.primevideo.com/-/pt/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), página pt-BR, copiado literalmente em 10/12/2026. Também na Crunchyroll Brasil: https://www.crunchyroll.com/pt-br/series/G6QWGNN76/dance-in-the-vampire-bund Episódio 9: «Os Garotos Perdidos». EN: Prime Video BR, canal Crunchyroll, página en (https://www.primevideo.com/-/en/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), conferido em 11/12/2026 (horário de Brasília): «The Lost Boys»."
-    },
-    "1x10": {
-     "en": "Walpurgis Night",
-     "pt": "Noite de Walpurgis",
-     "fonte": "Prime Video BR, canal Crunchyroll (https://www.primevideo.com/-/pt/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), página pt-BR, copiado literalmente em 10/12/2026. Também na Crunchyroll Brasil: https://www.crunchyroll.com/pt-br/series/G6QWGNN76/dance-in-the-vampire-bund Episódio 10: «Noite de Walpurgis». EN: Prime Video BR, canal Crunchyroll, página en (https://www.primevideo.com/-/en/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), conferido em 11/12/2026 (horário de Brasília): «Walpurgis Night»."
-    },
-    "1x11": {
-     "en": "Underworld",
-     "pt": "Anjos da Noite",
-     "fonte": "Prime Video BR, canal Crunchyroll (https://www.primevideo.com/-/pt/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), página pt-BR, copiado literalmente em 10/12/2026. Também na Crunchyroll Brasil: https://www.crunchyroll.com/pt-br/series/G6QWGNN76/dance-in-the-vampire-bund Episódio 11: «Anjos da Noite». EN: Prime Video BR, canal Crunchyroll, página en (https://www.primevideo.com/-/en/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), conferido em 11/12/2026 (horário de Brasília): «Underworld»."
-    },
-    "1x12": {
-     "en": "Dance In The Vampire Bund",
-     "pt": "Dança no Reino dos Vampiros",
-     "fonte": "Prime Video BR, canal Crunchyroll (https://www.primevideo.com/-/pt/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), página pt-BR, copiado literalmente em 10/12/2026. Também na Crunchyroll Brasil: https://www.crunchyroll.com/pt-br/series/G6QWGNN76/dance-in-the-vampire-bund Episódio 12: «Dança no Reino dos Vampiros». EN: Prime Video BR, canal Crunchyroll, página en (https://www.primevideo.com/-/en/detail/Dance-in-the-Vampire-Bund/0L48CJVA8EN1WSULZXZKJO4MMF), conferido em 11/12/2026 (horário de Brasília): «Dance In The Vampire Bund»."
-    }
-   }
-  },
-  "St. Denis Medical": {
-   "eps": {
-    "3x05": {
-     "en": "Hand of Gold",
-     "pt": null,
-     "fonte": "não conferido no streaming oficial BR em 29/11/2026 (tradução própria/fonte secundária removida; regra do Murilo)"
-    },
-    "3x01": {
-     "en": "He Ain't Noah Wyle",
-     "pt": null,
-     "fonte": "T3 sem streaming no Brasil em 29/11/2026; nome em português não oficial removido"
-    }
-   }
-  },
-  "Red River": {
-   "eps": {
-    "1x22": {
-     "en": "The Flames of War Erupt",
-     "pt": "As chamas da guerra se acendem",
-     "fonte": "Crunchyroll Brasil (https://www.crunchyroll.com/pt-br/series/GT00378099/red-river), conferido no navegador em 08/12/2026: E22 - As chamas da guerra se acendem, 01/12/2026 (legendado). EN: The Flames of War Erupt (TVmaze; slug the-flames-of-war-erupt)."
-    },
-    "1x23": {
-     "en": "The Dancer of Arzawa",
-     "pt": "A Dançarina de Arzaua",
-     "fonte": "Crunchyroll Brasil (https://www.crunchyroll.com/pt-br/series/GT00378099/red-river), conferido no navegador em 10/12/2026: E23 - A Dançarina de Arzaua. EN: The Dancer of Arzawa (TVmaze, show 92069). O E24 ainda não está na lista."
-    },
-    "1x24": {
-     "en": "The Destined Skies",
-     "pt": "O Céu do Destino",
-     "fonte": "EN: TVmaze/Wikipedia/AniList (15/12/2026). Crunchyroll BR (pt-br, via busca) lista até o E23; o E24 ainda não tem título em português. | PT oficial: Crunchyroll Brasil (https://www.crunchyroll.com/pt-br/series/GT00378099/red-river e página do episódio https://www.crunchyroll.com/pt-br/watch/GE00379397JAJP/the-destined-skies), conferido em 16/12/2026 (horário de Brasília): «E24 - O Céu do Destino», lançado originalmente em 15 dez 2026."
-    }
-   },
-   "servico": "Crunchyroll",
-   "datas": {
-    "1x22": {
-     "data": "2026-12-01",
-     "fonte": "Crunchyroll BR, conferido nas notas do Murilo em 26/11/2026 (Red River sai às terças; o Bingers usa a data do Japão, um dia depois)"
-    },
-    "1x23": {
-     "data": "2026-12-08",
-     "fonte": "Crunchyroll BR, conferido nas notas do Murilo em 26/11/2026 (Red River sai às terças; o Bingers usa a data do Japão, um dia depois)"
-    },
-    "1x24": {
-     "data": "2026-12-15",
-     "fonte": "Crunchyroll BR, conferido nas notas do Murilo em 26/11/2026 (Red River sai às terças; o Bingers usa a data do Japão, um dia depois)",
-     "final": true
-    }
-   },
-   "bingers": {
-    "deslocamento": -1,
-    "nota": "Bingers usa a data do Japão (quarta); no Brasil a Crunchyroll solta na terça"
-   }
-  },
-  "Scrubs": {
-   "eps": {
-    "2x09": {
-     "en": "My Worthless Peon",
-     "pt": "Meu Peão Inútil",
-     "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-6ac12491-8b68-4764-9cbf-91f6f1fec18a), conferido em 06/12/2026 (horário de Brasília): T2:E9 «My Worthless Peon» (o catálogo pt-br mantém o nome em inglês). Na página en-br: S2:E9 «My Worthless Peon». O 2x10 ainda não consta no catálogo. | 12/12/2026 (horário de Brasília): a página pt-br do Disney+ BR passou a listar T2:E9 «Meu Peão Inútil» (en-gb: S2:E9 «My Worthless Peon»)."
-    },
-    "2x10": {
-     "en": "My Wonderful Life",
-     "pt": "Minha Vida Maravilhosa",
-     "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-6ac12491-8b68-4764-9cbf-91f6f1fec18a), conferido em 10/12/2026 (horário de Brasília): T2:E10 «My Wonderful Life» (o catálogo pt-br mantém o nome em inglês, como no 2x09). EN: TVmaze e Bingers. | 18/12/2026 (horário de Brasília): a página pt-br do Disney+ BR passou a listar T2:E10 «Minha Vida Maravilhosa»."
-    }
-   },
-   "servico": "Disney+",
-   "datas": {
-    "2x09": {
-     "data": "2026-12-03",
-     "fonte": "Disney+ BR (artigo oficial \"Explore o Disney+\", https://www.disneyplus.com/pt-br/explore/articles/scrubs-season-2-2026: «Os novos episódios de Scrubs vão ao ar toda quinta-feira»), conferido em 16/12/2026 (horário de Brasília); guia de dezembro do Disney+ BR lista Scrubs 2ª temporada em 03/12. CORREÇÃO 16/12/2026: antes 02/12 às 22h (quarta), vindo do Estreou/data da ABC nos EUA."
-    },
-    "2x10": {
-     "data": "2026-12-10",
-     "fonte": "Disney+ BR (artigo oficial \"Explore o Disney+\", https://www.disneyplus.com/pt-br/explore/articles/scrubs-season-2-2026: «Os novos episódios de Scrubs vão ao ar toda quinta-feira»), conferido em 16/12/2026 (horário de Brasília); final da T2. CORREÇÃO 16/12/2026: antes 09/12 (quarta), vindo do Bingers/Estreou.",
-     "final": true
-    }
-   },
-   "bingers": {
-    "deslocamento": 0
-   }
-  },
-  "Overgeared": {
-   "datas": {
-    "1x10": {
-     "data": "2026-11-29",
-     "fonte": "Crunchyroll BR: 1x10 no CMS com premium_available_date 2026-11-29T14:30:00Z (domingo 29/11/2026 às 11h30 em Brasília), citado nas fontes de 1x11/1x12.",
-     "hora": "11h30"
-    },
-    "1x11": {
-     "data": "2026-12-06",
-     "fonte": "Padrão Crunchyroll BR conferido de novo em 04/12/2026 (horário de Brasília): o 1x10 no CMS tem premium_available_date 2026-11-29T14:30:00Z (domingo 29/11 às 11h30 em Brasília). O 1x11 ainda não estava no catálogo CMS; TVmaze (show 92844) lista 1x11 em 2026-12-06T14:30:00+00:00 (domingo 06/12 às 11h30 em Brasília), no mesmo horário semanal. Vale o streaming, não o Banco/Bingers (ambos dão sexta 11/12/2026).",
-     "hora": "11h30"
-    },
-    "1x12": {
-     "data": "2026-12-13",
-     "fonte": "Mesmo padrão semanal da Crunchyroll BR (1x10 em 29/11 às 11h30 Brasília; TVmaze 1x12 em 2026-12-13T14:30:00+00:00 = domingo 13/12 às 11h30). Conferido o padrão em 04/12/2026. Vale o streaming, não o Banco/Bingers (1x12 no Banco: 18/12/2026).",
-     "hora": "11h30",
-     "final": true
-    }
-   },
-   "bingers": {
-    "deslocamento": -5,
-    "nota": "só rede de segurança; as datas conferidas ficam em datas"
-   },
-   "servico": "Crunchyroll",
-   "eps": {
-    "1x10": {
-     "en": "Perfect Metal",
-     "pt": "Episódio 10",
-     "fonte": "Crunchyroll CMS (https://www.crunchyroll.com/pt-br/series/GT00384004/overgeared), conferido em 04/12/2026 (horário de Brasília): no catálogo pt-BR o 1x10 chama-se só «Episódio 10» (nome genérico oficial; não usar tradução). No catálogo en-US da mesma série: «Perfect Metal». Recheck em 06/12/2026: a API pública da Crunchyroll não respondeu (401 sem credencial anônima; páginas HTML com desafio), então se mantém o nome oficial já conferido em 04/12.",
-     "generico": true
-    },
-    "1x11": {
-     "en": "Cursed Pope",
-     "pt": "Episódio 11",
-     "fonte": "Crunchyroll Brasil (https://www.crunchyroll.com/pt-br/series/GT00384004/overgeared), conferido no navegador em 08/12/2026: E11 - Episódio 11, datado 06/12/2026 (nome genérico oficial do catálogo pt-BR). O endereço do episódio é cursed-pope. EN: Cursed Pope (TVmaze show 92844).",
-     "generico": true
-    },
-    "1x12": {
-     "en": "Satisfy",
-     "pt": "Episódio 12",
-     "fonte": "Crunchyroll Brasil (https://www.crunchyroll.com/pt-br/series/GT00384004/overgeared), conferido no navegador em 13/12/2026: E12 - Episódio 12, datado 13/12/2026 (nome genérico oficial do catálogo pt-BR). Endereço do episódio: satisfy. EN: Satisfy (catálogo en-US da Crunchyroll, conferido em 13/12/2026).",
-     "generico": true
-    }
-   }
-  },
-  "The Exiled Heavy Knight Knows How to Game the System": {
-   "datas": {
-    "1x23": {
-     "data": "2026-12-03",
-     "fonte": "Crunchyroll BR: quintas (1x23 em 03/12 e o final 1x26 em 24/12 conferidos em 26/11/2026; o Bingers dá sexta). Intermediários pela regra semanal | CORREÇÃO 16/12/2026: horário 12h26 trocado por 13h (Crunchyroll BR, CMS pt-BR: premium_available_date quinta 03/12/2026 13h00, horário de Brasília).",
-     "hora": "13h"
-    },
-    "1x24": {
-     "data": "2026-12-10",
-     "fonte": "Crunchyroll BR: quintas (1x23 em 03/12 e o final 1x26 em 24/12 conferidos em 26/11/2026; o Bingers dá sexta). Intermediários pela regra semanal"
-    },
-    "1x25": {
-     "data": "2026-12-17",
-     "fonte": "Crunchyroll BR: quintas (1x23 em 03/12 e o final 1x26 em 24/12 conferidos em 26/11/2026; o Bingers dá sexta). Intermediários pela regra semanal"
-    },
-    "1x26": {
-     "data": "2026-12-24",
-     "fonte": "Crunchyroll BR: quintas (1x23 em 03/12 e o final 1x26 em 24/12 conferidos em 26/11/2026; o Bingers dá sexta). Intermediários pela regra semanal",
-     "final": true
-    }
-   },
-   "bingers": {
-    "deslocamento": -1,
-    "nota": "Bingers dá a sexta; a Crunchyroll BR solta na quinta"
-   },
-   "servico": "Crunchyroll",
-   "eps": {
-    "1x23": {
-     "en": "Three-armed God of Death",
-     "pt": "Deus da Morte de três braços",
-     "fonte": "Crunchyroll Brasil (https://www.crunchyroll.com/pt-br/series/GT00378018/the-exiled-heavy-knight-knows-how-to-game-the-system), conferido no navegador em 08/12/2026 e de novo em 10/12/2026: E23 - Deus da Morte de três braços, 03/12/2026."
-    },
-    "1x24": {
-     "en": "Crystal of Evil Purpose",
-     "pt": "Cristal de Propósito Maligno",
-     "fonte": "Crunchyroll Brasil (https://www.crunchyroll.com/pt-br/series/GT00378018/the-exiled-heavy-knight-knows-how-to-game-the-system), conferido no navegador em 10/12/2026: E24 - Cristal de Propósito Maligno, 10/12/2026. EN: Crystal of Evil Purpose (TVmaze, show 83670). O E25 ainda não está na lista."
-    },
-    "1x25": {
-     "en": "Nightmare",
-     "pt": "Monstro Cavalo do Pesadelo",
-     "fonte": "Canal Crunchyroll no Prime Video Brasil (https://www.primevideo.com/-/pt/detail/0MAU5HGOMUFGUNVGJPT5KV943V, página 2 'Episódios 25–25', conferido no navegador em 18/12/2026 às 07h27): 'Monstro Cavalo do Pesadelo'. Na Crunchyroll BR ainda aparece 'Episode 25'. EN: 'Nightmare' (TVmaze)."
-    },
-    "1x26": {
-     "en": "Elymas the Reincarnated Heavy Knight",
-     "pt": "Elma, o Cavaleiro Pesado Reencarnado",
-     "fonte": "EN: TVmaze (show 83670), 1x26 'Elymas the Reincarnated Heavy Knight'. PT oficial no Canal Crunchyroll do Prime Video Brasil, aba Episódios 25–26 (https://www.primevideo.com/-/pt/detail/0MAU5HGOMUFGUNVGJPT5KV943V), conferido no navegador em 25/12/2026: «Elma, o Cavaleiro Pesado Reencarnado»."
-    }
-   }
-  },
-  "Pokémon": {
-   "bingers": false
-  },
-  "A Série Pokémon: Horizontes": {
-   "bingers": false
-  },
-  "Only Murders in the Building": {
-   "servico": "Disney+",
-   "eps": {
-    "6x01": {
-     "en": "The Changing of the Guard",
-     "pt": "A Troca da Guarda",
-     "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-ef31c7e1-cd0f-4e07-848d-1cbfedb50ddf), 08/12/2026: T6:E1 A Troca da Guarda. Pagina en-br: S6:E1 The Changing of the Guard."
-    },
-    "6x02": {
-     "en": "The Girls with the Curls",
-     "pt": "As Garotas Cacheadas",
-     "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-ef31c7e1-cd0f-4e07-848d-1cbfedb50ddf), conferido em 15/12/2026: T6:E2 As Garotas Cacheadas. Página en-br: S6:E2 The Girls with the Curls."
-    },
-    "6x03": {
-     "en": "The Hothouse Flower",
-     "pt": "A Flor da Estufa",
-     "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-ef31c7e1-cd0f-4e07-848d-1cbfedb50ddf), conferido em 15/12/2026: T6:E3 A Flor da Estufa. Página en-br: S6:E3 The Hothouse Flower."
-    },
-    "6x04": {
-     "en": "Doubles",
-     "pt": "Duplas",
-     "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-ef31c7e1-cd0f-4e07-848d-1cbfedb50ddf), conferido em 15/12/2026: T6:E4 Duplas. Página en-br: S6:E4 Doubles."
-    },
-    "6x05": {
-     "en": "Forced Perspective",
-     "pt": "Perspectiva Forçada",
-     "fonte": "Disney+ BR (página da T6, pt-br), conferido em 22/12/2026: \"T6:E5 Perspectiva Forçada\"; página en-br: \"S6:E5 Forced Perspective\"."
-    },
-    "6x06": {
-     "en": "London Bridges",
-     "pt": "As Pontes de Londres",
-     "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-ef31c7e1-cd0f-4e07-848d-1cbfedb50ddf, página da T6, pt-br), conferido em 29/12/2026: \"T6:E6 As Pontes de Londres\"; página en-gb: \"S6:E6 London Bridges\"."
-    }
-   },
-   "datas": {
-    "6x01": {
-     "data": "2026-12-08",
-     "hora": "5h",
-     "fonte": "Disney+ Brasil: estreia da T6 em 8 de dezembro de 2026, episodios 1 e 2 juntos (Info Disney Hulu no X em 07/12/2026; Band, 08/12/2026, as 5h horario de Brasilia)."
-    },
-    "6x02": {
-     "data": "2026-12-08",
-     "hora": "5h",
-     "fonte": "Disney+ Brasil: estreia da T6 em 8 de dezembro de 2026, episodios 1 e 2 juntos (Info Disney Hulu no X em 07/12/2026; Band, 08/12/2026, as 5h horario de Brasilia)."
-    },
-    "6x03": {
-     "data": "2026-12-15",
-     "fonte": "Info Disney Hulu no X em 07/12/2026 (Disney+ oficializou o cronograma da T6): episodios 3 e 4 em 15/12, episodio 5 em 22/12, episodio 6 em 29/12.",
-     "duracao": "37 min"
-    },
-    "6x04": {
-     "data": "2026-12-15",
-     "fonte": "Info Disney Hulu no X em 07/12/2026 (Disney+ oficializou o cronograma da T6): episodios 3 e 4 em 15/12, episodio 5 em 22/12, episodio 6 em 29/12.",
-     "duracao": "33 min"
-    },
-    "6x05": {
-     "data": "2026-12-22",
-     "fonte": "Info Disney Hulu no X em 07/12/2026 (Disney+ oficializou o cronograma da T6): episodios 3 e 4 em 15/12, episodio 5 em 22/12, episodio 6 em 29/12."
-    },
-    "6x06": {
-     "data": "2026-12-29",
-     "fonte": "Info Disney Hulu no X em 07/12/2026 (Disney+ oficializou o cronograma da T6): episodios 3 e 4 em 15/12, episodio 5 em 22/12, episodio 6 em 29/12."
-    }
-   }
-  },
-  "Harry Potter e a Pedra Filosofal": {
-   "servico": "HBO Max",
-   "horario": {
-    "hora": "5h",
-    "fonte": "Estreia 25/12/2026 às 5h (Horário de Brasília), episódios 1 e 2 juntos (Deadline, 01/12/2026)."
-   },
-   "datas": {
-    "1x01": {
-     "data": "2026-12-25",
-     "hora": "5h",
-     "fonte": "HBO Max Brasil (https://www.hbomax.com/br/pt/show/9d3f89d6-da94-4780-88d1-d12a36887992): título oficial BR «Harry Potter e a Pedra Filosofal», Temporada 1, «ESTREIA NO NATAL DE 2026». Data e hora: HBO anunciou estreia global com os episódios 1 e 2 juntos na sexta-feira, 25 de dezembro de 2026, às 5h em São Paulo (Deadline, 01/12/2026, https://deadline.com/2026/12/harry-potter-and-the-philosophers-stone-series-premiere-1237236642/); confirmado pelo Murilo em 08/12/2026."
-    },
-    "1x02": {
-     "data": "2026-12-25",
-     "hora": "5h",
-     "fonte": "HBO Max Brasil (https://www.hbomax.com/br/pt/show/9d3f89d6-da94-4780-88d1-d12a36887992): título oficial BR «Harry Potter e a Pedra Filosofal», Temporada 1, «ESTREIA NO NATAL DE 2026». Data e hora: HBO anunciou estreia global com os episódios 1 e 2 juntos na sexta-feira, 25 de dezembro de 2026, às 5h em São Paulo (Deadline, 01/12/2026, https://deadline.com/2026/12/harry-potter-and-the-philosophers-stone-series-premiere-1237236642/); confirmado pelo Murilo em 08/12/2026."
-    },
-    "1x03": {
-     "data": "2027-01-03",
-     "hora": "22h",
-     "fonte": "Episódio 3 no domingo, 3 de janeiro de 2027, às 22h (Horário de Brasília), na HBO Max; os demais episódios saem aos domingos às 22h, até o final em 7 de fevereiro de 2027 (Oficina da Net, 26/12/2026, citando a grade da HBO Max; Zigg, 01/12/2026). O card do site já registrava essa cadência."
-    }
-   },
-   "eps": {
-    "1x01": {
-     "en": "The Boy Who Lived",
-     "pt": "O Menino Que Sobreviveu",
-     "pendente_conferencia": false,
-     "fonte": "PT oficial no Canal Max do Prime Video Brasil (https://www.primevideo.com/-/pt/detail/0MRMP0ACQY8RABYJRJZ5E5DWVV), conferido em 25/12/2026: episódio 1 «O Menino Que Sobreviveu», episódio 2 «O Chapéu Seletor». A página pública da HBO Max Brasil não lista os episódios sem login."
-    },
-    "1x02": {
-     "en": "The Sorting Hat",
-     "pt": "O Chapéu Seletor",
-     "pendente_conferencia": false,
-     "fonte": "PT oficial no Canal Max do Prime Video Brasil (https://www.primevideo.com/-/pt/detail/0MRMP0ACQY8RABYJRJZ5E5DWVV), conferido em 25/12/2026: episódio 1 «O Menino Que Sobreviveu», episódio 2 «O Chapéu Seletor». A página pública da HBO Max Brasil não lista os episódios sem login."
-    },
-    "1x03": {
-     "en": null,
-     "pt": null,
-     "fonte": "Sem título oficial divulgado para o 1x03 em 28/12/2026 (Oficina da Net: não há títulos divulgados para os episódios 3 a 8)."
-    }
-   },
-   "nome_site_anterior": "Harry Potter: A Série (nome usado em Estreias até 08/12/2026; trocado pelo oficial do HBO Max BR)",
-   "nome_en": "Harry Potter and the Philosopher's Stone",
-   "nome_pt": "Harry Potter e a Pedra Filosofal",
-   "nome_fonte": "HBO Max BR; EN: press releases HBO/WBD"
-  },
-  "Diários de Armário: Coven Academy": {
-   "nome_en": "Locker Diaries: Coven Academy",
-   "nome_pt": "Diários de Armário: Coven Academy",
-   "nome_fonte": "Disney+ BR"
-  },
-  "A Lenda de Korra": {
-   "nome_en": "The Legend of Korra",
-   "nome_pt": "A Lenda de Korra",
-   "nome_fonte": "Apple TV BR (canal Paramount+)"
-  },
-  "Uma Mente Excepcional": {
-   "nome_en": "High Potential",
-   "nome_pt": "Uma Mente Excepcional",
-   "nome_fonte": "Disney+ BR"
-  },
-  "Seu Amigão da Vizinhança: Homem-Aranha": {
-   "nome_en": "Your Friendly Neighborhood Spider-Man",
-   "nome_pt": "Seu Amigão da Vizinhança: Homem-Aranha",
-   "nome_fonte": "Disney+ BR"
-  },
-  "Disney Twisted-Wonderland: A Série": {
-   "nome_en": "Disney Twisted-Wonderland: The Series",
-   "nome_pt": "Disney Twisted-Wonderland: A Série",
-   "nome_fonte": "Disney+ BR",
-   "servico": "Disney+",
-   "eps": {
-    "2x01": {
-     "en": "A Thrilling Pursuit",
-     "pt": "Busca Emocionante",
-     "fonte": "Disney+ BR (https://www.disneyplus.com/pt-br/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5, página \"Disney Twisted-Wonderland: A Série - O Episódio de Savanaclaw\", onde o Disney+ numera a T2 como T1), conferido em 23/12/2026 (horário de Brasília): T1:E1 Busca Emocionante. Página en-br: S1:E1 A Thrilling Pursuit. No site, numeração do Bingers/Banco: 2x01."
-    }
-   },
-   "datas": {
-    "2x01": {
-     "data": "2026-12-23",
-     "fonte": "Calendário do Bingers: T2 com 8 episódios semanais às quartas-feiras, de 23/12/2026 (2x01) a 10/02/2027 (2x08); estreia da T2 no Disney+ em 23/12/2026 (Estreias do site)."
-    },
-    "2x02": {
-     "data": "2026-12-30",
-     "fonte": "Calendário do Bingers: T2 com 8 episódios semanais às quartas-feiras, de 23/12/2026 (2x01) a 10/02/2027 (2x08); estreia da T2 no Disney+ em 23/12/2026 (Estreias do site)."
-    },
-    "2x03": {
-     "data": "2027-01-06",
-     "fonte": "Calendário do Bingers: T2 com 8 episódios semanais às quartas-feiras, de 23/12/2026 (2x01) a 10/02/2027 (2x08); estreia da T2 no Disney+ em 23/12/2026 (Estreias do site)."
-    },
-    "2x04": {
-     "data": "2027-01-13",
-     "fonte": "Calendário do Bingers: T2 com 8 episódios semanais às quartas-feiras, de 23/12/2026 (2x01) a 10/02/2027 (2x08); estreia da T2 no Disney+ em 23/12/2026 (Estreias do site)."
-    },
-    "2x05": {
-     "data": "2027-01-20",
-     "fonte": "Calendário do Bingers: T2 com 8 episódios semanais às quartas-feiras, de 23/12/2026 (2x01) a 10/02/2027 (2x08); estreia da T2 no Disney+ em 23/12/2026 (Estreias do site)."
-    },
-    "2x06": {
-     "data": "2027-01-27",
-     "fonte": "Calendário do Bingers: T2 com 8 episódios semanais às quartas-feiras, de 23/12/2026 (2x01) a 10/02/2027 (2x08); estreia da T2 no Disney+ em 23/12/2026 (Estreias do site)."
-    },
-    "2x07": {
-     "data": "2027-02-03",
-     "fonte": "Calendário do Bingers: T2 com 8 episódios semanais às quartas-feiras, de 23/12/2026 (2x01) a 10/02/2027 (2x08); estreia da T2 no Disney+ em 23/12/2026 (Estreias do site)."
-    },
-    "2x08": {
-     "data": "2027-02-10",
-     "fonte": "Calendário do Bingers: T2 com 8 episódios semanais às quartas-feiras, de 23/12/2026 (2x01) a 10/02/2027 (2x08); estreia da T2 no Disney+ em 23/12/2026 (Estreias do site)."
-    }
-   }
-  },
-  "As Bruxas Mayfair": {
-   "nome_en": "Anne Rice's Mayfair Witches",
-   "nome_pt": "As Bruxas Mayfair de Anne Rice",
-   "nome_fonte": "Prime Video BR (nome oficial vence; decisão Murilo 09/12/2026)"
-  },
-  "The Assassin": {
-   "nome_en": "The Assassin",
-   "nome_pt": "The Assassin",
-   "nome_fonte": "Universal+ Brasil (universalplus.com.br/series/titulo/the-assassin) e Prime Video Brasil (canal Universal+), conferido em 17/12/2026: sem nome em português",
-   "lotes": [
-    {
-     "de": "2x01",
-     "ate": "2x06",
-     "data": "2027-01-29",
-     "fonte": "Universal+ Brasil, exclusividade ao Omelete em 17/12/2026 (https://www.omelete.com.br/series-tv/the-assassin-2-temporada-freddie-highmore-data): T2 chega em 29 de janeiro de 2027 ao catálogo brasileiro do Universal+, com todos os seis episódios juntos; horário não divulgado"
-    }
-   ],
-   "eps": {
-    "2x01": {
-     "en": "Episode 1",
-     "pt": "Episódio 1"
-    },
-    "2x02": {
-     "en": "Episode 2",
-     "pt": "Episódio 2"
-    },
-    "2x03": {
-     "en": "Episode 3",
-     "pt": "Episódio 3"
-    },
-    "2x04": {
-     "en": "Episode 4",
-     "pt": "Episódio 4"
-    },
-    "2x05": {
-     "en": "Episode 5",
-     "pt": "Episódio 5"
-    },
-    "2x06": {
-     "en": "Episode 6",
-     "pt": "Episódio 6"
-    }
-   }
-  },
-  "Ted: A Série Animada": {
-   "nome_en": "Ted: The Animated Series",
-   "nome_pt": "Ted: A Série Animada",
-   "nome_fonte": "Universal+ Brasil (universalplus.com.br)",
-   "servico": "Universal+",
-   "eps": {
-    "1x01": {
-     "en": "You Say You Want a Revolution",
-     "pt": "Você Diz Que Quer uma Revolução",
-     "fonte": "PT oficial: canal Universal+ no Prime Video BR (primevideo.com/-/pt/detail/0OFG9ZLII3E7PBFRXDZAGG19MG, página pt-BR), conferido em 19/12/2026 (horário de Brasília): 1 «Você Diz Que Quer uma Revolução». EN: página en do mesmo canal. Antes: EN: TVmaze/Bingers. PT: sem nome oficial em português encontrado (Universal+ Brasil sem lista de episódios; canal Universal+ no Prime Video BR sem a série animada), conferido em 18/12/2026."
-    },
-    "1x02": {
-     "en": "The Jerk",
-     "pt": "O Idiota",
-     "fonte": "PT oficial: canal Universal+ no Prime Video BR (primevideo.com/-/pt/detail/0OFG9ZLII3E7PBFRXDZAGG19MG, página pt-BR), conferido em 19/12/2026 (horário de Brasília): 2 «O Idiota». EN: página en do mesmo canal. Antes: EN: TVmaze/Bingers. PT: sem nome oficial em português encontrado (Universal+ Brasil sem lista de episódios; canal Universal+ no Prime Video BR sem a série animada), conferido em 18/12/2026."
-    },
-    "1x03": {
-     "en": "A Star Is Burped",
-     "pt": "Nasce um Arroto",
-     "fonte": "PT oficial: canal Universal+ no Prime Video BR (primevideo.com/-/pt/detail/0OFG9ZLII3E7PBFRXDZAGG19MG, página pt-BR), conferido em 19/12/2026 (horário de Brasília): 3 «Nasce um Arroto». EN: página en do mesmo canal. Antes: EN: TVmaze/Bingers. PT: sem nome oficial em português encontrado (Universal+ Brasil sem lista de episódios; canal Universal+ no Prime Video BR sem a série animada), conferido em 18/12/2026."
-    },
-    "1x04": {
-     "en": "Dad Weed",
-     "pt": "Maconha de Pai",
-     "fonte": "PT oficial: canal Universal+ no Prime Video BR (primevideo.com/-/pt/detail/0OFG9ZLII3E7PBFRXDZAGG19MG, página pt-BR), conferido em 19/12/2026 (horário de Brasília): 4 «Maconha de Pai». EN: página en do mesmo canal. Antes: EN: TVmaze/Bingers. PT: sem nome oficial em português encontrado (Universal+ Brasil sem lista de episódios; canal Universal+ no Prime Video BR sem a série animada), conferido em 18/12/2026."
-    },
-    "1x05": {
-     "en": "Bearenheit 451",
-     "pt": "Fahrenheit 451: O Urso",
-     "fonte": "PT oficial: canal Universal+ no Prime Video BR (primevideo.com/-/pt/detail/0OFG9ZLII3E7PBFRXDZAGG19MG, página pt-BR), conferido em 19/12/2026 (horário de Brasília): 5 «Fahrenheit 451: O Urso». EN: página en do mesmo canal. Antes: EN: TVmaze/Bingers. PT: sem nome oficial em português encontrado (Universal+ Brasil sem lista de episódios; canal Universal+ no Prime Video BR sem a série animada), conferido em 18/12/2026."
-    },
-    "1x06": {
-     "en": "A Very Bennett Thanksgiving",
-     "pt": "Um Dia de Ação de Graças à Moda dos Bennett",
-     "fonte": "PT oficial: canal Universal+ no Prime Video BR (primevideo.com/-/pt/detail/0OFG9ZLII3E7PBFRXDZAGG19MG, página pt-BR), conferido em 19/12/2026 (horário de Brasília): 6 «Um Dia de Ação de Graças à Moda dos Bennett». EN: página en do mesmo canal. Antes: EN: TVmaze/Bingers. PT: sem nome oficial em português encontrado (Universal+ Brasil sem lista de episódios; canal Universal+ no Prime Video BR sem a série animada), conferido em 18/12/2026."
-    },
-    "1x07": {
-     "en": "Cookie Monsters",
-     "pt": "Monstros dos Biscoitos",
-     "fonte": "PT oficial: canal Universal+ no Prime Video BR (primevideo.com/-/pt/detail/0OFG9ZLII3E7PBFRXDZAGG19MG, página pt-BR), conferido em 19/12/2026 (horário de Brasília): 7 «Monstros dos Biscoitos». EN: página en do mesmo canal. Antes: EN: TVmaze/Bingers. PT: sem nome oficial em português encontrado (Universal+ Brasil sem lista de episódios; canal Universal+ no Prime Video BR sem a série animada), conferido em 18/12/2026."
-    },
-    "1x08": {
-     "en": "Beary Christmas",
-     "pt": "Um Natal de Urso",
-     "fonte": "PT oficial: canal Universal+ no Prime Video BR (primevideo.com/-/pt/detail/0OFG9ZLII3E7PBFRXDZAGG19MG, página pt-BR), conferido em 19/12/2026 (horário de Brasília): 8 «Um Natal de Urso». EN: página en do mesmo canal. Antes: EN: TVmaze/Bingers. PT: sem nome oficial em português encontrado (Universal+ Brasil sem lista de episódios; canal Universal+ no Prime Video BR sem a série animada), conferido em 18/12/2026."
-    }
-   },
-   "datas": {
-    "1x01": {
-     "data": "2026-12-18",
-     "duracao": "22 min",
-     "fonte": "Estreia no Brasil na sexta-feira, 18/12/2026, no Universal+, 8 episódios na estreia (aba Estreias do site)."
-    },
-    "1x02": {
-     "data": "2026-12-18",
-     "duracao": "21 min",
-     "fonte": "Estreia no Brasil na sexta-feira, 18/12/2026, no Universal+, 8 episódios na estreia (aba Estreias do site)."
-    },
-    "1x03": {
-     "data": "2026-12-18",
-     "duracao": "24 min",
-     "fonte": "Estreia no Brasil na sexta-feira, 18/12/2026, no Universal+, 8 episódios na estreia (aba Estreias do site)."
-    },
-    "1x04": {
-     "data": "2026-12-18",
-     "duracao": "24 min",
-     "fonte": "Estreia no Brasil na sexta-feira, 18/12/2026, no Universal+, 8 episódios na estreia (aba Estreias do site)."
-    },
-    "1x05": {
-     "data": "2026-12-18",
-     "duracao": "22 min",
-     "fonte": "Estreia no Brasil na sexta-feira, 18/12/2026, no Universal+, 8 episódios na estreia (aba Estreias do site)."
-    },
-    "1x06": {
-     "data": "2026-12-18",
-     "duracao": "23 min",
-     "fonte": "Estreia no Brasil na sexta-feira, 18/12/2026, no Universal+, 8 episódios na estreia (aba Estreias do site)."
-    },
-    "1x07": {
-     "data": "2026-12-18",
-     "duracao": "24 min",
-     "fonte": "Estreia no Brasil na sexta-feira, 18/12/2026, no Universal+, 8 episódios na estreia (aba Estreias do site)."
-    },
-    "1x08": {
-     "data": "2026-12-18",
-     "duracao": "25 min",
-     "fonte": "Estreia no Brasil na sexta-feira, 18/12/2026, no Universal+, 8 episódios na estreia (aba Estreias do site).",
-     "final": false
-    }
-   }
-  },
-  "The Pitt": {
-   "nome_en": "The Pitt",
-   "nome_pt": "The Pitt",
-   "nome_fonte": "HBO Max Brasil (https://www.hbomax.com/br/pt/show/e6e7bad9-d48d-4434-b334-7c651ffc4bdf): título oficial BR «The Pitt», sem nome em português; conferido em 18/12/2026",
-   "servico": "HBO Max",
-   "datas": {
-    "3x01": {
-     "data": "2027-01-07",
-     "fonte": "HBO Max Brasil (@HBOMaxBrasil no X, 25/11/2026 às 14h22 e de novo em 18/12/2026 às 13h01, Horário de Brasília, com o pôster da T3): «A 3ª temporada de #ThePitt estreia em 7 de janeiro na HBO Max»; horário no Brasil não divulgado pela HBO Max Brasil; o Bingers também aponta o 3x01 nesta data"
-    }
-   }
-  },
-  "9-1-1": {
-   "servico": "Disney+",
-   "eps": {
-    "5x05": {
-     "en": "Peer Pressure",
-     "pt": "Pressão dos Colegas",
-     "fonte": "Disney+ BR (página da T5, pt-br), conferido em 22/12/2026: \"T5:E5 Pressão dos Colegas\"; página en-br: \"S5:E5 Peer Pressure\". Antes o site mostrava \"Pressão do Grupo\"."
-    }
-   }
-  }
- },
- "_regra": "REGRA (Murilo, 28/11/2026): datas, serviços e nomes de episódio SEMPRE conferidos no streaming oficial do Brasil (Apple TV BR = tv.apple.com/br, Globoplay, HBO Max, Prime Video, Netflix, Disney+, Crunchyroll, Paramount+ etc.). Se o Banco de Séries/Bingers diverge do streaming, vale o streaming. Correção de data: series.<nome>.datas.<SxEE> = {data, fonte}. Nome: series.<nome>.eps.<SxEE>.pt (só o oficial; null = sem título em português). Fontes de apoio no X: ../avisos-series/fontes-x.md. REGRA 29/11/2026 (Murilo): SÓ nomes oficiais de streaming. Nunca exibir tradução própria nem nome de fonte secundária (TMDB, imprensa sem citar o streaming) não conferido. pt=null quando o streaming BR não tem nome conferido; nome genérico do streaming (ex.: \"Episódio 8\") vale como oficial (generico=true). O build (limpar_traducao_propria) apaga dos textos qualquer nome marcado \"tradução própria\".",
- "_calendario": "CALENDÁRIO (02/12/2026): series.<nome>.datas.<SxEE> = {data, hora?, final?, fonte} manda sobre as notas do resumo, que mandam sobre o Bingers (agenda-bingers.json, gerado por agenda_sync.py). series.<nome>.horario = {hora} vale para a série toda; series.<nome>.bingers = {deslocamento: dias} deixa o Bingers servir de rede de segurança (data + deslocamento) para série sem card. O streaming do Brasil sempre vence."
+  "_regra": "REGRA (Murilo, 28/11/2026): datas, serviços e nomes de episódio SEMPRE conferidos no streaming oficial do Brasil (Apple TV BR = tv.apple.com/br, Globoplay, HBO Max, Prime Video, Netflix, Disney+, Crunchyroll, Paramount+ etc.). Se o Banco de Séries/Bingers diverge do streaming, vale o streaming. Correção de data: series.<nome>.datas.<SxEE> = {data, fonte}. Nome: series.<nome>.eps.<SxEE>.pt (só o oficial; null = sem título em português). Fontes de apoio no X: ../avisos-series/fontes-x.md. REGRA 29/11/2026 (Murilo): SÓ nomes oficiais de streaming. Nunca exibir tradução própria nem nome de fonte secundária (TMDB, imprensa sem citar o streaming) não conferido. pt=null quando o streaming BR não tem nome conferido; nome genérico do streaming (ex.: \"Episódio 8\") vale como oficial (generico=true). O build (limpar_traducao_propria) apaga dos textos qualquer nome marcado \"tradução própria\".",
+  "_calendario": "CALENDÁRIO (02/12/2026): series.<nome>.datas.<SxEE> = {data, hora?, final?, fonte} manda sobre as notas do resumo, que mandam sobre o Bingers (agenda-bingers.json, gerado por agenda_sync.py). series.<nome>.horario = {hora} vale para a série toda; series.<nome>.bingers = {deslocamento: dias} deixa o Bingers servir de rede de segurança (data + deslocamento) para série sem card. O streaming do Brasil sempre vence."
 }

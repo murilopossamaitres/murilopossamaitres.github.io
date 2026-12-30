@@ -1,11 +1,47 @@
 {
-  "titulo": "📺 Séries — terça-feira, 29 de dezembro de 2026",
-  "atualizado_em": "2026-12-29T05:45-03:00",
+  "titulo": "📺 Séries — quarta-feira, 30 de dezembro de 2026",
+  "atualizado_em": "2026-12-30T05:37-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
       "emoji": "🎬",
-      "itens": []
+      "itens": [
+        {
+          "nome": "Disney Twisted-Wonderland: A Série",
+          "nome_original": null,
+          "episodios": "2x02",
+          "progresso": {
+            "texto": "8/10",
+            "vistos": 8,
+            "total": 10
+          },
+          "brasil": "Disney+, hoje",
+          "notas": [],
+          "proximo": {
+            "texto": "2x01 - A Thrilling Pursuit / Busca Emocionante",
+            "codigo": "2x01",
+            "titulo_en": "A Thrilling Pursuit",
+            "titulo_pt": "Busca Emocionante",
+            "rotulo": "próximo"
+          },
+          "ep_titulos": {
+            "2x02": {
+              "en": "Housewarden Meeting",
+              "pt": "Reunião de Monitores"
+            }
+          },
+          "campos_novos": [
+            "nome",
+            "nome_original",
+            "episodios",
+            "brasil",
+            "proximo",
+            "ep_titulos"
+          ],
+          "novo": true,
+          "novo_ate": "2026-12-31T05:37-03:00"
+        }
+      ]
     },
     "novidades": {
       "titulo": "Novidades de streaming no Brasil",
@@ -740,9 +776,9 @@
           "nome_original": null,
           "status": "🟢",
           "progresso": {
-            "texto": "8/9",
+            "texto": "8/10",
             "vistos": 8,
-            "total": 9
+            "total": 10
           },
           "proximo": {
             "texto": "2x01 - A Thrilling Pursuit / Busca Emocionante",
@@ -1705,14 +1741,7 @@
             "fonte_nome": "Prime Video Brasil",
             "obs": "29/12/2026: Prime Video Brasil liberou compra UHD (R$ 49,90) e aluguel UHD (R$ 18,90); em 15/12/2026 ainda estava indisponível. A data exata da liberação no Brasil não foi divulgada. Na Claro tv+, o filme está na categoria «Lançamentos Para Alugar» da home em 29/12/2026, sem preço informado.",
             "verificado_em": "2026-12-29T05:42-03:00"
-          },
-          "campos_novos": [
-            "titulo",
-            "aluguel_compra",
-            "encomenda"
-          ],
-          "novo": true,
-          "novo_ate": "2026-12-30T00:00-03:00"
+          }
         },
         {
           "titulo": "Batman: Knightfall Part 3: KnightsEnd",
