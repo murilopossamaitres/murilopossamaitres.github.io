@@ -825,6 +825,11 @@
           "en": "Guest List",
           "pt": "Guest List",
           "fonte": "HBO Max BR (https://www.hbomax.com/br/pt/show/0d470b01-f156-402c-b54f-f9f1fc7352d6), conferido em 24/12/2026 (horário de Brasília): o 1x07 «Guest List» disponível desde 24/12/2026 03h (startDate 2026-12-24T06:00Z); só pelo título em inglês (é o nome oficial no Brasil), como 1x04–1x06."
+        },
+        "1x08": {
+          "en": "Besieged",
+          "pt": "Besieged",
+          "fonte": "HBO Max BR (https://www.hbomax.com/br/pt/show/0d470b01-f156-402c-b54f-f9f1fc7352d6), conferido em 31/12/2026 (horário de Brasília): o 1x08 «Besieged» disponível desde 31/12/2026 03h (startDate 2026-12-31T06:00Z); só pelo título em inglês (é o nome oficial no Brasil), como 1x04–1x07."
         }
       },
       "nota": "A HBO Max lista o episódio só pelo título em inglês.",
@@ -840,6 +845,11 @@
         "1x07": {
           "data": "2026-12-24",
           "fonte": "HBO Max BR (página da série), conferido em 24/12/2026: 1x07 «Guest List» disponível desde 24/12/2026 03h (Horário de Brasília; startDate 2026-12-24T06:00Z). Antes constava 17/12/2026 por fonte secundária (Olhar Digital/The Insider)."
+        },
+        "1x08": {
+          "data": "2026-12-31",
+          "hora": "3h",
+          "fonte": "HBO Max BR (página da série), conferido em 31/12/2026: 1x08 «Besieged» disponível desde 31/12/2026 03h (Horário de Brasília; startDate 2026-12-31T06:00Z)."
         }
       }
     },
