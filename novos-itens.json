@@ -1416,8 +1416,8 @@
    }
   },
   "ativas_atrasadas|12 12 12": {
-   "hash": "a6125a0f1f8927c6",
-   "desde": "2026-12-18T05:38-03:00",
+   "hash": "edca413e5e3c3e81",
+   "desde": "2026-12-31T17:55-03:00",
    "campos": {
     "nome": {
      "hash": "6222d69713141e91",
@@ -1432,20 +1432,20 @@
      "desde": "2026-11-26T21:40-03:00"
     },
     "proximo": {
-     "hash": "63b0260ff83f17c8",
-     "desde": "2026-11-26T21:40-03:00"
+     "hash": "76aa75fdd90ee3af",
+     "desde": "2026-12-31T17:55-03:00"
     },
     "brasil": {
-     "hash": "c9029cc588a76539",
-     "desde": "2026-11-26T21:40-03:00"
+     "hash": "96a980fb7e38c7d8",
+     "desde": "2026-12-31T17:55-03:00"
     },
     "notas:Hoje, sábado, 12 de dezembro de 2026, o Apple TV Brasil libera de graça todos os episódios já disponíveis (anunciado pelo @AppleTVBrasil no X em 11/12)": {
      "hash": "1",
      "desde": "2026-12-12T05:32-03:00"
     },
-    "notas:Título oficial na Apple TV Brasil. 8 episódios no total; o 1x05 (\"Um pelo Dinheiro, Dois pelo Espetáculo\") sai na sexta-feira, 4 de dezembro de 2026 (TVmaze), e o final da temporada (1x08, \"Os Bancos Devem Pagar\") na quarta-feira, 23 de dezembro de 2026 (Apple TV BR). Não é final de temporada nem de série": {
+    "notas:Título oficial na Apple TV Brasil. 8 episódios no total; o 1x05 saiu na sexta-feira, 4 de dezembro de 2026, e o final da temporada (1x08, \"Os Bancos Devem Pagar\") na quarta-feira, 23 de dezembro de 2026 (Apple TV BR). Não é final de temporada nem de série": {
      "hash": "1",
-     "desde": "2026-12-18T05:38-03:00"
+     "desde": "2026-12-31T17:55-03:00"
     }
    }
   },
@@ -2193,78 +2193,6 @@
     "notas:T1 completa vista (8 de 8). O 2x01 \"Busca Emocionante\" (nome oficial no Disney+ BR) saiu na quarta-feira, 23 de dezembro de 2026.": {
      "hash": "1",
      "desde": "2026-12-23T22:27-03:00"
-    }
-   }
-  },
-  "lancamentos|Line of Fire|1x07": {
-   "hash": "db48a0740b1b4f7e",
-   "desde": "2026-12-24T05:52-03:00",
-   "campos": {
-    "nome": {
-     "hash": "a763e14e758f7822",
-     "desde": "2026-12-24T05:50-03:00"
-    },
-    "nome_original": {
-     "hash": "2be88ca4242c76e8",
-     "desde": "2026-12-24T05:50-03:00"
-    },
-    "episodios": {
-     "hash": "0ffce4218a9dfa41",
-     "desde": "2026-12-24T05:50-03:00"
-    },
-    "brasil": {
-     "hash": "c377fa456f2dcf5b",
-     "desde": "2026-12-24T05:50-03:00"
-    },
-    "proximo": {
-     "hash": "00c131a0609c0252",
-     "desde": "2026-12-24T05:50-03:00"
-    },
-    "ep_titulos": {
-     "hash": "8a21b4557c230ee1",
-     "desde": "2026-12-24T05:52-03:00"
-    },
-    "duracao": {
-     "hash": "465d9e1d17ada73d",
-     "desde": "2026-12-24T05:50-03:00"
-    }
-   }
-  },
-  "lancamentos|The Exiled Heavy Knight Knows How to Game the System|1x26": {
-   "hash": "7169868a8324769b",
-   "desde": "2026-12-24T05:52-03:00",
-   "campos": {
-    "nome": {
-     "hash": "1fc0a708f3a19c4c",
-     "desde": "2026-12-24T05:50-03:00"
-    },
-    "nome_original": {
-     "hash": "2be88ca4242c76e8",
-     "desde": "2026-12-24T05:50-03:00"
-    },
-    "episodios": {
-     "hash": "ba18f79cd0843b93",
-     "desde": "2026-12-24T05:50-03:00"
-    },
-    "brasil": {
-     "hash": "95fc2cde49e5de6d",
-     "desde": "2026-12-24T05:50-03:00"
-    },
-    "proximo": {
-     "hash": "28f99d022c03fba1",
-     "desde": "2026-12-24T05:50-03:00"
-    },
-    "ep_titulos": {
-     "hash": "ba408aea03485df2",
-     "desde": "2026-12-24T05:52-03:00"
-    },
-    "duracao": {
-     "hash": "d1e3ca772a8f8a49",
-     "desde": "2026-12-24T05:50-03:00"
-    },
-    "notas:Final da temporada": {
-     "hash": "1",
-     "desde": "2026-12-24T05:50-03:00"
     }
    }
   },
