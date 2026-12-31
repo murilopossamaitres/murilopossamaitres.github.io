@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — quinta-feira, 31 de dezembro de 2026",
-  "atualizado_em": "2026-12-31T17:55-03:00",
+  "atualizado_em": "2026-12-31T19:29-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -646,21 +646,21 @@
           "nome_original": "Awkwafina: The Unlikely Cook",
           "status": "🟢",
           "progresso": {
-            "texto": "4/8",
-            "vistos": 4,
+            "texto": "5/8",
+            "vistos": 5,
             "total": 8
           },
           "proximo": {
-            "texto": "1x05 - Nora Learns to Serve / Nora Aprende a Servir",
-            "codigo": "1x05",
-            "titulo_en": "Nora Learns to Serve",
-            "titulo_pt": "Nora Aprende a Servir",
+            "texto": "1x06 - Nora Designs Her Menu / Nora Define o Cardápio",
+            "codigo": "1x06",
+            "titulo_en": "Nora Designs Her Menu",
+            "titulo_pt": "Nora Define o Cardápio",
             "rotulo": "próximo",
-            "duracao": "33 min"
+            "duracao": "30 min"
           },
-          "brasil": "Apple TV (1x05 no ar desde sexta-feira, 27 de novembro de 2026, segundo o Banco de Séries e o Bingers; o TVmaze dá quarta-feira, 25 de novembro de 2026, antecipado pelo feriado de Ação de Graças nos EUA)",
+          "brasil": "Apple TV (1x06 no ar desde sexta-feira, 4 de dezembro de 2026)",
           "notas": [
-            "\"Nora Aprende a Servir\" é o título oficial. O 1x04 \"Tiki no Havaí\" foi visto em 23/11/2026. 8 episódios; o 1x06 (\"Nora Define o Cardápio\") sai na sexta-feira, 4 de dezembro de 2026 (TVmaze), o 1x07 («O Ensaio», EN: «The Run-Through»; Apple TV BR, conferido em 06/12/2026) e o final da temporada (1x08) na sexta-feira, 18 de dezembro de 2026 (o 1x08 ainda não consta no catálogo da Apple TV BR). Não é final de temporada nem de série"
+            "\"Nora Define o Cardápio\" é o título oficial na Apple TV Brasil. O 1x05 \"Nora Aprende a Servir\" foi visto em 31/12/2026. 8 episódios; o 1x07 («O Ensaio», EN: «The Run-Through») saiu na sexta-feira, 11 de dezembro de 2026, e o final da temporada (1x08, «Inauguração», EN: «Opening Night») na sexta-feira, 18 de dezembro de 2026 (Apple TV BR). Não é final de temporada nem de série"
           ]
         },
         {
