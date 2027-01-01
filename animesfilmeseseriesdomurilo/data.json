@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — quinta-feira, 31 de dezembro de 2026",
-  "atualizado_em": "2027-01-01T16:51-03:00",
+  "atualizado_em": "2027-01-01T16:54-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -1442,6 +1442,55 @@
             ],
             "linhas": []
           }
+        },
+        {
+          "titulo": "Star Wars: Starfighter",
+          "titulo_original": "Star Wars: Starfighter",
+          "ano": "2027",
+          "tipo_lancamento": {
+            "emoji": "🏷️",
+            "rotulo": "Tipo de lançamento",
+            "valor": "cinema (ficção científica de Shawn Levy, com Ryan Gosling, Matt Smith, Mia Goth e Amy Adams; Lucasfilm / Walt Disney Studios)",
+            "notas": []
+          },
+          "cinema_brasil": {
+            "emoji": "🎟️",
+            "rotulo": "Cinema no Brasil",
+            "valor": "quinta-feira, 27 de maio de 2027 (oficial no Brasil, Star Wars Brasil)",
+            "notas": [
+              "Título oficial no Brasil: Star Wars: Starfighter (Star Wars Brasil, trailer oficial dublado; mesmo nome em inglês)",
+              "EUA: sexta-feira, 28 de maio de 2027 (StarWars.com)"
+            ]
+          },
+          "aluguel_compra": {
+            "emoji": "🛒",
+            "rotulo": "Aluguel e compra",
+            "valor": "sem data no Brasil",
+            "notas": [
+              "Conferido em 01/01/2027: a Apple TV Brasil informa que o filme não está disponível; a busca do Prime Video Brasil não mostrou o filme"
+            ],
+            "linhas": []
+          },
+          "streaming": {
+            "emoji": "📺",
+            "rotulo": "Streaming",
+            "valor": "sem data no Brasil",
+            "notas": [
+              "Plataforma e data de streaming no Brasil ainda não anunciadas"
+            ],
+            "linhas": []
+          },
+          "campos_novos": [
+            "titulo",
+            "titulo_original",
+            "ano",
+            "tipo_lancamento",
+            "cinema_brasil",
+            "aluguel_compra",
+            "streaming"
+          ],
+          "novo": true,
+          "novo_ate": "2027-01-02T00:00-03:00"
         },
         {
           "titulo": "Homem-Aranha: Além do Aranhaverso",

@@ -2571,6 +2571,48 @@
      "desde": "2027-01-01T05:40-03:00"
     }
    }
+  },
+  "filmes|Star Wars: Starfighter|2027": {
+   "hash": "cf75b94f940c950e",
+   "desde": "2027-01-01T16:54-03:00",
+   "campos": {
+    "titulo": {
+     "hash": "02153d5aca622fee",
+     "desde": "2027-01-01T16:54-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "titulo_original": {
+     "hash": "02153d5aca622fee",
+     "desde": "2027-01-01T16:54-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "ano": {
+     "hash": "a91b2ee6e16204bd",
+     "desde": "2027-01-01T16:54-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "tipo_lancamento": {
+     "hash": "c25a47c149d8f98d",
+     "desde": "2027-01-01T16:54-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "cinema_brasil": {
+     "hash": "fb389f2e0582c74b",
+     "desde": "2027-01-01T16:54-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "aluguel_compra": {
+     "hash": "11ded836a3164ed4",
+     "desde": "2027-01-01T16:54-03:00",
+     "assinatura": "novidade-filme-v1"
+    },
+    "streaming": {
+     "hash": "c25a47c149d8f98d",
+     "desde": "2027-01-01T16:54-03:00",
+     "assinatura": "novidade-filme-v1"
+    }
+   },
+   "assinatura": "novidade-filme-v1"
   }
  }
 }
