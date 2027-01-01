@@ -2442,44 +2442,6 @@
     }
    }
   },
-  "novidades|Baywatch|T1": {
-   "hash": "d952d26cbf29b67f",
-   "desde": "2026-12-26T06:48-03:00",
-   "campos": {
-    "selo": {
-     "hash": "fad3858ef6319302",
-     "desde": "2026-12-26T06:48-03:00"
-    },
-    "data": {
-     "hash": "a0b13b52812950d8",
-     "desde": "2026-12-26T06:48-03:00"
-    },
-    "dia_semana": {
-     "hash": "6ef50934699b1274",
-     "desde": "2026-12-26T06:48-03:00"
-    },
-    "nome": {
-     "hash": "fedfc8cb9acb4db9",
-     "desde": "2026-12-26T06:48-03:00"
-    },
-    "temporada": {
-     "hash": "13930cfd09ff282f",
-     "desde": "2026-12-26T06:48-03:00"
-    },
-    "info": {
-     "hash": "2e6279cec16a53e2",
-     "desde": "2026-12-26T06:48-03:00"
-    },
-    "como_estreia": {
-     "hash": "1937d4609b4576e5",
-     "desde": "2026-12-26T06:48-03:00"
-    },
-    "texto": {
-     "hash": "71853d76d7d1fdd3",
-     "desde": "2026-12-26T06:48-03:00"
-    }
-   }
-  },
   "lancamentos|Dragon Ball Super: Beerus|1x12": {
    "hash": "92acad1e664fa4ab",
    "desde": "2026-12-27T05:58-03:00",
@@ -2659,6 +2621,44 @@
     "duracao": {
      "hash": "465d9e1d17ada73d",
      "desde": "2026-12-31T05:39-03:00"
+    }
+   }
+  },
+  "novidades|S.O.S. Malibu|T1": {
+   "hash": "42b7c40a5c66a378",
+   "desde": "2027-01-01T05:40-03:00",
+   "campos": {
+    "selo": {
+     "hash": "fad3858ef6319302",
+     "desde": "2026-12-26T06:48-03:00"
+    },
+    "data": {
+     "hash": "a0b13b52812950d8",
+     "desde": "2026-12-26T06:48-03:00"
+    },
+    "dia_semana": {
+     "hash": "6ef50934699b1274",
+     "desde": "2026-12-26T06:48-03:00"
+    },
+    "nome": {
+     "hash": "fb623dc9e6aaac03",
+     "desde": "2027-01-01T05:40-03:00"
+    },
+    "temporada": {
+     "hash": "13930cfd09ff282f",
+     "desde": "2026-12-26T06:48-03:00"
+    },
+    "info": {
+     "hash": "219a90a70722731f",
+     "desde": "2027-01-01T05:40-03:00"
+    },
+    "como_estreia": {
+     "hash": "1937d4609b4576e5",
+     "desde": "2026-12-26T06:48-03:00"
+    },
+    "texto": {
+     "hash": "a9f54039d34ce23c",
+     "desde": "2027-01-01T05:40-03:00"
     }
    }
   }
