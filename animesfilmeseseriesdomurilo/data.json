@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — quinta-feira, 31 de dezembro de 2026",
-  "atualizado_em": "2027-01-01T05:40-03:00",
+  "atualizado_em": "2027-01-01T16:51-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -651,21 +651,21 @@
           "nome_original": "Nocturne",
           "status": "🟢",
           "progresso": {
-            "texto": "5/10",
-            "vistos": 5,
+            "texto": "6/10",
+            "vistos": 6,
             "total": 10
           },
           "proximo": {
-            "texto": "1x06 - Only Connect / Conexões",
-            "codigo": "1x06",
-            "titulo_en": "Only Connect",
-            "titulo_pt": "Conexões",
+            "texto": "1x07 - Grey Skies / Céus Cinzentos",
+            "codigo": "1x07",
+            "titulo_en": "Grey Skies",
+            "titulo_pt": "Céus Cinzentos",
             "rotulo": "próximo",
-            "duracao": "45 min"
+            "duracao": "39 min"
           },
-          "brasil": "Apple TV (1x06 \"Conexões\" no ar desde quarta-feira, 25 de novembro de 2026, antecipado por causa do feriado de Ação de Graças nos EUA)",
+          "brasil": "Apple TV (1x07 \"Céus Cinzentos\" no ar desde sexta-feira, 4 de dezembro de 2026)",
           "notas": [
-            "\"Conexões\" é o título oficial na Apple TV Brasil. O 1x05 \"Solidão\" foi visto em 25/11/2026. O 1x07 (\"Céus Cinzentos\") sai na sexta-feira, 4 de dezembro de 2026, e o final da temporada (1x10, \"Sem Boa Intenção\") na quarta-feira, 23 de dezembro de 2026 (Apple TV BR). Não é final de temporada nem de série"
+            "\"Céus Cinzentos\" é o título oficial na Apple TV Brasil. O 1x06 \"Conexões\" foi visto em 01/01/2027. O 1x08 (\"Infiltrada e Só\") saiu na sexta-feira, 11 de dezembro de 2026, o 1x09 (\"Reencontro\") na sexta-feira, 18 de dezembro de 2026, e o final da temporada (1x10, \"Sem Boa Intenção\") na quarta-feira, 23 de dezembro de 2026 (Apple TV BR). Não é final de temporada nem de série"
           ]
         },
         {
