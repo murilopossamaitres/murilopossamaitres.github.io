@@ -1,6 +1,6 @@
 {
   "titulo": "📺 Séries — quinta-feira, 31 de dezembro de 2026",
-  "atualizado_em": "2027-01-01T17:58-03:00",
+  "atualizado_em": "2027-01-02T05:39-03:00",
   "secoes": {
     "lancamentos": {
       "titulo": "Lançamentos de hoje",
@@ -1479,18 +1479,7 @@
               "Plataforma e data de streaming no Brasil ainda não anunciadas"
             ],
             "linhas": []
-          },
-          "campos_novos": [
-            "titulo",
-            "titulo_original",
-            "ano",
-            "tipo_lancamento",
-            "cinema_brasil",
-            "aluguel_compra",
-            "streaming"
-          ],
-          "novo": true,
-          "novo_ate": "2027-01-02T00:00-03:00"
+          }
         },
         {
           "titulo": "Homem-Aranha: Além do Aranhaverso",

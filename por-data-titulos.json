@@ -802,9 +802,9 @@
           "fonte": "HBO Max BR lista o episódio só pelo título em inglês (é o nome oficial no Brasil)"
         },
         "1x09": {
-          "en": null,
+          "en": "Blind Eye",
           "pt": null,
-          "fonte": "não conferido no streaming oficial BR em 29/11/2026 (tradução própria/fonte secundária removida; regra do Murilo)"
+          "fonte": "EN: TVmaze (api.tvmaze.com), conferido em 02/01/2027. PT: a HBO Max BR e o Prime Video BR ainda não listam o 1x09 (02/01/2027)."
         },
         "1x10": {
           "en": "Countdown",
@@ -1277,9 +1277,9 @@
           "fonte": "PT oficial no Canal Max do Prime Video Brasil (https://www.primevideo.com/-/pt/detail/0MRMP0ACQY8RABYJRJZ5E5DWVV), conferido em 25/12/2026: episódio 1 «O Menino Que Sobreviveu», episódio 2 «O Chapéu Seletor». A página pública da HBO Max Brasil não lista os episódios sem login."
         },
         "1x03": {
-          "en": null,
+          "en": "The Midnight Duel",
           "pt": null,
-          "fonte": "Sem título oficial divulgado para o 1x03 em 28/12/2026 (Oficina da Net: não há títulos divulgados para os episódios 3 a 8)."
+          "fonte": "EN: TVmaze (https://api.tvmaze.com/shows/68803/episodes), conferido em 02/01/2027; a HBO divulgou imagens do episódio \"The Midnight Duel\" em 01/01/2027. PT: a HBO Max BR e o Prime Video BR ainda não listam o 1x03 (02/01/2027); a imprensa e fãs citam grafias diferentes, sem confirmação no streaming oficial do Brasil."
         }
       },
       "nome_site_anterior": "Harry Potter: A Série (nome usado em Estreias até 08/12/2026; trocado pelo oficial do HBO Max BR)",
